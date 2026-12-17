@@ -753,7 +753,7 @@ def plot_classifier_evaluation(metrics, name, split, figure_dir):
             title=title
         )
 
-    plt_obj.suptitle(f"{name} | {split} | Confusion matrix")
+    plt_obj.suptitle(f"{name} | {split} | Confusion Matrix")
     plt_obj.savefig(cm_path, dpi=160)
     plt.close()
 
@@ -763,7 +763,7 @@ def plot_classifier_evaluation(metrics, name, split, figure_dir):
         if curve["auc"] is None:
             continue
 
-        legend_txt = f"Severity {curve['severity']} (AUC {curve['auc']:.4f})"
+        legend_txt = f"Class {curve['severity']} (AUC {curve['auc']:.4f})"
         ax.plot(curve["fpr"], curve["tpr"], label=legend_txt)
 
     ax.plot([0, 1], [0, 1], color="gray", linestyle="--", label="Chance")
@@ -773,7 +773,7 @@ def plot_classifier_evaluation(metrics, name, split, figure_dir):
         ylim=(0, 1.02),
         xlabel="False positive rate",
         ylabel="True positive rate (recall)",
-        title=f"{name} | {split} | One-vs-rest ROC\nBinned curves, unbinned AUC"
+        title=f"{name} | {split} | One-vs-rest ROC"
     )
     ax.legend(loc="lower right")
 
