@@ -1,0 +1,351 @@
+Job ID   : 9571814
+Node     : tc-intel010
+Cores    : 64
+Started  : Wed Dec 16 08:08:37 PM EST 2026
+
+Results directory: /scratch/mtgizaw/cs5644_project/results/phase3_classification/9571814
+Phase III input: /scratch/mtgizaw/cs5644_project/dataset/phase1_deduplicated/8995058/retained
+Retained rows: 7,584,511
+
+CLASS COUNTS BY SPLIT
+test        Severity 1      37,736 rows  (1.90%)
+test        Severity 2   1,823,766 rows  (91.70%)
+test        Severity 3      77,401 rows  (3.89%)
+test        Severity 4      50,040 rows  (2.52%)
+train       Severity 1      27,422 rows  (0.68%)
+train       Severity 2   2,843,631 rows  (70.19%)
+train       Severity 3   1,060,870 rows  (26.18%)
+train       Severity 4     119,593 rows  (2.95%)
+validation  Severity 1         150 rows  (0.01%)
+validation  Severity 2   1,366,228 rows  (88.48%)
+validation  Severity 3     147,033 rows  (9.52%)
+validation  Severity 4      30,641 rows  (1.98%)
+
+PHASE III PREPROCESSING SUMMARY
+Predictors per feature vector: 80
+Stratified training folds: 5
+Preprocessing reports: /scratch/mtgizaw/cs5644_project/results/phase3_classification/9571814
+
+Tuning logistic regression: 6 candidates x 5 folds
+• Best parameters: {'regParam': 0.001, 'elasticNetParam': 0.0}
+• Mean CV weighted F1: 0.5906
+• CV standard deviation: 0.0002
+
+Tuning decision tree: 16 candidates x 5 folds
+• Best parameters: {'maxDepth': 5, 'minInstancesPerNode': 100, 'impurity': 'entropy', 'maxBins': 32}
+• Mean CV weighted F1: 0.5776
+• CV standard deviation: 0.0001
+
+FITTED DECISION TREES
+• Severity 1 vs. rest: depth=5, nodes=11
+• Severity 2 vs. rest: depth=5, nodes=19
+• Severity 3 vs. rest: depth=5, nodes=19
+• Severity 4 vs. rest: depth=0, nodes=1
+
+Tuning random forest: 4 candidates x 5 folds
+• Best parameters: {'numTrees': 50, 'maxDepth': 10}
+• Mean CV weighted F1: 0.5790
+• CV standard deviation: 0.0001
+
+Tuning gradient-boosted trees: 4 candidates x 5 folds
+• Best parameters: {'maxDepth': 5, 'maxIter': 50}
+• Mean CV weighted F1: 0.6202
+• CV standard deviation: 0.0005
+
+Tuning multilayer perceptron: 4 candidates x 5 folds
+• Best parameters: {'hidden_layers': [32], 'maxIter': 50}
+• Mean CV weighted F1: 0.6364
+• CV standard deviation: 0.0037
+• Fitted network layers: [80, 32, 2]
+
+Evaluating logistic_regression on train
+• Rows: 4,051,516
+• Accuracy: 0.7021
+• Macro F1: 0.2177
+• Weighted F1: 0.5907
+
+Evaluating logistic_regression on validation
+• Rows: 1,544,052
+• Accuracy: 0.8809
+• Macro F1: 0.2390
+• Weighted F1: 0.8306
+
+Evaluating decision_tree on train
+• Rows: 4,051,516
+• Accuracy: 0.6972
+• Macro F1: 0.2079
+• Weighted F1: 0.5776
+
+Evaluating decision_tree on validation
+• Rows: 1,544,052
+• Accuracy: 0.8797
+• Macro F1: 0.2363
+• Weighted F1: 0.8285
+
+Evaluating random_forest on train
+• Rows: 4,051,516
+• Accuracy: 0.7019
+• Macro F1: 0.2062
+• Weighted F1: 0.5789
+
+Evaluating random_forest on validation
+• Rows: 1,544,052
+• Accuracy: 0.8848
+• Macro F1: 0.2347
+• Weighted F1: 0.8308
+
+Evaluating gbtree on train
+• Rows: 4,051,516
+• Accuracy: 0.7093
+• Macro F1: 0.2913
+• Weighted F1: 0.6199
+
+Evaluating gbtree on validation
+• Rows: 1,544,052
+• Accuracy: 0.8727
+• Macro F1: 0.2453
+• Weighted F1: 0.8294
+
+Evaluating mlp on train
+• Rows: 4,051,516
+• Accuracy: 0.6811
+• Macro F1: 0.2746
+• Weighted F1: 0.6392
+
+Evaluating mlp on validation
+• Rows: 1,544,052
+• Accuracy: 0.8153
+• Macro F1: 0.2647
+• Weighted F1: 0.8096
+
+CLASSIFIER SELECTION
+• Selected classifier: mlp
+• Validation macro F1: 0.2647
+• High-severity recall: 0.1590
+• Training-majority baseline: Severity 2
+• Baseline validation macro F1: 0.2347
+
+TEST PERFORMANCE
+• Selected classifier: mlp
+• Test rows = 1,988,943
+• Test accuracy = 0.8166
+• Test macro F1 = 0.2500
+• Baseline macro F1 (Severity 2) = 0.2392
+• Test high-severity recall = 0.1647
+
+LOGISTIC_REGRESSION | TRAIN CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |26976      |446        |0          |
+|2              |0          |2818612    |25019      |0          |
+|3              |0          |1034746    |26124      |0          |
+|4              |0          |116808     |2785       |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+LOGISTIC_REGRESSION | VALIDATION CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |150        |0          |0          |
+|2              |0          |1358641    |7587       |0          |
+|3              |0          |145529     |1504       |0          |
+|4              |0          |30458      |183        |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+DECISION_TREE | TRAIN CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |21009      |0          |6413       |
+|2              |0          |2824019    |0          |19612      |
+|3              |0          |1058270    |0          |2600       |
+|4              |0          |118911     |0          |682        |
++---------------+-----------+-----------+-----------+-----------+
+
+
+DECISION_TREE | VALIDATION CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |150        |0          |0          |
+|2              |0          |1358110    |0          |8118       |
+|3              |0          |146595     |0          |438        |
+|4              |0          |30463      |0          |178        |
++---------------+-----------+-----------+-----------+-----------+
+
+
+RANDOM_FOREST | TRAIN CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |1          |27421      |0          |0          |
+|2              |0          |2843615    |16         |0          |
+|3              |0          |1060828    |42         |0          |
+|4              |0          |119587     |6          |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+RANDOM_FOREST | VALIDATION CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |150        |0          |0          |
+|2              |0          |1366222    |6          |0          |
+|3              |0          |147033     |0          |0          |
+|4              |0          |30641      |0          |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+GBTREE | TRAIN CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |3087       |23928      |407        |0          |
+|2              |1530       |2780697    |61403      |1          |
+|3              |93         |970835     |89939      |3          |
+|4              |113        |109334     |10143      |3          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+GBTREE | VALIDATION CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |150        |0          |0          |
+|2              |1065       |1343227    |21925      |11         |
+|3              |61         |142699     |4273       |0          |
+|4              |9          |29944      |687        |1          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+MLP | TRAIN CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |23118      |4304       |0          |
+|2              |15         |2508673    |334943     |0          |
+|3              |3          |809868     |250999     |0          |
+|4              |1          |94791      |24801      |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+MLP | VALIDATION CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |147        |3          |0          |
+|2              |0          |1234149    |132079     |0          |
+|3              |0          |122261     |24772      |0          |
+|4              |0          |27162      |3479       |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+MLP | TEST CONFUSION MATRIX
++---------------+-----------+-----------+-----------+-----------+
+|Actual severity|Predicted 1|Predicted 2|Predicted 3|Predicted 4|
++---------------+-----------+-----------+-----------+-----------+
+|1              |0          |35471      |2265       |0          |
+|2              |3          |1608442    |215321     |0          |
+|3              |0          |61596      |15805      |0          |
+|4              |0          |44860      |5180       |0          |
++---------------+-----------+-----------+-----------+-----------+
+
+
+PER-CLASS PERFORMANCE
++-------------------+----------+--------+-------+---------+------+-----------+------+------+
+|Model              |Split     |Severity|Support|Precision|Recall|Specificity|F1    |AUC   |
++-------------------+----------+--------+-------+---------+------+-----------+------+------+
+|logistic_regression|train     |1       |27422  |0.0000   |0.0000|1.0000     |0.0000|0.9048|
+|logistic_regression|train     |2       |2843631|0.7052   |0.9912|0.0243     |0.8241|0.6689|
+|logistic_regression|train     |3       |1060870|0.4805   |0.0246|0.9906     |0.0468|0.6751|
+|logistic_regression|train     |4       |119593 |0.0000   |0.0000|1.0000     |0.0000|0.6438|
+|logistic_regression|validation|1       |150    |0.0000   |0.0000|1.0000     |0.0000|0.4656|
+|logistic_regression|validation|2       |1366228|0.8852   |0.9944|0.0095     |0.9367|0.5979|
+|logistic_regression|validation|3       |147033 |0.1622   |0.0102|0.9944     |0.0192|0.6138|
+|logistic_regression|validation|4       |30641  |0.0000   |0.0000|1.0000     |0.0000|0.6039|
+|decision_tree      |train     |1       |27422  |0.0000   |0.0000|1.0000     |0.0000|0.8270|
+|decision_tree      |train     |2       |2843631|0.7021   |0.9931|0.0080     |0.8226|0.4076|
+|decision_tree      |train     |3       |1060870|0.0000   |0.0000|1.0000     |0.0000|0.5990|
+|decision_tree      |train     |4       |119593 |0.0233   |0.0057|0.9927     |0.0092|0.5000|
+|decision_tree      |validation|1       |150    |0.0000   |0.0000|1.0000     |0.0000|0.4561|
+|decision_tree      |validation|2       |1366228|0.8846   |0.9941|0.0035     |0.9361|0.4468|
+|decision_tree      |validation|3       |147033 |0.0000   |0.0000|1.0000     |0.0000|0.5561|
+|decision_tree      |validation|4       |30641  |0.0204   |0.0058|0.9943     |0.0090|0.5000|
+|random_forest      |train     |1       |27422  |1.0000   |0.0000|1.0000     |0.0001|0.9104|
+|random_forest      |train     |2       |2843631|0.7019   |1.0000|0.0000     |0.8248|0.6952|
+|random_forest      |train     |3       |1060870|0.6562   |0.0000|1.0000     |0.0001|0.6947|
+|random_forest      |train     |4       |119593 |0.0000   |0.0000|1.0000     |0.0000|0.5849|
+|random_forest      |validation|1       |150    |0.0000   |0.0000|1.0000     |0.0000|0.4697|
+|random_forest      |validation|2       |1366228|0.8848   |1.0000|0.0000     |0.9389|0.5885|
+|random_forest      |validation|3       |147033 |0.0000   |0.0000|1.0000     |0.0000|0.5945|
+|random_forest      |validation|4       |30641  |0.0000   |0.0000|1.0000     |0.0000|0.5584|
+|gbtree             |train     |1       |27422  |0.6401   |0.1126|0.9996     |0.1915|0.9439|
+|gbtree             |train     |2       |2843631|0.7158   |0.9779|0.0859     |0.8266|0.7114|
+|gbtree             |train     |3       |1060870|0.5555   |0.0848|0.9759     |0.1471|0.7121|
+|gbtree             |train     |4       |119593 |0.4286   |0.0000|1.0000     |0.0001|0.6767|
+|gbtree             |validation|1       |150    |0.0000   |0.0000|0.9993     |0.0000|0.4956|
+|gbtree             |validation|2       |1366228|0.8860   |0.9832|0.0283     |0.9321|0.6028|
+|gbtree             |validation|3       |147033 |0.1589   |0.0291|0.9838     |0.0491|0.6255|
+|gbtree             |validation|4       |30641  |0.0833   |0.0000|1.0000     |0.0001|0.6032|
+|mlp                |train     |1       |27422  |0.0000   |0.0000|1.0000     |0.0000|0.9046|
+|mlp                |train     |2       |2843631|0.7300   |0.8822|0.2319     |0.7989|0.6649|
+|mlp                |train     |3       |1060870|0.4081   |0.2366|0.8783     |0.2995|0.6683|
+|mlp                |train     |4       |119593 |0.0000   |0.0000|1.0000     |0.0000|0.6456|
+|mlp                |validation|1       |150    |0.0000   |0.0000|1.0000     |0.0000|0.4564|
+|mlp                |validation|2       |1366228|0.8919   |0.9033|0.1589     |0.8976|0.6019|
+|mlp                |validation|3       |147033 |0.1545   |0.1685|0.9030     |0.1612|0.6218|
+|mlp                |validation|4       |30641  |0.0000   |0.0000|1.0000     |0.0000|0.5886|
+|mlp                |test      |1       |37736  |0.0000   |0.0000|1.0000     |0.0000|0.6302|
+|mlp                |test      |2       |1823766|0.9189   |0.8819|0.1408     |0.9000|0.5427|
+|mlp                |test      |3       |77401  |0.0662   |0.2042|0.8835     |0.1000|0.6160|
+|mlp                |test      |4       |50040  |0.0000   |0.0000|1.0000     |0.0000|0.5639|
++-------------------+----------+--------+-------+---------+------+-----------+------+------+
+
+ROC figures saved to: /scratch/mtgizaw/cs5644_project/results/phase3_classification/9571814/figures
+
+STRATIFIED TRAINING-FOLD CROSS-VALIDATION
++-------------------+-----+----------------+---------------+
+|Model              |Folds|Mean weighted F1|Std weighted F1|
++-------------------+-----+----------------+---------------+
+|logistic_regression|5    |0.5906          |0.0002         |
+|decision_tree      |5    |0.5776          |0.0001         |
+|random_forest      |5    |0.5790          |0.0001         |
+|gbtree             |5    |0.6202          |0.0005         |
+|mlp                |5    |0.6364          |0.0037         |
++-------------------+-----+----------------+---------------+
+
+
+FINAL CLASSIFIER COMPARISON
++--------------------------+------+----------+---------+-------+--------+-----------+---------+--------------------+
+|model                     |winner|split     |period   |rows   |macro_f1|weighted_f1|macro_auc|high_severity_recall|
++--------------------------+------+----------+---------+-------+--------+-----------+---------+--------------------+
+|mlp                       |True  |train     |2016-2020|4051516|0.2746  |0.6392     |0.7208   |0.2336              |
+|mlp                       |True  |validation|2021     |1544052|0.2647  |0.8096     |0.5672   |0.1590              |
+|mlp                       |True  |test      |2022-2023|1988943|0.2500  |0.8292     |0.5882   |0.1647              |
+|gbtree                    |False |train     |2016-2020|4051516|0.2913  |0.6199     |0.7610   |0.0848              |
+|gbtree                    |False |validation|2021     |1544052|0.2453  |0.8294     |0.5818   |0.0279              |
+|logistic_regression       |False |train     |2016-2020|4051516|0.2177  |0.5907     |0.7231   |0.0245              |
+|logistic_regression       |False |validation|2021     |1544052|0.2390  |0.8306     |0.5703   |0.0095              |
+|decision_tree             |False |train     |2016-2020|4051516|0.2079  |0.5776     |0.5834   |0.0028              |
+|decision_tree             |False |validation|2021     |1544052|0.2363  |0.8285     |0.4897   |0.0035              |
+|random_forest             |False |train     |2016-2020|4051516|0.2062  |0.5789     |0.7213   |0.0000              |
+|random_forest             |False |validation|2021     |1544052|0.2347  |0.8308     |0.5528   |0.0000              |
+|training_majority_baseline|False |validation|2021     |1544052|0.2347  |0.8308     |N/A      |0.0000              |
+|training_majority_baseline|False |test      |2022-2023|1988943|0.2392  |0.8772     |N/A      |0.0000              |
++--------------------------+------+----------+---------+-------+--------+-----------+---------+--------------------+
+
+
+CLASSIFIER RECOMMENDATION
+• Validation-selected classifier: mlp
+• Validation macro F1: 0.2647
+• Test macro F1: 0.2500
+• Macro F1 difference vs. majority baseline on validation: +0.0300
+• Macro F1 difference vs. majority baseline on test: +0.0109
+Recommended classifier for four-class severity prediction: mlp.
+On test, mlp missed 106,456 high-severity cases and raised 217,586 false high-severity alarms.
+Final classifier comparison saved to: /scratch/mtgizaw/cs5644_project/results/phase3_classification/9571814/final_classifier_comparison.csv
+
+Finished : Thu Dec 17 01:34:23 AM EST 2026

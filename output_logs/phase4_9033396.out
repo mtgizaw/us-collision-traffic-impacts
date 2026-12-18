@@ -1,0 +1,72 @@
+Job ID   : 9033396
+Node     : tc299
+Cores    : 64
+Started  : Thu Nov 26 10:33:33 PM EST 2026
+
+Phase IV input: /scratch/mtgizaw/cs5644_project/dataset/phase1_deduplicated/8995058/retained
+Results directory: /scratch/mtgizaw/cs5644_project/results/phase4_clustering/9033396
+Incidents available for clustering: 7,584,511
+Coordinates in the clustering vector: 73
+• k= 2    silhouette=0.27316
+• k= 3    silhouette=0.17034
+• k= 4    silhouette=0.15681
+• k= 5    silhouette=0.12035
+• k= 6    silhouette=0.14724
+• k= 7    silhouette=0.10977
+• k= 8    silhouette=0.13770
+• k= 9    silhouette=0.13379
+• k=10    silhouette=0.13063
+
+SILHOUETTE ANALYSIS
+Highest silhouette score: 0.27316 at k=2
+Silhouette plot saved to: /scratch/mtgizaw/cs5644_project/results/phase4_clustering/9033396/silhouette_by_k.png
+
+WCSS Analysis
+• Peak silhouette: 0.27316 at k=2
+• Largest interior WCSS bend: k=6
+• Normalized gap=0.2378
+• Silhouette=0.14724
+• Selected k=2
+
+WITHIN-CLUSTER SUM OF SQUARES
+  k                WCSS    Silhouette
+  2       81,085,499.06       0.27316
+  3       75,642,776.69       0.17034
+  4       70,178,057.23       0.15681
+  5       67,952,966.94       0.12035
+  6       64,084,585.58       0.14724
+  7       64,482,164.11       0.10977
+  8       60,796,584.63       0.13770
+  9       60,655,608.52       0.13379
+ 10       58,041,304.45       0.13063
+WCSS plot saved to: /scratch/mtgizaw/cs5644_project/results/phase4_clustering/9033396/wcss_by_k.png
+
+GAUSSIAN MIXTURE MODEL
+Fitting 2 components on 7,584,511 incidents
+• EM iterations: 28
+• Training log-likelihood: 792,137,386.86
+
+K-MEANS AND GMM COMPARISON
+• Matched assignment agreement: 53.7%
+• Cluster with the smallest mean gap: 1
+• Mean gap for that cluster: 0.975
+
+SELECTED CLUSTER INTERPRETATION
+• Matched assignment agreement: 53.7%
+• Cluster with the smallest mean gap: 1
+• Mean gap for that cluster: 0.975
+• Temperature(F) accounted for 32.2% of between-cluster squared distance.
+Cluster 0 (4,678,864 incidents): 
+• Most frequent weather was Clear (50.4% vs 44.0% overall), 
+• Most frequent start hour was 16:00 (9.9% vs 7.6% overall), 
+• Crossing was present in 12.6% vs 11.3% overall, 
+• Median recorded duration was 72.2667 minutes, 
+• Severity was 3 or 4 in 19.8% of valid records.
+Cluster 1 (2,905,647 incidents): 
+• Most frequent weather was Cloudy (39.6% vs 40.9% overall), 
+• Most frequent start hour was 07:00 (11.9% vs 7.7% overall), 
+• Crossing was present in 9.2% vs 11.3% overall, 
+• Median recorded duration was 75.0333 minutes, 
+• Severity was 3 or 4 in 19.2% of valid records.
+
+Finished : Thu Nov 26 10:42:59 PM EST 2026

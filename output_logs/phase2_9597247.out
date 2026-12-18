@@ -1,0 +1,1312 @@
+Job ID   : 9597247
+Node     : tc015
+Cores    : 64
+Started  : Thu Dec 17 08:00:44 PM EST 2026
+
+Phase II input dataset: /scratch/mtgizaw/cs5644_project/dataset/phase1_deduplicated/9107102/retained
+Retained rows for Phase II = 7584511
+root
+ |-- ID: string (nullable = true)
+ |-- Source: string (nullable = true)
+ |-- Severity: long (nullable = true)
+ |-- Start_Time: string (nullable = true)
+ |-- End_Time: string (nullable = true)
+ |-- Start_Lat: double (nullable = true)
+ |-- Start_Lng: double (nullable = true)
+ |-- End_Lat: double (nullable = true)
+ |-- End_Lng: double (nullable = true)
+ |-- Distance(mi): double (nullable = true)
+ |-- Description: string (nullable = true)
+ |-- Street: string (nullable = true)
+ |-- City: string (nullable = true)
+ |-- County: string (nullable = true)
+ |-- State: string (nullable = true)
+ |-- Zipcode: string (nullable = true)
+ |-- Country: string (nullable = true)
+ |-- Timezone: string (nullable = true)
+ |-- Airport_Code: string (nullable = true)
+ |-- Weather_Timestamp: string (nullable = true)
+ |-- Temperature(F): double (nullable = true)
+ |-- Wind_Chill(F): double (nullable = true)
+ |-- Humidity(%): double (nullable = true)
+ |-- Pressure(in): double (nullable = true)
+ |-- Visibility(mi): double (nullable = true)
+ |-- Wind_Direction: string (nullable = true)
+ |-- Wind_Speed(mph): double (nullable = true)
+ |-- Precipitation(in): double (nullable = true)
+ |-- Weather_Condition: string (nullable = true)
+ |-- Amenity: boolean (nullable = true)
+ |-- Bump: boolean (nullable = true)
+ |-- Crossing: boolean (nullable = true)
+ |-- Give_Way: boolean (nullable = true)
+ |-- Junction: boolean (nullable = true)
+ |-- No_Exit: boolean (nullable = true)
+ |-- Railway: boolean (nullable = true)
+ |-- Roundabout: boolean (nullable = true)
+ |-- Station: boolean (nullable = true)
+ |-- Stop: boolean (nullable = true)
+ |-- Traffic_Calming: boolean (nullable = true)
+ |-- Traffic_Signal: boolean (nullable = true)
+ |-- Turning_Loop: boolean (nullable = true)
+ |-- Sunrise_Sunset: string (nullable = true)
+ |-- Civil_Twilight: string (nullable = true)
+ |-- Nautical_Twilight: string (nullable = true)
+ |-- Astronomical_Twilight: string (nullable = true)
+ |-- Incident_Duration: double (nullable = true)
+ |-- Hour_Of_Day: integer (nullable = true)
+ |-- Day_Of_Week: string (nullable = true)
+ |-- Month: string (nullable = true)
+
+
+SPLIT COUNTS BY YEAR
++----------+----+---------+
+|Split     |Year|Rows     |
++----------+----+---------+
+|Train     |2016|406,925  |
+|Train     |2017|711,241  |
+|Train     |2018|885,640  |
+|Train     |2019|947,651  |
+|Train     |2020|1,100,059|
+|Validation|2021|1,544,052|
+|Test      |2022|1,744,911|
+|Test      |2023|244,032  |
++----------+----+---------+
+
+
+TRAINING-SPLIT WEATHER STATISTICS
+Temperature(F)
+• Median = 64.0
+• Mean after imputation = 61.7603
+• Standard deviation after imputation = 18.3487
+Wind_Chill(F)
+• Median = 58.0
+• Mean after imputation = 56.3809
+• Standard deviation after imputation = 16.9058
+Humidity(%)
+• Median = 68.0
+• Mean after imputation = 65.7154
+• Standard deviation after imputation = 22.4476
+Pressure(in)
+• Median = 29.93
+• Mean after imputation = 29.7072
+• Standard deviation after imputation = 0.8412
+Visibility(mi)
+• Median = 10.0
+• Mean after imputation = 9.0476
+• Standard deviation after imputation = 2.2908
+Wind_Speed(mph)
+• Median = 7.0
+• Mean after imputation = 7.8318
+• Standard deviation after imputation = 4.7789
+Precipitation(in)
+• Median = 0.0
+• Mean after imputation = 0.0065
+• Standard deviation after imputation = 0.117
+
+CATEGORY ENCODING SUMMARY
+Weather_Condition_Broader
+• Number of known Categories = 24
+• Number of indicators = 23
+• Reference category: Cloudy
+Weather_Intensity
+• Number of known Categories = 3
+• Number of indicators = 2
+• Reference category: Not specified
+Wind_Direction_Standardized
+• Number of known Categories = 19
+• Number of indicators = 18
+• Reference category: Calm
+Sunrise_Sunset
+• Number of known Categories = 3
+• Number of indicators = 2
+• Reference category: Day
+
+SPLIT SIZES AND FEATURE COUNTS
+Train (2016-2020)
+• Number of records = 4051516
+• Share of records = 53.42
+• Number of predictor entries = 72
+Validation (2021)
+• Number of records = 1544052
+• Share of records = 20.36
+• Number of predictor entries = 72
+Test (2022-2023)
+• Number of records = 1988943
+• Share of records = 26.22
+• Number of predictor entries = 72
+
+ROWS WITH CATEGORIES NOT SEEN DURING TRAINING
+Weather_Condition_Broader
+• Train: 0
+• Validation: 0
+• Test: 5
+Weather_Intensity
+• Train: 0
+• Validation: 0
+• Test: 0
+Wind_Direction_Standardized
+• Train: 0
+• Validation: 0
+• Test: 0
+Sunrise_Sunset
+• Train: 0
+• Validation: 0
+• Test: 0
+
+TRAINING CATEGORY LABELS AND INDEX ORDER
+Weather_Condition_Broader
+• 0: Tornado is a(n) Indicator
+• 1: Hail with Thunder is a(n) Indicator
+• 2: Wintry Mix with Thunder is a(n) Indicator
+• 3: Funnel Cloud is a(n) Indicator
+• 4: Volcanic Ash is a(n) Indicator
+• 5: Hail is a(n) Indicator
+• 6: Snow with Thunder is a(n) Indicator
+• 7: Squalls is a(n) Indicator
+• 8: Drizzle with Fog is a(n) Indicator
+• 9: Sleet is a(n) Indicator
+• 10: Blowing Snow is a(n) Indicator
+• 11: Dusty is a(n) Indicator
+• 12: Wintry Mix is a(n) Indicator
+• 13: Freezing Rain is a(n) Indicator
+• 14: Smoke is a(n) Indicator
+• 15: Rain with Thunder is a(n) Indicator
+• 16: Thunder is a(n) Indicator
+• 17: Haze is a(n) Indicator
+• 18: Fog is a(n) Indicator
+• 19: Snow is a(n) Indicator
+• 20: Unknown is a(n) Indicator
+• 21: Rain is a(n) Indicator
+• 22: Clear is a(n) Indicator
+• 23: Cloudy is a(n) Reference
+Weather_Intensity
+• 0: Heavy is a(n) Indicator
+• 1: Light is a(n) Indicator
+• 2: Not specified is a(n) Reference
+Wind_Direction_Standardized
+• 0: Unknown is a(n) Indicator
+• 1: ESE is a(n) Indicator
+• 2: ENE is a(n) Indicator
+• 3: NNE is a(n) Indicator
+• 4: NE is a(n) Indicator
+• 5: SE is a(n) Indicator
+• 6: NNW is a(n) Indicator
+• 7: WSW is a(n) Indicator
+• 8: SSE is a(n) Indicator
+• 9: NW is a(n) Indicator
+• 10: SW is a(n) Indicator
+• 11: E is a(n) Indicator
+• 12: WNW is a(n) Indicator
+• 13: Variable is a(n) Indicator
+• 14: SSW is a(n) Indicator
+• 15: N is a(n) Indicator
+• 16: W is a(n) Indicator
+• 17: S is a(n) Indicator
+• 18: Calm is a(n) Reference
+Sunrise_Sunset
+• 0: Unknown is a(n) Indicator
+• 1: Night is a(n) Indicator
+• 2: Day is a(n) Reference
+Regression Results Directory: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247
+
+DURATION LABEL CHECKS BY SPLIT
++----------+-------+-------+----------+---+--------+--------+----+
+|split     |rows   |missing|nonnumeric|nan|infinite|negative|zero|
++----------+-------+-------+----------+---+--------+--------+----+
+|train     |4051516|0      |0         |0  |0       |0       |0   |
+|validation|1544052|0      |0         |0  |0       |0       |0   |
+|test      |1988943|0      |0         |0  |0       |0       |0   |
++----------+-------+-------+----------+---+--------+--------+----+
+
+
+TRAINING DURATION STATISTICS
+min: 1.2167
+max: 2812939.0
+mean: 249.9648
+stddev: 9945.2661
+
+TRAINING DURATION PERCENTILES
+0.0th percentile: 1.2167
+1.0th percentile: 22.4167
+5.0th percentile: 29.1333
+10.0th percentile: 29.4667
+25.0th percentile: 29.7667
+50.0th percentile: 45.0
+75.0th percentile: 92.7167
+90.0th percentile: 360.0
+95.0th percentile: 360.0
+99.0th percentile: 558.4333
+100.0th percentile: 2812939.0
+
+VERIFIED ASSEMBLER INPUTS
+Temperature(F)_Imputed
+Wind_Chill(F)_Imputed
+Humidity(%)_Imputed
+Pressure(in)_Imputed
+Visibility(mi)_Imputed
+Wind_Speed(mph)_Imputed
+Precipitation(in)_Imputed
+Amenity
+Bump
+Crossing
+Give_Way
+Junction
+No_Exit
+Railway
+Roundabout
+Station
+Stop
+Traffic_Calming
+Traffic_Signal
+Weather_Windy_Reported
+Weather_Nearby_Reported
+Hour_Of_Day_sin
+Hour_Of_Day_cos
+Day_Of_Week_sin
+Day_Of_Week_cos
+Month_sin
+Month_cos
+Weather_Condition_Broader_Encoded
+Weather_Intensity_Encoded
+Wind_Direction_Standardized_Encoded
+Sunrise_Sunset_Encoded
+
+FEATURE VECTOR POSITIONS
+1 Temperature(F)_Imputed
+2 Wind_Chill(F)_Imputed
+3 Humidity(%)_Imputed
+4 Pressure(in)_Imputed
+5 Visibility(mi)_Imputed
+6 Wind_Speed(mph)_Imputed
+7 Precipitation(in)_Imputed
+8 Amenity
+9 Bump
+10 Crossing
+11 Give_Way
+12 Junction
+13 No_Exit
+14 Railway
+15 Roundabout
+16 Station
+17 Stop
+18 Traffic_Calming
+19 Traffic_Signal
+20 Weather_Windy_Reported
+21 Weather_Nearby_Reported
+22 Hour_Of_Day_sin
+23 Hour_Of_Day_cos
+24 Day_Of_Week_sin
+25 Day_Of_Week_cos
+26 Month_sin
+27 Month_cos
+28 Weather_Condition_Broader_Encoded_Tornado
+29 Weather_Condition_Broader_Encoded_Hail with Thunder
+30 Weather_Condition_Broader_Encoded_Wintry Mix with Thunder
+31 Weather_Condition_Broader_Encoded_Funnel Cloud
+32 Weather_Condition_Broader_Encoded_Volcanic Ash
+33 Weather_Condition_Broader_Encoded_Hail
+34 Weather_Condition_Broader_Encoded_Snow with Thunder
+35 Weather_Condition_Broader_Encoded_Squalls
+36 Weather_Condition_Broader_Encoded_Drizzle with Fog
+37 Weather_Condition_Broader_Encoded_Sleet
+38 Weather_Condition_Broader_Encoded_Blowing Snow
+39 Weather_Condition_Broader_Encoded_Dusty
+40 Weather_Condition_Broader_Encoded_Wintry Mix
+41 Weather_Condition_Broader_Encoded_Freezing Rain
+42 Weather_Condition_Broader_Encoded_Smoke
+43 Weather_Condition_Broader_Encoded_Rain with Thunder
+44 Weather_Condition_Broader_Encoded_Thunder
+45 Weather_Condition_Broader_Encoded_Haze
+46 Weather_Condition_Broader_Encoded_Fog
+47 Weather_Condition_Broader_Encoded_Snow
+48 Weather_Condition_Broader_Encoded_Unknown
+49 Weather_Condition_Broader_Encoded_Rain
+50 Weather_Condition_Broader_Encoded_Clear
+51 Weather_Intensity_Encoded_Heavy
+52 Weather_Intensity_Encoded_Light
+53 Wind_Direction_Standardized_Encoded_Unknown
+54 Wind_Direction_Standardized_Encoded_ESE
+55 Wind_Direction_Standardized_Encoded_ENE
+56 Wind_Direction_Standardized_Encoded_NNE
+57 Wind_Direction_Standardized_Encoded_NE
+58 Wind_Direction_Standardized_Encoded_SE
+59 Wind_Direction_Standardized_Encoded_NNW
+60 Wind_Direction_Standardized_Encoded_WSW
+61 Wind_Direction_Standardized_Encoded_SSE
+62 Wind_Direction_Standardized_Encoded_NW
+63 Wind_Direction_Standardized_Encoded_SW
+64 Wind_Direction_Standardized_Encoded_E
+65 Wind_Direction_Standardized_Encoded_WNW
+66 Wind_Direction_Standardized_Encoded_Variable
+67 Wind_Direction_Standardized_Encoded_SSW
+68 Wind_Direction_Standardized_Encoded_N
+69 Wind_Direction_Standardized_Encoded_W
+70 Wind_Direction_Standardized_Encoded_S
+71 Sunrise_Sunset_Encoded_Unknown
+72 Sunrise_Sunset_Encoded_Night
+
+REFERENCE CATEGORIES
+Weather_Condition_Broader = Cloudy
+Weather_Intensity = Not specified
+Wind_Direction_Standardized = Calm
+Sunrise_Sunset = Day
+
+TRAINING MATRIX CHECKS
+Training rows = 4051516
+Predictor columns = 72
+Constant predictors: None
+Design rank with intercept = 73
+Expected design rank = 73
+Residual DOF = 4051443
+
+TRAINING AND VALIDATION PERFORMANCE
++-------------+----------+---------+----------+-------+-----------+--------------+----------+---------+
+|model        |split     |rows     |predictors|r2     |adjusted_r2|mse           |rmse      |mae      |
++-------------+----------+---------+----------+-------+-----------+--------------+----------+---------+
+|Training Mean|train     |4,051,516|0         |0.0    |0.0        |98908292.7092 |9945.2648 |336.2652 |
+|OLS          |train     |4,051,516|72        |0.0004 |0.0003     |98873670.3477 |9943.524  |363.0703 |
+|Training Mean|validation|1,544,052|0         |-0.0012|N/A        |444856383.159 |21091.6188|1016.4311|
+|OLS          |validation|1,544,052|72        |-0.0004|N/A        |444498943.7628|21083.1436|1092.4401|
++-------------+----------+---------+----------+-------+-----------+--------------+----------+---------+
+
+Metrics saved to /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/regression_train_val_metrics.csv
+
+VALIDATION ERROR COMPARISON
+MSE:
+• OLS = 444498943.762819
+• Baseline = 444856383.159014
+• Absolute difference = 357439.396195 squared minutes
+RMSE:
+• OLS = 21083.143593
+• Baseline = 21091.618789
+• Absolute difference = 8.475196 minutes
+MAE:
+• OLS = 1092.440092
+• Baseline = 1016.431098
+• Absolute difference = 76.008994 minutes
+
+OLS TRAINING COEFFICIENT TESTS AND 95% CONFIDENCE INTERVALS
++---------------------------------------------------------+-----------+--------------+-----------+---------------+------------+------------+--------+
+|Term                                                     |Coefficient|Standard error|t-statistic|2-sided p-value|95% CI lower|95% CI upper|p < 0.05|
++---------------------------------------------------------+-----------+--------------+-----------+---------------+------------+------------+--------+
+|Temperature(F)_Imputed                                   |-0.383181  |0.612192      |-0.625915  |0.53137        |-1.58306    |0.816695    |No      |
+|Wind_Chill(F)_Imputed                                    |3.82961    |0.54022       |7.08899    |1.35118e-12    |2.7708      |4.88842     |Yes     |
+|Humidity(%)_Imputed                                      |2.07642    |0.309842      |6.70154    |2.06267e-11    |1.46914     |2.68369     |Yes     |
+|Pressure(in)_Imputed                                     |-23.6934   |6.14888       |-3.85329   |0.000116544    |-35.745     |-11.6418    |Yes     |
+|Visibility(mi)_Imputed                                   |16.1365    |3.29976       |4.8902     |1.00736e-06    |9.6691      |22.6039     |Yes     |
+|Wind_Speed(mph)_Imputed                                  |3.38001    |1.27829       |2.64415    |0.00818962     |0.874593    |5.88542     |Yes     |
+|Precipitation(in)_Imputed                                |5.94846    |42.8627       |0.138779   |0.889624       |-78.0609    |89.9578     |No      |
+|Amenity                                                  |4.16175    |44.137        |0.0942918  |0.924877       |-82.3451    |90.6686     |No      |
+|Bump                                                     |-102.987   |335.473       |-0.30699   |0.758851       |-760.503    |554.529     |No      |
+|Crossing                                                 |-41.7936   |17.8359       |-2.34324   |0.0191174      |-76.7513    |-6.83597    |Yes     |
+|Give_Way                                                 |-75.7663   |66.071        |-1.14674   |0.251489       |-205.263    |53.7305     |No      |
+|Junction                                                 |130.291    |18.1825       |7.16575    |7.73723e-13    |94.6541     |165.928     |Yes     |
+|No_Exit                                                  |-60.5578   |98.3868       |-0.615507  |0.53822        |-253.392    |132.277     |No      |
+|Railway                                                  |74.8902    |51.7784       |1.44636    |0.148077       |-26.5936    |176.374     |No      |
+|Roundabout                                               |-296.895   |852.757       |-0.348159  |0.727721       |-1968.27    |1374.48     |No      |
+|Station                                                  |-70.7656   |32.2941       |-2.19129   |0.028431       |-134.061    |-7.47038    |Yes     |
+|Stop                                                     |-107.003   |30.2461       |-3.53775   |0.000403558    |-166.285    |-47.7219    |Yes     |
+|Traffic_Calming                                          |-53.1327   |211.821       |-0.250838  |0.801939       |-468.294    |362.028     |No      |
+|Traffic_Signal                                           |-141.573   |14.8607       |-9.5267    |1.62449e-21    |-170.7      |-112.447    |Yes     |
+|Weather_Windy_Reported                                   |95.6547    |58.1426       |1.64517    |0.099934       |-18.3027    |209.612     |No      |
+|Weather_Nearby_Reported                                  |150.028    |162.513       |0.923174   |0.355917       |-168.492    |468.547     |No      |
+|Hour_Of_Day_sin                                          |-12.6461   |7.39104       |-1.71101   |0.0870797      |-27.1323    |1.84005     |No      |
+|Hour_Of_Day_cos                                          |151.438    |14.7679       |10.2545    |1.12993e-24    |122.494     |180.383     |Yes     |
+|Day_Of_Week_sin                                          |-12.3244   |6.7978        |-1.813     |0.0698316      |-25.6479    |0.999025    |No      |
+|Day_Of_Week_cos                                          |8.50696    |7.75423       |1.09707    |0.272609       |-6.69105    |23.705      |No      |
+|Month_sin                                                |-83.9361   |7.17559       |-11.6974   |1.31496e-31    |-98.0001    |-69.8722    |Yes     |
+|Month_cos                                                |89.2187    |10.3006       |8.66151    |4.65741e-18    |69.0299     |109.408     |Yes     |
+|Weather_Condition_Broader_Encoded_Tornado                |-123.525   |5741.03       |-0.0215161 |0.982834       |-11375.7    |11128.7     |No      |
+|Weather_Condition_Broader_Encoded_Hail with Thunder      |-222.668   |3315.21       |-0.0671656 |0.94645        |-6720.36    |6275.02     |No      |
+|Weather_Condition_Broader_Encoded_Wintry Mix with Thunder|-208.22    |2998.34       |-0.069445  |0.944635       |-6084.86    |5668.42     |No      |
+|Weather_Condition_Broader_Encoded_Funnel Cloud           |-46.7654   |2281.26       |-0.0204998 |0.983645       |-4517.95    |4424.42     |No      |
+|Weather_Condition_Broader_Encoded_Volcanic Ash           |-84.5749   |2120.11       |-0.0398917 |0.968179       |-4239.92    |4070.77     |No      |
+|Weather_Condition_Broader_Encoded_Hail                   |-115.293   |1680.86       |-0.0685915 |0.945315       |-3409.72    |3179.13     |No      |
+|Weather_Condition_Broader_Encoded_Snow with Thunder      |-77.6913   |1436.19       |-0.0540954 |0.956859       |-2892.57    |2737.19     |No      |
+|Weather_Condition_Broader_Encoded_Squalls                |-208.165   |1406.61       |-0.147991  |0.88235        |-2965.06    |2548.73     |No      |
+|Weather_Condition_Broader_Encoded_Drizzle with Fog       |-159.445   |781.831       |-0.203938  |0.838402       |-1691.81    |1372.92     |No      |
+|Weather_Condition_Broader_Encoded_Sleet                  |-104.822   |491.005       |-0.213485  |0.830949       |-1067.18    |857.531     |No      |
+|Weather_Condition_Broader_Encoded_Blowing Snow           |-8.88869   |475.483       |-0.018694  |0.985085       |-940.819    |923.042     |No      |
+|Weather_Condition_Broader_Encoded_Dusty                  |-96.8676   |474.279       |-0.204242  |0.838164       |-1026.44    |832.701     |No      |
+|Weather_Condition_Broader_Encoded_Wintry Mix             |-183.461   |201.794       |-0.909149  |0.363271       |-578.969    |212.048     |No      |
+|Weather_Condition_Broader_Encoded_Freezing Rain          |-49.5525   |184.931       |-0.267951  |0.788737       |-412.01     |312.905     |No      |
+|Weather_Condition_Broader_Encoded_Smoke                  |93.5116    |113.801       |0.821714   |0.41124        |-129.534    |316.557     |No      |
+|Weather_Condition_Broader_Encoded_Rain with Thunder      |-72.9459   |95.2271       |-0.766021  |0.443664       |-259.588    |113.696     |No      |
+|Weather_Condition_Broader_Encoded_Thunder                |7.40602    |79.7569       |0.0928575  |0.926017       |-148.915    |163.727     |No      |
+|Weather_Condition_Broader_Encoded_Haze                   |-43.5644   |49.7928       |-0.874913  |0.381621       |-141.157    |54.0278     |No      |
+|Weather_Condition_Broader_Encoded_Fog                    |102.34     |51.4163       |1.99041    |0.0465459      |1.56538     |203.114     |Yes     |
+|Weather_Condition_Broader_Encoded_Snow                   |-29.5304   |62.9907       |-0.468806  |0.639208       |-152.99     |93.9291     |No      |
+|Weather_Condition_Broader_Encoded_Unknown                |-5.39709   |50.9362       |-0.105958  |0.915616       |-105.23     |94.436      |No      |
+|Weather_Condition_Broader_Encoded_Rain                   |-85.149    |44.023        |-1.9342    |0.0530892      |-171.432    |1.13444     |No      |
+|Weather_Condition_Broader_Encoded_Clear                  |29.7645    |11.5258       |2.58243    |0.00981063     |7.17444     |52.3546     |Yes     |
+|Weather_Intensity_Encoded_Heavy                          |95.2396    |72.8618       |1.30713    |0.19117        |-47.5669    |238.046     |No      |
+|Weather_Intensity_Encoded_Light                          |-15.3071   |44.3901       |-0.344832  |0.730221       |-102.31     |71.6959     |No      |
+|Wind_Direction_Standardized_Encoded_Unknown              |232.823    |56.5743       |4.11535    |3.86599e-05    |121.94      |343.707     |Yes     |
+|Wind_Direction_Standardized_Encoded_ESE                  |181.181    |30.3895       |5.96197    |2.49234e-09    |121.619     |240.743     |Yes     |
+|Wind_Direction_Standardized_Encoded_ENE                  |362.31     |30.28         |11.9653    |5.40661e-33    |302.962     |421.657     |Yes     |
+|Wind_Direction_Standardized_Encoded_NNE                  |202.829    |30.0719       |6.7448     |1.53258e-11    |143.889     |261.769     |Yes     |
+|Wind_Direction_Standardized_Encoded_NE                   |176.753    |30.0175       |5.88834    |3.90125e-09    |117.92      |235.586     |Yes     |
+|Wind_Direction_Standardized_Encoded_SE                   |119.577    |29.0758       |4.11259    |3.91248e-05    |62.5893     |176.564     |Yes     |
+|Wind_Direction_Standardized_Encoded_NNW                  |94.1136    |27.9968       |3.36159    |0.000774968    |39.2409     |148.986     |Yes     |
+|Wind_Direction_Standardized_Encoded_WSW                  |66.0831    |27.1267       |2.43609    |0.014847       |12.9157     |119.25      |Yes     |
+|Wind_Direction_Standardized_Encoded_SSE                  |110.465    |27.0423       |4.08491    |4.40947e-05    |57.4634     |163.467     |Yes     |
+|Wind_Direction_Standardized_Encoded_NW                   |95.9305    |27.1781       |3.5297     |0.000416033    |42.6624     |149.199     |Yes     |
+|Wind_Direction_Standardized_Encoded_SW                   |6.34719    |26.7104       |0.23763    |0.812168       |-46.0042    |58.6986     |No      |
+|Wind_Direction_Standardized_Encoded_E                    |152.502    |26.3264       |5.79273    |6.92569e-09    |100.903     |204.101     |Yes     |
+|Wind_Direction_Standardized_Encoded_WNW                  |74.2198    |26.8929       |2.75984    |0.00578308     |21.5108     |126.929     |Yes     |
+|Wind_Direction_Standardized_Encoded_Variable             |69.1525    |26.1634       |2.6431     |0.0082152      |17.8731     |120.432     |Yes     |
+|Wind_Direction_Standardized_Encoded_SSW                  |102.764    |26.2267       |3.91829    |8.9182e-05     |51.3603     |154.167     |Yes     |
+|Wind_Direction_Standardized_Encoded_N                    |121.09     |24.1336       |5.01747    |5.23587e-07    |73.7886     |168.391     |Yes     |
+|Wind_Direction_Standardized_Encoded_W                    |87.1979    |23.5074       |3.70939    |0.000207765    |41.1243     |133.272     |Yes     |
+|Wind_Direction_Standardized_Encoded_S                    |-6.87674   |22.712        |-0.30278   |0.762058       |-51.3914    |37.638      |No      |
+|Sunrise_Sunset_Encoded_Unknown                           |3414.08    |480.831       |7.10037    |1.24443e-12    |2471.67     |4356.49     |Yes     |
+|Sunrise_Sunset_Encoded_Night                             |-1.15126   |18.4141       |-0.0625207 |0.950148       |-37.2423    |34.9398     |No      |
+|Intercept                                                |417.754    |183.505       |2.27653    |0.0228142      |58.0916     |777.417     |Yes     |
++---------------------------------------------------------+-----------+--------------+-----------+---------------+------------+------------+--------+
+
+
+OVERALL OLS F-TEST ON TRAINING DATA
+Significance level = 0.05
+Numerator DOF = 72
+Denominator DOF = 4051443
+F-statistic = 19.7039
+p-value = 0.0
+
+REVIEW OF OLS RESULTS
+• Training R2 = 0.0003500450830030699
+• Training adjusted R2 = 0.00033227985793282677
+• Training MSE = 98873670.3477 squared minutes
+• Training RMSE = 9943.524 minutes
+• Training MAE = 363.0703 minutes
+• Validation MSE = 444498943.7628 squared minutes
+• Validation RMSE = 21083.1436 minutes
+• Validation MAE = 1092.4401 minutes
+
+VALIDATION RMSE COMPARISON
+• Training-mean baseline = 21091.6188 minutes
+• OLS = 21083.1436 minutes
+• Difference = -8.4752 minutes
+
+OLS SLOPE ESTIMATES AND UNCERTAINTY
+• 95% intervals that are positive = 26
+• 95% intervals that are negative = 6
+• 95% intervals that include zero = 40
+• Undefined intervals = 0
+
+OVERALL TRAINING F-TEST
+F(72, 4051443) = 19.703949; p = 0.0
+OLS review saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/ols_review.csv
+
+TRAINING RECORDS PER CROSS-VALIDATION FOLD
+Fold 0: 810844 training records
+Fold 1: 810255 training records
+Fold 2: 809595 training records
+Fold 3: 811510 training records
+Fold 4: 809312 training records
+
+TRAINING CROSS-VALIDATION SCORES
++-----------+--------+---------------+-----------------+-----------------+--------+
+|model      |regParam|elasticNetParam|cv_mean_error    |cv_std_error     |selected|
++-----------+--------+---------------+-----------------+-----------------+--------+
+|Elastic Net|0.001   |0.25           |9928.969859675997|542.97892313416  |false   |
+|Elastic Net|0.001   |0.5            |9928.969872362988|542.9789533930929|false   |
+|Elastic Net|0.001   |0.75           |9928.969870294304|542.9789558280122|false   |
+|Elastic Net|0.01    |0.25           |9928.969849794054|542.9789821129642|false   |
+|Elastic Net|0.01    |0.5            |9928.969777098906|542.9789808363245|false   |
+|Elastic Net|0.01    |0.75           |9928.969790442356|542.9790091104423|false   |
+|Elastic Net|0.02    |0.25           |9928.969776836824|542.9789812189584|false   |
+|Elastic Net|0.02    |0.5            |9928.969769840096|542.979047459413 |false   |
+|Elastic Net|0.02    |0.75           |9928.969742438636|542.9791178805289|false   |
+|Elastic Net|0.03    |0.25           |9928.969789773617|542.9790097385951|false   |
+|Elastic Net|0.03    |0.5            |9928.969742170393|542.9791182995979|false   |
+|Elastic Net|0.03    |0.75           |9928.969676413088|542.9792282555538|false   |
+|Elastic Net|0.04    |0.25           |9928.969768380171|542.9790468094271|false   |
+|Elastic Net|0.04    |0.5            |9928.969693535139|542.979185426917 |false   |
+|Elastic Net|0.04    |0.75           |9928.969591869542|542.9793540006058|false   |
+|Elastic Net|0.05    |0.25           |9928.969747178166|542.979078414214 |false   |
+|Elastic Net|0.05    |0.5            |9928.969625301415|542.9792656276945|false   |
+|Elastic Net|0.05    |0.75           |9928.96953831176 |542.9794488734099|false   |
+|Elastic Net|0.06    |0.25           |9928.969738999967|542.9791192674494|false   |
+|Elastic Net|0.06    |0.5            |9928.969591220362|542.9793546378174|false   |
+|Elastic Net|0.06    |0.75           |9928.969464345635|542.9795506041285|false   |
+|Elastic Net|0.07    |0.25           |9928.969714600002|542.9791483729593|false   |
+|Elastic Net|0.07    |0.5            |9928.969552469029|542.9794120386495|false   |
+|Elastic Net|0.07    |0.75           |9928.969410944792|542.9796688736355|false   |
+|Elastic Net|0.08    |0.25           |9928.96969166007 |542.9791874785468|false   |
+|Elastic Net|0.08    |0.5            |9928.969508980043|542.9794867393163|false   |
+|Elastic Net|0.08    |0.75           |9928.969352831118|542.9797932077726|false   |
+|Elastic Net|0.09    |0.25           |9928.969671784027|542.9792247457627|false   |
+|Elastic Net|0.09    |0.5            |9928.969465740676|542.9795554297416|false   |
+|Elastic Net|0.09    |0.75           |9928.96928814166 |542.9798903269115|false   |
+|Elastic Net|0.091   |0.25           |9928.969671599983|542.9792316819437|false   |
+|Elastic Net|0.091   |0.5            |9928.969453850452|542.9795638349925|false   |
+|Elastic Net|0.091   |0.75           |9928.969281159161|542.9799030440381|false   |
+|Elastic Net|0.092   |0.25           |9928.969670934199|542.9792380490129|false   |
+|Elastic Net|0.092   |0.5            |9928.969450521618|542.9795727377341|false   |
+|Elastic Net|0.092   |0.75           |9928.969278294255|542.979914023831 |false   |
+|Elastic Net|0.093   |0.25           |9928.969660291197|542.9792432905084|false   |
+|Elastic Net|0.093   |0.5            |9928.969446985839|542.9795791972448|false   |
+|Elastic Net|0.093   |0.75           |9928.969271522028|542.9799250903268|false   |
+|Elastic Net|0.094   |0.25           |9928.969658409827|542.9792479504524|false   |
+|Elastic Net|0.094   |0.5            |9928.969457871577|542.9796103219765|false   |
+|Elastic Net|0.094   |0.75           |9928.969253917265|542.9799169196576|false   |
+|Elastic Net|0.095   |0.25           |9928.969656631156|542.9792522031183|false   |
+|Elastic Net|0.095   |0.5            |9928.969444166543|542.9796002160938|false   |
+|Elastic Net|0.095   |0.75           |9928.969249024203|542.9799276240474|false   |
+|Elastic Net|0.096   |0.25           |9928.969657931111|542.9792570533268|false   |
+|Elastic Net|0.096   |0.5            |9928.969442022852|542.9796093451931|false   |
+|Elastic Net|0.096   |0.75           |9928.969245746737|542.9799394684998|false   |
+|Elastic Net|0.097   |0.25           |9928.96965414767 |542.9792606867205|false   |
+|Elastic Net|0.097   |0.5            |9928.96943571019 |542.9796057377268|false   |
+|Elastic Net|0.097   |0.75           |9928.969232455896|542.97995226997  |false   |
+|Elastic Net|0.098   |0.25           |9928.969652386331|542.9792648663214|false   |
+|Elastic Net|0.098   |0.5            |9928.969448956306|542.9796342824015|false   |
+|Elastic Net|0.098   |0.75           |9928.969227041085|542.979964088326 |false   |
+|Elastic Net|0.099   |0.25           |9928.969650082017|542.979267972077 |false   |
+|Elastic Net|0.099   |0.5            |9928.96943544876 |542.9796296070951|false   |
+|Elastic Net|0.099   |0.75           |9928.96922573223 |542.9799810785668|false   |
+|Elastic Net|0.1     |0.25           |9928.96963094499 |542.9792674369545|false   |
+|Elastic Net|0.1     |0.5            |9928.969436348367|542.9796495522306|false   |
+|Elastic Net|0.1     |0.75           |9928.969222352713|542.9799923236013|false   |
+|Elastic Net|1.0     |0.25           |9928.968463377216|542.9824938061508|false   |
+|Elastic Net|1.0     |0.5            |9928.96845601363 |542.9860803494995|true    |
+|Elastic Net|1.0     |0.75           |9928.969162479721|542.9896319031769|false   |
+|Elastic Net|10.0    |0.25           |9928.992159145357|543.0126242371296|false   |
+|Elastic Net|10.0    |0.5            |9929.030598014946|543.0414223154762|false   |
+|Elastic Net|10.0    |0.75           |9929.079948740833|543.0708263972396|false   |
+|Elastic Net|100.0   |0.25           |9929.522807929963|543.1596227010522|false   |
+|Elastic Net|100.0   |0.5            |9929.908860255306|543.1694677475155|false   |
+|Elastic Net|100.0   |0.75           |9930.295998960974|543.1596111659643|false   |
+|Elastic Net|1000.0  |0.25           |9930.501892947566|543.1487786551404|false   |
+|Elastic Net|1000.0  |0.5            |9930.501892947566|543.1487786551404|false   |
+|Elastic Net|1000.0  |0.75           |9930.501892947565|543.14877865514  |false   |
+|Elastic Net|10000.0 |0.25           |9930.501892947566|543.1487786551404|false   |
+|Elastic Net|10000.0 |0.5            |9930.501892947566|543.1487786551404|false   |
+|Elastic Net|10000.0 |0.75           |9930.501892947566|543.1487786551398|false   |
+|Elastic Net|100000.0|0.25           |9930.501892947566|543.1487786551398|false   |
+|Elastic Net|100000.0|0.5            |9930.501892947566|543.1487786551404|false   |
+|Elastic Net|100000.0|0.75           |9930.501892947566|543.1487786551398|false   |
+|Lasso      |0.001   |1.0            |9928.969869765318|542.9789569286461|false   |
+|Lasso      |0.01    |1.0            |9928.969770131598|542.9790470699188|false   |
+|Lasso      |0.02    |1.0            |9928.969689906447|542.9791840993274|false   |
+|Lasso      |0.03    |1.0            |9928.969594736172|542.9793537707286|false   |
+|Lasso      |0.04    |1.0            |9928.969510048602|542.9794851545413|false   |
+|Lasso      |0.05    |1.0            |9928.969442195801|542.9796469155217|false   |
+|Lasso      |0.06    |1.0            |9928.96935338225 |542.9797924644721|false   |
+|Lasso      |0.07    |1.0            |9928.969271382539|542.9799265862582|false   |
+|Lasso      |0.08    |1.0            |9928.969193608751|542.9800774112083|false   |
+|Lasso      |0.09    |1.0            |9928.969104835869|542.9801919530902|false   |
+|Lasso      |0.091   |1.0            |9928.969096925735|542.9802059314987|false   |
+|Lasso      |0.092   |1.0            |9928.969090452414|542.9802189068162|false   |
+|Lasso      |0.093   |1.0            |9928.969076160945|542.9802345757639|false   |
+|Lasso      |0.094   |1.0            |9928.969072062471|542.9802464993016|false   |
+|Lasso      |0.095   |1.0            |9928.969067565993|542.9802608169946|false   |
+|Lasso      |0.096   |1.0            |9928.969080133314|542.9803031945861|false   |
+|Lasso      |0.097   |1.0            |9928.969073343698|542.9803170018604|false   |
+|Lasso      |0.098   |1.0            |9928.969069463019|542.9803332857689|false   |
+|Lasso      |0.099   |1.0            |9928.969066365651|542.9803496991373|false   |
+|Lasso      |0.1     |1.0            |9928.969059403396|542.9803627691507|true    |
+|Lasso      |1.0     |1.0            |9928.970925240787|542.9930169875535|false   |
+|Lasso      |10.0    |1.0            |9929.140220658364|543.0968971198553|false   |
+|Lasso      |100.0   |1.0            |9930.495647373667|543.1487105811891|false   |
+|Lasso      |1000.0  |1.0            |9930.501892947566|543.1487786551398|false   |
+|Lasso      |10000.0 |1.0            |9930.501892947565|543.14877865514  |false   |
+|Lasso      |100000.0|1.0            |9930.501892947566|543.1487786551404|false   |
+|Ridge      |0.001   |0.0            |9928.969876507545|542.9789436602618|false   |
+|Ridge      |0.01    |0.0            |9928.969876234842|542.9789439983117|false   |
+|Ridge      |0.02    |0.0            |9928.96987593185 |542.9789443739218|false   |
+|Ridge      |0.03    |0.0            |9928.969875628887|542.9789447495306|false   |
+|Ridge      |0.04    |0.0            |9928.969875325936|542.9789451251416|false   |
+|Ridge      |0.05    |0.0            |9928.969875023002|542.9789455007439|false   |
+|Ridge      |0.06    |0.0            |9928.969874720087|542.9789458763437|false   |
+|Ridge      |0.07    |0.0            |9928.96987441718 |542.9789462519424|false   |
+|Ridge      |0.08    |0.0            |9928.969874114302|542.9789466275355|false   |
+|Ridge      |0.09    |0.0            |9928.969873811433|542.9789470031233|false   |
+|Ridge      |0.091   |0.0            |9928.969873781152|542.9789470406845|false   |
+|Ridge      |0.092   |0.0            |9928.969873750862|542.9789470782498|false   |
+|Ridge      |0.093   |0.0            |9928.969873720578|542.9789471158091|false   |
+|Ridge      |0.094   |0.0            |9928.969873690296|542.9789471533664|false   |
+|Ridge      |0.095   |0.0            |9928.969873660011|542.9789471909263|false   |
+|Ridge      |0.096   |0.0            |9928.969873629723|542.978947228484 |false   |
+|Ridge      |0.097   |0.0            |9928.969873599437|542.9789472660416|false   |
+|Ridge      |0.098   |0.0            |9928.969873569155|542.9789473036022|false   |
+|Ridge      |0.099   |0.0            |9928.96987353887 |542.978947341161 |false   |
+|Ridge      |0.1     |0.0            |9928.969873508584|542.97894737872  |false   |
+|Ridge      |1.0     |0.0            |9928.969846321741|542.9789811712889|false   |
+|Ridge      |10.0    |0.0            |9928.969581940088|542.9793179525244|false   |
+|Ridge      |100.0   |0.0            |9928.967611255002|542.9825769927   |true    |
+|Ridge      |1000.0  |0.0            |9928.978930689645|543.0079044837339|false   |
+|Ridge      |10000.0 |0.0            |9929.27989215349 |543.09648412883  |false   |
+|Ridge      |100000.0|0.0            |9930.135559791403|543.1485542945209|false   |
++-----------+--------+---------------+-----------------+-----------------+--------+
+
+
+SELECTED SETTINGS BY MODEL
+Lasso
+• regParam=0.1
+• elasticNetParam=1
+• Mean CV RMSE=9928.969059 minutes
+• Standard Deviation=542.980363 minutes
+Ridge
+• regParam=100
+• elasticNetParam=0
+• Mean CV RMSE=9928.967611 minutes
+• Standard Deviation=542.982577 minutes
+Elastic Net
+• regParam=1
+• elasticNetParam=0.5
+• Mean CV RMSE=9928.968456 minutes
+• Standard Deviation=542.986080 minutes
+
+RECORDS USED IN EACH CV SPLIT
+Fold 0: 3,240,672 fitting records, 810,844 held-out records
+Fold 1: 3,241,261 fitting records, 810,255 held-out records
+Fold 2: 3,241,921 fitting records, 809,595 held-out records
+Fold 3: 3,240,006 fitting records, 811,510 held-out records
+Fold 4: 3,242,204 fitting records, 809,312 held-out records
+
+LASSO PREDICTORS RETAINED BY PENALTY
+Lambda 0.001: 72 of 72 predictors
+Lambda 0.01: 72 of 72 predictors
+Lambda 0.02: 72 of 72 predictors
+Lambda 0.03: 72 of 72 predictors
+Lambda 0.04: 72 of 72 predictors
+Lambda 0.05: 72 of 72 predictors
+Lambda 0.06: 72 of 72 predictors
+Lambda 0.07: 72 of 72 predictors
+Lambda 0.08: 72 of 72 predictors
+Lambda 0.09: 72 of 72 predictors
+Lambda 0.091: 72 of 72 predictors
+Lambda 0.092: 71 of 72 predictors
+Lambda 0.093: 71 of 72 predictors
+Lambda 0.094: 71 of 72 predictors
+Lambda 0.095: 70 of 72 predictors
+Lambda 0.096: 70 of 72 predictors
+Lambda 0.097: 70 of 72 predictors
+Lambda 0.098: 70 of 72 predictors
+Lambda 0.099: 70 of 72 predictors
+Lambda 0.1: 70 of 72 predictors (CV-selected)
+Lambda 1: 55 of 72 predictors
+Lambda 10: 26 of 72 predictors
+Lambda 100: 0 of 72 predictors
+Lambda 1000: 0 of 72 predictors
+Lambda 10000: 0 of 72 predictors
+Lambda 100000: 0 of 72 predictors
+Lasso figure saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/lasso_coefficient_path_and_retention.png
+Coefficient path saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/lasso_coefficient_path.csv
+First-zero table saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/lasso_zero_order.csv
+
+TRAINING AND VALIDATION PERFORMANCE
++-------------+----------+---------+----------+---------+-----------+----------------+------------+-----------+
+|model        |split     |rows     |predictors|r2       |adjusted_r2|mse             |rmse        |mae        |
++-------------+----------+---------+----------+---------+-----------+----------------+------------+-----------+
+|Elastic Net  |train     |4,051,516|72        |0.000350 |N/A        |98873705.572707 |9943.525812 |361.616088 |
+|Lasso        |train     |4,051,516|72        |0.000350 |N/A        |98873672.148436 |9943.524131 |362.764330 |
+|OLS          |train     |4,051,516|72        |0.000350 |0.000332   |98873670.347701 |9943.524041 |363.070299 |
+|Ridge        |train     |4,051,516|72        |0.000350 |N/A        |98873683.777102 |9943.524716 |361.996344 |
+|Training Mean|train     |4,051,516|0         |0.000000 |0.000000   |98908292.709214 |9945.264839 |336.265166 |
+|Elastic Net  |validation|1,544,052|72        |-0.000416|N/A        |444505093.767147|21083.289444|1090.065474|
+|Lasso        |validation|1,544,052|72        |-0.000405|N/A        |444500240.530829|21083.174347|1091.935115|
+|OLS          |validation|1,544,052|72        |-0.000402|N/A        |444498943.762819|21083.143593|1092.440092|
+|Ridge        |validation|1,544,052|72        |-0.000411|N/A        |444503104.730569|21083.242273|1090.791599|
+|Training Mean|validation|1,544,052|0         |-0.001206|N/A        |444856383.159014|21091.618789|1016.431098|
++-------------+----------+---------+----------+---------+-----------+----------------+------------+-----------+
+
+Regularization CV plot saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/regularization_cv_rmse.png
+
+SELECTED REGULARIZATION SETTINGS
+Lasso: regParam=0.1, elasticNetParam=1, retained predictors=70/72
+Ridge: regParam=100, elasticNetParam=0, retained predictors=72/72
+Elastic Net: regParam=1, elasticNetParam=0.5, retained predictors=61/72
+
+TRAINING AND VALIDATION ERRORS (MINUTES)
+Model             Train RMSE     Val RMSE RMSE Difference    Train MAE      Val MAE
+Training Mean      9945.2648   21091.6188   11146.3540     336.2652    1016.4311
+OLS                9943.5240   21083.1436   11139.6196     363.0703    1092.4401
+Lasso              9943.5241   21083.1743   11139.6502     362.7643    1091.9351
+Ridge              9943.5247   21083.2423   11139.7176     361.9963    1090.7916
+Elastic Net        9943.5258   21083.2894   11139.7636     361.6161    1090.0655
+
+Provisional leader on validation data: OLS. RMSE = 21083.143593 minutes, MAE = 1092.440092 minutes.
+
+COEFFICIENT CHANGES AND VALIDATION ERROR DIFFERENCES
+Lasso: 66 slopes smaller and non-zero, 2 OLS slopes set to zero.
+  RMSE difference: +0.030754 vs OLS, -8.444443 vs baseline.
+  MAE difference:  -0.504977 vs OLS, +75.504017 vs baseline.
+Ridge: 57 slopes smaller and non-zero, 0 OLS slopes set to zero.
+  RMSE difference: +0.098680 vs OLS, -8.376517 vs baseline.
+  MAE difference:  -1.648493 vs OLS, +74.360501 vs baseline.
+Elastic Net: 57 slopes smaller and non-zero, 11 OLS slopes set to zero.
+  RMSE difference: +0.145851 vs OLS, -8.329346 vs baseline.
+  MAE difference:  -2.374618 vs OLS, +73.634376 vs baseline.
+
+REGULARIZATION RESULTS
+Training and validation comparison saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/regularization_metrics.csv
+Selected settings and coefficient review saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/regularization_selected_settings.csv
+All tested settings and CV scores saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/all_scores.csv
+Cross-validation fold details saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/regularization_cv_folds.csv
+
+DECISION TREE TRAINING CROSS-VALIDATION
++--------+-------------------+-------+-----------+-----------------+-----------------+--------+
+|maxDepth|minInstancesPerNode|maxBins|minInfoGain|cv_mean_error    |cv_std_error     |selected|
++--------+-------------------+-------+-----------+-----------------+-----------------+--------+
+|8       |100                |64     |0.0        |9869.953842165847|535.7314215680889|true    |
+|8       |100                |32     |0.0        |9876.314470604597|537.7398942790336|false   |
+|8       |1000               |64     |0.0        |9915.45148546762 |541.0634362009907|false   |
+|8       |1000               |32     |0.0        |9915.986006901972|540.9089542978259|false   |
+|5       |1000               |32     |0.0        |9925.256889129729|540.1119697817862|false   |
+|5       |1000               |64     |0.0        |9925.337580551577|540.152185141297 |false   |
+|5       |100                |32     |0.0        |9926.25808722879 |539.7940623225203|false   |
+|5       |100                |64     |0.0        |9926.90748966551 |539.5679923256043|false   |
+|3       |100                |32     |0.0        |9927.732024904562|542.6000009038278|false   |
+|3       |1000               |32     |0.0        |9927.732024904562|542.6000009038271|false   |
+|3       |100                |64     |0.0        |9927.761588233316|542.5829968898298|false   |
+|3       |1000               |64     |0.0        |9927.761588233316|542.5829968898291|false   |
++--------+-------------------+-------+-----------+-----------------+-----------------+--------+
+
+Selected settings: {'maxDepth': 8, 'minInstancesPerNode': 100, 'maxBins': 64, 'minInfoGain': 0.0}
+maxDepth=8 is at the upper grid boundary.
+minInstancesPerNode=100 is at the lower grid boundary.
+maxBins=64 is at the upper grid boundary.
+
+FITTED DECISION TREE
+model: Decision tree full
+maxDepth: 8
+minInstancesPerNode: 100
+maxBins: 64
+minInfoGain: 0.0
+actual_depth: 8
+num_nodes: 375
+predictors: 72
+featuresCol: Features
+impurity: variance
+selection_metric: rmse
+num_folds: 5
+seed: 5644
+cv_mean_error: 9869.953842165847
+cv_std_error: 535.7314215680889
+cv_seconds: 167.2960181236267
+final_fit_seconds_excluding_preprocessing: 2.258190393447876
+
+DECISION TREE RULES (FIRST 12 LINES)
+DecisionTreeRegressionModel: uid=DecisionTreeRegressor_2c1453359461, depth=8, numNodes=375, numFeatures=72
+  If (Hour_Of_Day_cos <= 0.60355)
+   If (Wind_Chill(F)_Imputed <= 58.5)
+    If (Pressure(in)_Imputed <= 27.95)
+     If (Month_sin <= 0.25)
+      If (Wind_Direction_Standardized_Encoded_NNE in {0.0})
+       If (Pressure(in)_Imputed <= 25.655)
+        If (Hour_Of_Day_cos <= 0.1294)
+         If (Wind_Direction_Standardized_Encoded_SW in {0.0})
+          Predict: 108.1359363502575
+         Else (Wind_Direction_Standardized_Encoded_SW not in {0.0})
+          Predict: 188.95269808743186
+
+DECISION TREE FEATURE IMPORTANCE
+0.412195  Wind_Chill(F)_Imputed
+0.315107  Wind_Speed(mph)_Imputed
+0.056627  Humidity(%)_Imputed
+0.055616  Temperature(F)_Imputed
+0.048629  Pressure(in)_Imputed
+0.023346  Month_sin
+0.021752  Wind_Direction_Standardized_Encoded_W
+0.012208  Wind_Direction_Standardized_Encoded_SSW
+0.010694  Hour_Of_Day_cos
+0.005727  Month_cos
+0.005570  Day_Of_Week_sin
+0.005080  Wind_Direction_Standardized_Encoded_ENE
+0.004689  Day_Of_Week_cos
+0.003661  Wind_Direction_Standardized_Encoded_E
+0.003656  Hour_Of_Day_sin
+0.002562  Weather_Condition_Broader_Encoded_Clear
+0.002339  Wind_Direction_Standardized_Encoded_NNE
+0.001220  Visibility(mi)_Imputed
+0.001164  Wind_Direction_Standardized_Encoded_SE
+0.001144  Weather_Nearby_Reported
+0.001098  Wind_Direction_Standardized_Encoded_N
+0.001013  Wind_Direction_Standardized_Encoded_SSE
+0.000879  Wind_Direction_Standardized_Encoded_Unknown
+0.000819  Traffic_Signal
+0.000575  Wind_Direction_Standardized_Encoded_WSW
+0.000514  Weather_Condition_Broader_Encoded_Unknown
+0.000471  Wind_Direction_Standardized_Encoded_ESE
+0.000470  Junction
+0.000293  Weather_Condition_Broader_Encoded_Thunder
+0.000267  Sunrise_Sunset_Encoded_Unknown
+0.000187  Wind_Direction_Standardized_Encoded_NNW
+0.000091  Stop
+0.000075  Railway
+0.000059  Weather_Condition_Broader_Encoded_Fog
+0.000057  Precipitation(in)_Imputed
+0.000055  Weather_Condition_Broader_Encoded_Smoke
+0.000034  Wind_Direction_Standardized_Encoded_NW
+0.000028  Wind_Direction_Standardized_Encoded_WNW
+0.000016  Wind_Direction_Standardized_Encoded_SW
+0.000015  Weather_Windy_Reported
+0.000000  Amenity
+0.000000  Bump
+0.000000  Crossing
+0.000000  Give_Way
+0.000000  No_Exit
+0.000000  Roundabout
+0.000000  Station
+0.000000  Traffic_Calming
+0.000000  Weather_Condition_Broader_Encoded_Tornado
+0.000000  Weather_Condition_Broader_Encoded_Hail with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Wintry Mix with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Funnel Cloud
+0.000000  Weather_Condition_Broader_Encoded_Volcanic Ash
+0.000000  Weather_Condition_Broader_Encoded_Hail
+0.000000  Weather_Condition_Broader_Encoded_Snow with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Squalls
+0.000000  Weather_Condition_Broader_Encoded_Drizzle with Fog
+0.000000  Weather_Condition_Broader_Encoded_Sleet
+0.000000  Weather_Condition_Broader_Encoded_Blowing Snow
+0.000000  Weather_Condition_Broader_Encoded_Dusty
+0.000000  Weather_Condition_Broader_Encoded_Wintry Mix
+0.000000  Weather_Condition_Broader_Encoded_Freezing Rain
+0.000000  Weather_Condition_Broader_Encoded_Rain with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Haze
+0.000000  Weather_Condition_Broader_Encoded_Snow
+0.000000  Weather_Condition_Broader_Encoded_Rain
+0.000000  Weather_Intensity_Encoded_Heavy
+0.000000  Weather_Intensity_Encoded_Light
+0.000000  Wind_Direction_Standardized_Encoded_NE
+0.000000  Wind_Direction_Standardized_Encoded_Variable
+0.000000  Wind_Direction_Standardized_Encoded_S
+0.000000  Sunrise_Sunset_Encoded_Night
+
+VALIDATION PERFORMANCE INCLUDING THE DECISION TREE
+Model                    RMSE (minutes)    MAE (minutes)
+OLS                        21083.143593      1092.440092
+Lasso                      21083.174347      1091.935115
+Ridge                      21083.242273      1090.791599
+Elastic Net                21083.289444      1090.065474
+Training Mean              21091.618789      1016.431098
+Decision tree full         21171.074108      1123.817799
+Provisional leader: OLS, RMSE=21083.143593 minutes, MAE=1092.440092 minutes.
+Saved: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/decision_tree_cv_scores.csv
+Saved: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/decision_tree_summary.csv
+Saved: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/decision_tree_feature_importance.csv
+Saved: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/decision_tree_regressor_comparison.csv
+Decision tree rules saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/decision_tree_rules.txt
+
+RANDOM FOREST TRAINING CROSS-VALIDATION
++--------+--------+-------------------+---------------------+-------+---------------+-----------+-----------------+-----------------+--------+
+|numTrees|maxDepth|minInstancesPerNode|featureSubsetStrategy|maxBins|subsamplingRate|minInfoGain|cv_mean_error    |cv_std_error     |selected|
++--------+--------+-------------------+---------------------+-------+---------------+-----------+-----------------+-----------------+--------+
+|20      |8       |100                |onethird             |32     |1.0            |0.0        |9823.675767074581|539.4601562352029|true    |
+|50      |8       |100                |onethird             |32     |1.0            |0.0        |9825.150174864584|535.6292442702647|false   |
+|20      |8       |100                |sqrt                 |32     |1.0            |0.0        |9893.822219575377|538.0626182411665|false   |
+|50      |8       |100                |sqrt                 |32     |1.0            |0.0        |9894.935276995353|539.2094966899402|false   |
+|50      |8       |1000               |onethird             |32     |1.0            |0.0        |9907.381545594146|541.8681241253569|false   |
+|20      |8       |1000               |onethird             |32     |1.0            |0.0        |9908.079810488405|542.2477097646985|false   |
+|20      |5       |100                |onethird             |32     |1.0            |0.0        |9910.503856316052|539.5275879129144|false   |
+|50      |5       |100                |onethird             |32     |1.0            |0.0        |9915.435549309857|539.8617584019073|false   |
+|50      |8       |1000               |sqrt                 |32     |1.0            |0.0        |9917.937900019891|542.6648013004457|false   |
+|20      |8       |1000               |sqrt                 |32     |1.0            |0.0        |9918.019736376486|542.2288305536975|false   |
+|20      |5       |1000               |onethird             |32     |1.0            |0.0        |9920.44417308205 |542.4567664812506|false   |
+|50      |5       |1000               |onethird             |32     |1.0            |0.0        |9921.048087751571|542.4476100076683|false   |
+|20      |5       |100                |sqrt                 |32     |1.0            |0.0        |9923.261825592415|542.8260205256274|false   |
+|50      |5       |100                |sqrt                 |32     |1.0            |0.0        |9924.860976947859|542.1288334312328|false   |
+|20      |5       |1000               |sqrt                 |32     |1.0            |0.0        |9925.83526107494 |543.2302140345712|false   |
+|50      |5       |1000               |sqrt                 |32     |1.0            |0.0        |9926.046254622583|542.8701597247644|false   |
++--------+--------+-------------------+---------------------+-------+---------------+-----------+-----------------+-----------------+--------+
+
+Selected forest settings: {'numTrees': 20, 'maxDepth': 8, 'minInstancesPerNode': 100, 'featureSubsetStrategy': 'onethird', 'maxBins': 32, 'subsamplingRate': 1.0, 'minInfoGain': 0.0}
+numTrees=20 is at the lower grid boundary.
+maxDepth=8 is at the upper grid boundary.
+minInstancesPerNode=100 is at the lower grid boundary.
+
+FITTED RANDOM FOREST
+model: Random Forest
+numTrees: 20
+maxDepth: 8
+minInstancesPerNode: 100
+featureSubsetStrategy: onethird
+maxBins: 32
+subsamplingRate: 1.0
+minInfoGain: 0.0
+bootstrap: True
+featuresCol: Features
+impurity: variance
+actual_tree_count: 20
+total_nodes: 8124
+min_tree_depth: 8
+mean_tree_depth: 8.0
+max_tree_depth: 8
+predictors: 72
+selection_metric: rmse
+num_folds: 5
+seed: 5644
+cv_mean_error: 9823.675767074581
+cv_std_error: 539.4601562352029
+cv_seconds: 698.6899192333221
+final_fit_seconds_excluding_preprocessing: 7.704500913619995
+
+RANDOM FOREST FEATURE IMPORTANCE
+0.140543  Pressure(in)_Imputed
+0.114657  Humidity(%)_Imputed
+0.106021  Temperature(F)_Imputed
+0.103485  Day_Of_Week_sin
+0.095649  Wind_Chill(F)_Imputed
+0.074209  Wind_Direction_Standardized_Encoded_W
+0.069153  Wind_Speed(mph)_Imputed
+0.051089  Hour_Of_Day_cos
+0.048400  Month_sin
+0.041856  Hour_Of_Day_sin
+0.024839  Sunrise_Sunset_Encoded_Night
+0.024335  Visibility(mi)_Imputed
+0.020037  Weather_Condition_Broader_Encoded_Clear
+0.016141  Month_cos
+0.013951  Wind_Direction_Standardized_Encoded_ENE
+0.011745  Day_Of_Week_cos
+0.008875  Wind_Direction_Standardized_Encoded_SSW
+0.006378  Wind_Direction_Standardized_Encoded_NW
+0.003750  Junction
+0.002713  Wind_Direction_Standardized_Encoded_NNE
+0.002164  Wind_Direction_Standardized_Encoded_WSW
+0.002022  Wind_Direction_Standardized_Encoded_WNW
+0.001775  Wind_Direction_Standardized_Encoded_E
+0.001611  Traffic_Signal
+0.001601  Wind_Direction_Standardized_Encoded_Variable
+0.001129  Railway
+0.001000  Wind_Direction_Standardized_Encoded_Unknown
+0.000995  Crossing
+0.000931  Wind_Direction_Standardized_Encoded_ESE
+0.000892  Sunrise_Sunset_Encoded_Unknown
+0.000883  Weather_Nearby_Reported
+0.000805  Wind_Direction_Standardized_Encoded_N
+0.000801  Wind_Direction_Standardized_Encoded_SSE
+0.000754  Wind_Direction_Standardized_Encoded_NE
+0.000670  Wind_Direction_Standardized_Encoded_S
+0.000626  Wind_Direction_Standardized_Encoded_SE
+0.000586  Weather_Condition_Broader_Encoded_Unknown
+0.000550  Weather_Windy_Reported
+0.000463  Stop
+0.000387  Wind_Direction_Standardized_Encoded_NNW
+0.000372  Weather_Intensity_Encoded_Light
+0.000369  Precipitation(in)_Imputed
+0.000219  Weather_Condition_Broader_Encoded_Thunder
+0.000201  Weather_Condition_Broader_Encoded_Rain
+0.000164  Weather_Intensity_Encoded_Heavy
+0.000085  Wind_Direction_Standardized_Encoded_SW
+0.000053  Weather_Condition_Broader_Encoded_Fog
+0.000043  Amenity
+0.000015  Station
+0.000006  Weather_Condition_Broader_Encoded_Smoke
+0.000001  Weather_Condition_Broader_Encoded_Haze
+0.000000  Weather_Condition_Broader_Encoded_Snow
+0.000000  Bump
+0.000000  Give_Way
+0.000000  No_Exit
+0.000000  Roundabout
+0.000000  Traffic_Calming
+0.000000  Weather_Condition_Broader_Encoded_Tornado
+0.000000  Weather_Condition_Broader_Encoded_Hail with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Wintry Mix with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Funnel Cloud
+0.000000  Weather_Condition_Broader_Encoded_Volcanic Ash
+0.000000  Weather_Condition_Broader_Encoded_Hail
+0.000000  Weather_Condition_Broader_Encoded_Snow with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Squalls
+0.000000  Weather_Condition_Broader_Encoded_Drizzle with Fog
+0.000000  Weather_Condition_Broader_Encoded_Sleet
+0.000000  Weather_Condition_Broader_Encoded_Blowing Snow
+0.000000  Weather_Condition_Broader_Encoded_Dusty
+0.000000  Weather_Condition_Broader_Encoded_Wintry Mix
+0.000000  Weather_Condition_Broader_Encoded_Freezing Rain
+0.000000  Weather_Condition_Broader_Encoded_Rain with Thunder
+
+SINGLE TREE AND RANDOM FOREST
+Decision tree full: validation RMSE=21171.0741 min, RMSE gap=+11346.4088 min, validation MAE=1123.8178 min, MAE gap=+776.5284 min, final fit=2.26 seconds
+Random Forest: validation RMSE=21087.4450 min, RMSE gap=+11301.4733 min, validation MAE=1097.0788 min, MAE gap=+754.8445 min, final fit=7.70 seconds
+
+VALIDATION PERFORMANCE INCLUDING THE RANDOM FOREST
+Model                    RMSE (minutes)    MAE (minutes)
+OLS                        21083.143593      1092.440092
+Lasso                      21083.174347      1091.935115
+Ridge                      21083.242273      1090.791599
+Elastic Net                21083.289444      1090.065474
+Random Forest              21087.444991      1097.078782
+Training Mean              21091.618789      1016.431098
+Decision tree full         21171.074108      1123.817799
+Provisional validation RMSE leader: OLS
+Random forest regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/random_forest_cv_scores.csv
+Random forest regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/random_forest_summary.csv
+Random forest regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/random_forest_feature_importance.csv
+Random forest regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/decision_tree_random_forest_comparison.csv
+Random forest regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/random_forest_regressor_comparison.csv
+
+GRADIENT-BOOSTED TREE TRAINING CROSS-VALIDATION
++-------+--------+--------+-------------------+-------+---------------+-----------+-----------------+-----------------+--------+
+|maxIter|stepSize|maxDepth|minInstancesPerNode|maxBins|subsamplingRate|minInfoGain|cv_mean_error    |cv_std_error     |selected|
++-------+--------+--------+-------------------+-------+---------------+-----------+-----------------+-----------------+--------+
+|50     |0.1     |5       |100                |32     |1.0            |0.0        |9848.856758723578|547.719222751344 |true    |
+|50     |0.05    |5       |100                |32     |1.0            |0.0        |9881.364589929322|535.0647110337749|false   |
+|20     |0.1     |5       |100                |32     |1.0            |0.0        |9886.635859961216|537.7619031759127|false   |
+|20     |0.05    |5       |100                |32     |1.0            |0.0        |9904.335019174392|531.9868718627545|false   |
+|50     |0.1     |3       |100                |32     |1.0            |0.0        |9921.858177948598|541.9733442178633|false   |
+|50     |0.05    |3       |100                |32     |1.0            |0.0        |9924.280141829873|542.4978251139067|false   |
+|20     |0.1     |3       |100                |32     |1.0            |0.0        |9924.62028078897 |542.2318134905382|false   |
+|20     |0.05    |3       |100                |32     |1.0            |0.0        |9925.892550515084|542.3850875781975|false   |
++-------+--------+--------+-------------------+-------+---------------+-----------+-----------------+-----------------+--------+
+
+Selected boosting settings: {'maxIter': 50, 'stepSize': 0.1, 'maxDepth': 5, 'minInstancesPerNode': 100, 'maxBins': 32, 'subsamplingRate': 1.0, 'minInfoGain': 0.0}
+maxIter=50 is at the upper boundary of the tested grid.
+stepSize=0.1 is at the upper boundary of the tested grid.
+maxDepth=5 is at the upper boundary of the tested grid.
+
+FITTED GRADIENT-BOOSTED TREE MODEL
+model: Gradient-Boosted Tree
+maxIter: 50
+stepSize: 0.1
+maxDepth: 5
+minInstancesPerNode: 100
+maxBins: 32
+subsamplingRate: 1.0
+minInfoGain: 0.0
+featuresCol: Features
+lossType: squared
+featureSubsetStrategy: all
+early_stopping: False
+actual_boosting_iterations: 50
+total_nodes: 2986
+min_tree_depth: 5
+mean_tree_depth: 5.0
+max_tree_depth: 5
+predictors: 72
+selection_metric: rmse
+num_folds: 5
+seed: 5644
+cv_mean_error: 9848.856758723578
+cv_std_error: 547.719222751344
+cv_seconds: 1530.7556445598602
+final_fit_seconds_excluding_preprocessing: 64.85186266899109
+
+GRADIENT-BOOSTED TREE FEATURE IMPORTANCE
+0.344097  Month_sin
+0.117402  Hour_Of_Day_cos
+0.107716  Temperature(F)_Imputed
+0.077306  Wind_Direction_Standardized_Encoded_SSW
+0.059877  Wind_Direction_Standardized_Encoded_W
+0.050859  Wind_Chill(F)_Imputed
+0.050795  Humidity(%)_Imputed
+0.040070  Wind_Speed(mph)_Imputed
+0.037354  Pressure(in)_Imputed
+0.029951  Wind_Direction_Standardized_Encoded_ENE
+0.012178  Month_cos
+0.011279  Hour_Of_Day_sin
+0.009814  Wind_Direction_Standardized_Encoded_SSE
+0.008992  Day_Of_Week_sin
+0.008538  Wind_Direction_Standardized_Encoded_N
+0.007605  Visibility(mi)_Imputed
+0.005354  Day_Of_Week_cos
+0.003130  Junction
+0.002281  Sunrise_Sunset_Encoded_Unknown
+0.001512  Railway
+0.001208  Weather_Condition_Broader_Encoded_Unknown
+0.001046  Wind_Direction_Standardized_Encoded_NNE
+0.001028  Wind_Direction_Standardized_Encoded_WSW
+0.001002  Sunrise_Sunset_Encoded_Night
+0.000883  Weather_Condition_Broader_Encoded_Clear
+0.000867  Wind_Direction_Standardized_Encoded_SE
+0.000832  Wind_Direction_Standardized_Encoded_Unknown
+0.000827  Wind_Direction_Standardized_Encoded_E
+0.000787  Weather_Windy_Reported
+0.000687  Weather_Intensity_Encoded_Heavy
+0.000551  Weather_Nearby_Reported
+0.000528  Precipitation(in)_Imputed
+0.000494  Wind_Direction_Standardized_Encoded_NE
+0.000441  Traffic_Signal
+0.000433  Wind_Direction_Standardized_Encoded_NW
+0.000328  Crossing
+0.000313  Wind_Direction_Standardized_Encoded_NNW
+0.000305  Wind_Direction_Standardized_Encoded_WNW
+0.000242  Wind_Direction_Standardized_Encoded_ESE
+0.000240  Weather_Condition_Broader_Encoded_Smoke
+0.000111  Weather_Condition_Broader_Encoded_Fog
+0.000101  Station
+0.000100  Stop
+0.000090  Amenity
+0.000084  Wind_Direction_Standardized_Encoded_S
+0.000079  Wind_Direction_Standardized_Encoded_Variable
+0.000078  Weather_Condition_Broader_Encoded_Rain with Thunder
+0.000072  Weather_Condition_Broader_Encoded_Rain
+0.000067  Weather_Condition_Broader_Encoded_Thunder
+0.000037  Wind_Direction_Standardized_Encoded_SW
+0.000031  Weather_Intensity_Encoded_Light
+0.000000  Bump
+0.000000  Give_Way
+0.000000  No_Exit
+0.000000  Roundabout
+0.000000  Traffic_Calming
+0.000000  Weather_Condition_Broader_Encoded_Tornado
+0.000000  Weather_Condition_Broader_Encoded_Hail with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Wintry Mix with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Funnel Cloud
+0.000000  Weather_Condition_Broader_Encoded_Volcanic Ash
+0.000000  Weather_Condition_Broader_Encoded_Hail
+0.000000  Weather_Condition_Broader_Encoded_Snow with Thunder
+0.000000  Weather_Condition_Broader_Encoded_Squalls
+0.000000  Weather_Condition_Broader_Encoded_Drizzle with Fog
+0.000000  Weather_Condition_Broader_Encoded_Sleet
+0.000000  Weather_Condition_Broader_Encoded_Blowing Snow
+0.000000  Weather_Condition_Broader_Encoded_Dusty
+0.000000  Weather_Condition_Broader_Encoded_Wintry Mix
+0.000000  Weather_Condition_Broader_Encoded_Freezing Rain
+0.000000  Weather_Condition_Broader_Encoded_Haze
+0.000000  Weather_Condition_Broader_Encoded_Snow
+
+THREE TREE METHODS: VALIDATION ERRORS, ERROR GAPS, AND FIT TIME
++---------------------+------------------+---------------------------+------------------+--------------------------+-----------------------------------------+
+|model                |validation_rmse   |validation_minus_train_rmse|validation_mae    |validation_minus_train_mae|final_fit_seconds_excluding_preprocessing|
++---------------------+------------------+---------------------------+------------------+--------------------------+-----------------------------------------+
+|Random Forest        |21087.444990692646|11301.473266297295         |1097.0787824980632|754.8444644706101         |7.704500913619995                        |
+|Gradient-Boosted Tree|21096.011338505105|11285.01588421036          |1191.5850593467344|798.2323396075949         |64.85186266899109                        |
+|Decision tree full   |21171.074107656772|11346.408789644183         |1123.8177992801986|776.5283839217353         |2.258190393447876                        |
++---------------------+------------------+---------------------------+------------------+--------------------------+-----------------------------------------+
+
+
+2021 VALIDATION PERFORMANCE FOR ALL REGRESSORS
+Model                          RMSE (minutes)    MAE (minutes)
+OLS                              21083.143593      1092.440092
+Lasso                            21083.174347      1091.935115
+Ridge                            21083.242273      1090.791599
+Elastic Net                      21083.289444      1090.065474
+Random Forest                    21087.444991      1097.078782
+Training Mean                    21091.618789      1016.431098
+Gradient-Boosted Tree            21096.011339      1191.585059
+Decision tree full               21171.074108      1123.817799
+Provisional leader: OLS, RMSE=21083.143593 minutes, MAE=1092.440092 minutes.
+Gradient-boosted tree regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/gbt_cv_scores.csv
+Gradient-boosted tree regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/gbt_summary.csv
+Gradient-boosted tree regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/gbt_tree_weights_and_depths.csv
+Gradient-boosted tree regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/gbt_feature_importance.csv
+Gradient-boosted tree regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/tree_method_comparison.csv
+Gradient-boosted tree regression results saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/gbt_regressor_comparison.csv
+
+FINAL MODEL SELECTION ON VALIDATION RECORDS
+Model                          RMSE (minutes)    MAE (minutes)
+OLS                              21083.143593      1092.440092
+Lasso                            21083.174347      1091.935115
+Ridge                            21083.242273      1090.791599
+Elastic Net                      21083.289444      1090.065474
+Random Forest                    21087.444991      1097.078782
+Training Mean                    21091.618789      1016.431098
+Gradient-Boosted Tree            21096.011339      1191.585059
+Decision tree full               21171.074108      1123.817799
+Final model fixed before test evaluation: OLS
+Selection record saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/final_model_selection.csv
+
+TEST PERFORMANCE
+OLS: 
+• Rows=1,988,943 
+• R2=-0.000832 
+• Adjusted R2=-0.000868 
+• MSE=89558248.741895 min² 
+• RMSE=9463.522005 min 
+• MAE=427.574721 min
+Training Mean: 
+• Rows=1,988,943 
+• R2=-0.000030 
+• Adjusted R2=-0.000030 
+• MSE=89486470.166051 min² 
+• RMSE=9459.728863 min 
+• MAE=350.475368 min
+Test metrics saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/metrics_list.csv
+
+TRAINING, VALIDATION, AND TEST ERRORS
+Model                        Split              Rows           RMSE            MAE                MSE
+OLS                          train         4,051,516      9943.5240       363.0703      98873670.3477
+OLS                          validation    1,544,052     21083.1436      1092.4401     444498943.7628
+OLS                          test          1,988,943      9463.5220       427.5747      89558248.7419
+Training Mean                train         4,051,516      9945.2648       336.2652      98908292.7092
+Training Mean                validation    1,544,052     21091.6188      1016.4311     444856383.1590
+Training Mean                test          1,988,943      9459.7289       350.4754      89486470.1661
+
+Test errors for OLS minus Training Mean: RMSE +3.7931 min, MAE +77.0994 min.
+Metrics saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/final_train_validation_test_metrics.csv
+Baseline differences saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/final_errors_relative_to_baseline.csv
+Selection details and training baseline saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/final_model_selection.csv
+
+Model selected on validation: OLS
+train
+ • Predicted -552.79 to 124.32 min
+ • Mean residual +107.28 min
+ • Residual SD 6010.96 min
+ • Range [-111.77, 2236169.35] min
+train
+ • Predicted 124.32 to 244.58 min
+ • Mean residual -34.41 min
+ • Residual SD 6100.26 min
+ • Range [-231.80, 1579106.07] min
+train
+ • Predicted 244.58 to 368.67 min
+ • Mean residual -120.14 min
+ • Residual SD 8527.14 min
+ • Range [-359.95, 2812625.36] min
+train
+ • Predicted 368.67 to 4510.14 min
+ • Mean residual +47.27 min
+ • Residual SD 15790.86 min
+ • Range [-4383.00, 2236034.18] min
+test
+ • Predicted -533.60 to 124.32 min
+ • Mean residual +183.68 min
+ • Residual SD 6969.35 min
+ • Range [-118.14, 527041.82] min
+test
+ • Predicted 124.32 to 244.58 min
+ • Mean residual +80.88 min
+ • Residual SD 8670.41 min
+ • Range [-238.00, 526992.61] min
+test
+ • Predicted 244.58 to 368.67 min
+ • Mean residual +47.30 min
+ • Residual SD 10780.49 min
+ • Range [-364.29, 526907.36] min
+test
+ • Predicted 368.67 to 4448.98 min
+ • Mean residual -250.72 min
+ • Residual SD 9942.30 min
+ • Range [-4426.98, 526810.71] min
+train: 
+• 4,051,516 records in metrics 
+• 4,051,516 in density plots 
+• 5,000 in scatter plots
+test: 
+• 1,988,943 records in metrics 
+• 1,988,943 in density plots 
+• 5,000 in scatter plots
+
+FINAL REGRESSOR COMPARISON
++---------------------+------+----------+---------+-------+----------+-------+-----------+---------------+----------+---------+
+|model                |winner|split     |period   |rows   |predictors|r2     |adjusted_r2|mse_min_squared|rmse_min  |mae_min  |
++---------------------+------+----------+---------+-------+----------+-------+-----------+---------------+----------+---------+
+|OLS                  |True  |train     |2016-2020|4051516|72        |0.0004 |0.0003     |98873670.3477  |9943.5240 |363.0703 |
+|OLS                  |True  |validation|2021     |1544052|72        |-0.0004|N/A        |444498943.7628 |21083.1436|1092.4401|
+|OLS                  |True  |test      |2022-2023|1988943|72        |-0.0008|-0.0009    |89558248.7419  |9463.5220 |427.5747 |
+|Lasso                |False |train     |2016-2020|4051516|72        |0.0004 |N/A        |98873672.1484  |9943.5241 |362.7643 |
+|Lasso                |False |validation|2021     |1544052|72        |-0.0004|N/A        |444500240.5308 |21083.1743|1091.9351|
+|Ridge                |False |train     |2016-2020|4051516|72        |0.0003 |N/A        |98873683.7771  |9943.5247 |361.9963 |
+|Ridge                |False |validation|2021     |1544052|72        |-0.0004|N/A        |444503104.7306 |21083.2423|1090.7916|
+|Elastic Net          |False |train     |2016-2020|4051516|72        |0.0003 |N/A        |98873705.5727  |9943.5258 |361.6161 |
+|Elastic Net          |False |validation|2021     |1544052|72        |-0.0004|N/A        |444505093.7671 |21083.2894|1090.0655|
+|Random Forest        |False |train     |2016-2020|4051516|72        |0.0318 |N/A        |95765242.5907  |9785.9717 |342.2343 |
+|Random Forest        |False |validation|2021     |1544052|72        |-0.0008|N/A        |444680336.2355 |21087.4450|1097.0788|
+|Training Mean        |False |train     |2016-2020|4051516|0         |0.0000 |0.0000     |98908292.7092  |9945.2648 |336.2652 |
+|Training Mean        |False |validation|2021     |1544052|0         |-0.0012|N/A        |444856383.1590 |21091.6188|1016.4311|
+|Training Mean        |False |test      |2022-2023|1988943|0         |-0.0000|-0.0000    |89486470.1661  |9459.7289 |350.4754 |
+|Gradient-Boosted Tree|False |train     |2016-2020|4051516|72        |0.0268 |N/A        |96255631.8042  |9810.9955 |393.3527 |
+|Gradient-Boosted Tree|False |validation|2021     |1544052|72        |-0.0016|N/A        |445041694.3943 |21096.0113|1191.5851|
+|Decision tree full   |False |train     |2016-2020|4051516|72        |0.0241 |N/A        |96524048.6110  |9824.6653 |347.2894 |
+|Decision tree full   |False |validation|2021     |1544052|72        |-0.0088|N/A        |448214378.8719 |21171.0741|1123.8178|
++---------------------+------+----------+---------+-------+----------+-------+-----------+---------------+----------+---------+
+
+Recommended model by validation RMSE: OLS
+Validation RMSE: 21,083.1436 minutes
+Test RMSE: 9,463.5220 minutes
+Final regressor comparison saved to: /scratch/mtgizaw/cs5644_project/results/phase2_regression/9597247/final_regressor_comparison.csv
+
+Finished : Thu Dec 17 09:24:50 PM EST 2026

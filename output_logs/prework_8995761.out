@@ -1,0 +1,159 @@
+Job ID   : 8995761
+Node     : tc011
+Cores    : 64
+Started  : Wed Nov 25 12:56:50 PM EST 2026
+
+
+US-ACCIDENTS DATASET
+Number of rows = 7728394
+Number of columns = 46
+root
+ |-- ID: string (nullable = true)
+ |-- Source: string (nullable = true)
+ |-- Severity: long (nullable = true)
+ |-- Start_Time: string (nullable = true)
+ |-- End_Time: string (nullable = true)
+ |-- Start_Lat: double (nullable = true)
+ |-- Start_Lng: double (nullable = true)
+ |-- End_Lat: double (nullable = true)
+ |-- End_Lng: double (nullable = true)
+ |-- Distance(mi): double (nullable = true)
+ |-- Description: string (nullable = true)
+ |-- Street: string (nullable = true)
+ |-- City: string (nullable = true)
+ |-- County: string (nullable = true)
+ |-- State: string (nullable = true)
+ |-- Zipcode: string (nullable = true)
+ |-- Country: string (nullable = true)
+ |-- Timezone: string (nullable = true)
+ |-- Airport_Code: string (nullable = true)
+ |-- Weather_Timestamp: string (nullable = true)
+ |-- Temperature(F): double (nullable = true)
+ |-- Wind_Chill(F): double (nullable = true)
+ |-- Humidity(%): double (nullable = true)
+ |-- Pressure(in): double (nullable = true)
+ |-- Visibility(mi): double (nullable = true)
+ |-- Wind_Direction: string (nullable = true)
+ |-- Wind_Speed(mph): double (nullable = true)
+ |-- Precipitation(in): double (nullable = true)
+ |-- Weather_Condition: string (nullable = true)
+ |-- Amenity: boolean (nullable = true)
+ |-- Bump: boolean (nullable = true)
+ |-- Crossing: boolean (nullable = true)
+ |-- Give_Way: boolean (nullable = true)
+ |-- Junction: boolean (nullable = true)
+ |-- No_Exit: boolean (nullable = true)
+ |-- Railway: boolean (nullable = true)
+ |-- Roundabout: boolean (nullable = true)
+ |-- Station: boolean (nullable = true)
+ |-- Stop: boolean (nullable = true)
+ |-- Traffic_Calming: boolean (nullable = true)
+ |-- Traffic_Signal: boolean (nullable = true)
+ |-- Turning_Loop: boolean (nullable = true)
+ |-- Sunrise_Sunset: string (nullable = true)
+ |-- Civil_Twilight: string (nullable = true)
+ |-- Nautical_Twilight: string (nullable = true)
+ |-- Astronomical_Twilight: string (nullable = true)
+
+
+UNCOMPRESSED DATASET SIZE
+Files = 7
+Rows = 7728394
+Columns = 46
+Uncompressed Parquet Data Size = 1.817 GB
+
+NUMBER OF SAMPLE BYTES = 102191646
+NUMBER OF SAMPLE ROWS = 77721
+ESTIMATED PANDAS MEMORY USAGE = 10.2 GB
+
+SAMPLE DATASET WITH Incident_Duration
++----+-------------------+-------------------+-----------------+
+|  ID|         Start_Time|           End_Time|Incident_Duration|
++----+-------------------+-------------------+-----------------+
+| A-1|2016-02-08 05:46:00|2016-02-08 11:00:00|            314.0|
+| A-2|2016-02-08 06:07:59|2016-02-08 06:37:59|             30.0|
+| A-3|2016-02-08 06:49:27|2016-02-08 07:19:27|             30.0|
+| A-4|2016-02-08 07:23:34|2016-02-08 07:53:34|             30.0|
+| A-5|2016-02-08 07:39:07|2016-02-08 08:09:07|             30.0|
+| A-6|2016-02-08 07:44:26|2016-02-08 08:14:26|             30.0|
+| A-7|2016-02-08 07:59:35|2016-02-08 08:29:35|             30.0|
+| A-8|2016-02-08 07:59:58|2016-02-08 08:29:58|             30.0|
+| A-9|2016-02-08 08:00:40|2016-02-08 08:30:40|             30.0|
+|A-10|2016-02-08 08:10:04|2016-02-08 08:40:04|             30.0|
++----+-------------------+-------------------+-----------------+
+only showing top 10 rows
+
+SAMPLE DATASET WITH Hour_Of_Day, Day_Of_Week, AND Month FROM Start_Time
++----+-------------------+-----------+-----------+--------+
+|  ID|         Start_Time|Hour_Of_Day|Day_Of_Week|   Month|
++----+-------------------+-----------+-----------+--------+
+| A-1|2016-02-08 05:46:00|          5|     Monday|February|
+| A-2|2016-02-08 06:07:59|          6|     Monday|February|
+| A-3|2016-02-08 06:49:27|          6|     Monday|February|
+| A-4|2016-02-08 07:23:34|          7|     Monday|February|
+| A-5|2016-02-08 07:39:07|          7|     Monday|February|
+| A-6|2016-02-08 07:44:26|          7|     Monday|February|
+| A-7|2016-02-08 07:59:35|          7|     Monday|February|
+| A-8|2016-02-08 07:59:58|          7|     Monday|February|
+| A-9|2016-02-08 08:00:40|          8|     Monday|February|
+|A-10|2016-02-08 08:10:04|          8|     Monday|February|
++----+-------------------+-----------+-----------+--------+
+only showing top 10 rows
+
+US-ACCIDENTS DATASET WITH NEW FEATURES
+Number of rows = 7728394
+Number of columns = 50
+root
+ |-- ID: string (nullable = true)
+ |-- Source: string (nullable = true)
+ |-- Severity: long (nullable = true)
+ |-- Start_Time: string (nullable = true)
+ |-- End_Time: string (nullable = true)
+ |-- Start_Lat: double (nullable = true)
+ |-- Start_Lng: double (nullable = true)
+ |-- End_Lat: double (nullable = true)
+ |-- End_Lng: double (nullable = true)
+ |-- Distance(mi): double (nullable = true)
+ |-- Description: string (nullable = true)
+ |-- Street: string (nullable = true)
+ |-- City: string (nullable = true)
+ |-- County: string (nullable = true)
+ |-- State: string (nullable = true)
+ |-- Zipcode: string (nullable = true)
+ |-- Country: string (nullable = true)
+ |-- Timezone: string (nullable = true)
+ |-- Airport_Code: string (nullable = true)
+ |-- Weather_Timestamp: string (nullable = true)
+ |-- Temperature(F): double (nullable = true)
+ |-- Wind_Chill(F): double (nullable = true)
+ |-- Humidity(%): double (nullable = true)
+ |-- Pressure(in): double (nullable = true)
+ |-- Visibility(mi): double (nullable = true)
+ |-- Wind_Direction: string (nullable = true)
+ |-- Wind_Speed(mph): double (nullable = true)
+ |-- Precipitation(in): double (nullable = true)
+ |-- Weather_Condition: string (nullable = true)
+ |-- Amenity: boolean (nullable = true)
+ |-- Bump: boolean (nullable = true)
+ |-- Crossing: boolean (nullable = true)
+ |-- Give_Way: boolean (nullable = true)
+ |-- Junction: boolean (nullable = true)
+ |-- No_Exit: boolean (nullable = true)
+ |-- Railway: boolean (nullable = true)
+ |-- Roundabout: boolean (nullable = true)
+ |-- Station: boolean (nullable = true)
+ |-- Stop: boolean (nullable = true)
+ |-- Traffic_Calming: boolean (nullable = true)
+ |-- Traffic_Signal: boolean (nullable = true)
+ |-- Turning_Loop: boolean (nullable = true)
+ |-- Sunrise_Sunset: string (nullable = true)
+ |-- Civil_Twilight: string (nullable = true)
+ |-- Nautical_Twilight: string (nullable = true)
+ |-- Astronomical_Twilight: string (nullable = true)
+ |-- Incident_Duration: double (nullable = true)
+ |-- Hour_Of_Day: integer (nullable = true)
+ |-- Day_Of_Week: string (nullable = true)
+ |-- Month: string (nullable = true)
+
+
+Finished : Wed Nov 25 12:57:18 PM EST 2026
