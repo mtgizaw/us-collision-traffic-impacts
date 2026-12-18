@@ -195,7 +195,7 @@ pred_names = [item["name"] for item in feat_attrs]
 
 print("\nFEATURE VECTOR POSITIONS")
 for pos, name in enumerate(pred_names):
-    print(pos, name)
+    print(pos + 1, name)
 
 print("\nREFERENCE CATEGORIES")
 for name in cat_feat:
