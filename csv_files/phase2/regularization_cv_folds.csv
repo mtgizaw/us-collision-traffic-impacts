@@ -1,0 +1,6 @@
+fold,fitting_rows,held_out_rows,num_folds,seed,fold_assignment,mean_dur_minutes
+0,3240672,810844,5,5644,"pmod(xxhash64(ID, seed), num_folds)",249.96484289875582
+1,3241261,810255,5,5644,"pmod(xxhash64(ID, seed), num_folds)",249.96484289875582
+2,3241921,809595,5,5644,"pmod(xxhash64(ID, seed), num_folds)",249.96484289875582
+3,3240006,811510,5,5644,"pmod(xxhash64(ID, seed), num_folds)",249.96484289875582
+4,3242204,809312,5,5644,"pmod(xxhash64(ID, seed), num_folds)",249.96484289875582

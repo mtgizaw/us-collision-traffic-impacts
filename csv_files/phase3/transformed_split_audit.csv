@@ -1,0 +1,4 @@
+split,feature_count,finite_scaled_features
+train,80,True
+validation,80,True
+test,80,True

@@ -1,0 +1,2 @@
+model,maxDepth,minInstancesPerNode,maxBins,minInfoGain,actual_depth,num_nodes,predictors,featuresCol,impurity,selection_metric,num_folds,seed,cv_mean_error,cv_std_error,cv_seconds,final_fit_seconds_excluding_preprocessing
+Decision tree full,8,100,64,0.0,8,375,72,Features,variance,rmse,5,5644,9869.953842165847,535.7314215680889,167.2960181236267,2.258190393447876

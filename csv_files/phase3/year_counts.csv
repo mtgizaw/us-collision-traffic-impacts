@@ -1,0 +1,9 @@
+Dataset_Split,Accident_Year,count
+test,2022,1744911
+test,2023,244032
+train,2016,406925
+train,2017,711241
+train,2018,885640
+train,2019,947651
+train,2020,1100059
+validation,2021,1544052

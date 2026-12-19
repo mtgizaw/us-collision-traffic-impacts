@@ -1,0 +1,74 @@
+index,feature,encoding,detail
+0,Temperature(F),standardized weather,"median=64.0, mean=61.77480024750447, sample_sd=18.822416466944468"
+1,Wind_Chill(F),standardized weather,"median=62.0, mean=59.27154524530309, sample_sd=19.355324153640325"
+2,Humidity(%),standardized weather,"median=67.0, mean=64.92793589461469, sample_sd=22.53844774183273"
+3,Pressure(in),standardized weather,"median=29.86, mean=29.54843764087067, sample_sd=0.9889687983661468"
+4,Visibility(mi),standardized weather,"median=10.0, mean=9.053945156121461, sample_sd=2.315553975838223"
+5,Wind_Speed(mph),standardized weather,"median=7.0, mean=7.622772555804811, sample_sd=5.071588758491258"
+6,Precipitation(in),standardized weather,"median=0.0, mean=0.006021462688892863, sample_sd=0.09052825817495168"
+7,Amenity,original coordinate,Amenity
+8,Bump,original coordinate,Bump
+9,Crossing,original coordinate,Crossing
+10,Give_Way,original coordinate,Give_Way
+11,Junction,original coordinate,Junction
+12,No_Exit,original coordinate,No_Exit
+13,Railway,original coordinate,Railway
+14,Roundabout,original coordinate,Roundabout
+15,Station,original coordinate,Station
+16,Stop,original coordinate,Stop
+17,Traffic_Calming,original coordinate,Traffic_Calming
+18,Traffic_Signal,original coordinate,Traffic_Signal
+19,Weather_Windy_Reported,original coordinate,Weather_Windy_Reported
+20,Weather_Nearby_Reported,original coordinate,Weather_Nearby_Reported
+21,Hour_Of_Day,original coordinate,Hour_Of_Day_sin
+22,Hour_Of_Day,original coordinate,Hour_Of_Day_cos
+23,Day_Of_Week,original coordinate,Day_Of_Week_sin
+24,Day_Of_Week,original coordinate,Day_Of_Week_cos
+25,Month,original coordinate,Month_sin
+26,Month,original coordinate,Month_cos
+27,Weather_Condition_Broader,Helmert contrast,Clear vs Blowing Snow
+28,Weather_Condition_Broader,Helmert contrast,"Cloudy vs Blowing Snow, Clear"
+29,Weather_Condition_Broader,Helmert contrast,"Drizzle with Fog vs Blowing Snow, Clear, Cloudy"
+30,Weather_Condition_Broader,Helmert contrast,"Dusty vs Blowing Snow, Clear, Cloudy, Drizzle with Fog"
+31,Weather_Condition_Broader,Helmert contrast,"Fog vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty"
+32,Weather_Condition_Broader,Helmert contrast,"Freezing Rain vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog"
+33,Weather_Condition_Broader,Helmert contrast,"Funnel Cloud vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain"
+34,Weather_Condition_Broader,Helmert contrast,"Hail vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud"
+35,Weather_Condition_Broader,Helmert contrast,"Hail with Thunder vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail"
+36,Weather_Condition_Broader,Helmert contrast,"Haze vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder"
+37,Weather_Condition_Broader,Helmert contrast,"Rain vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze"
+38,Weather_Condition_Broader,Helmert contrast,"Rain with Thunder vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain"
+39,Weather_Condition_Broader,Helmert contrast,"Sleet vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder"
+40,Weather_Condition_Broader,Helmert contrast,"Sleet with Thunder vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet"
+41,Weather_Condition_Broader,Helmert contrast,"Smoke vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder"
+42,Weather_Condition_Broader,Helmert contrast,"Snow vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke"
+43,Weather_Condition_Broader,Helmert contrast,"Snow with Thunder vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow"
+44,Weather_Condition_Broader,Helmert contrast,"Squalls vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder"
+45,Weather_Condition_Broader,Helmert contrast,"Thunder vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder, Squalls"
+46,Weather_Condition_Broader,Helmert contrast,"Tornado vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder, Squalls, Thunder"
+47,Weather_Condition_Broader,Helmert contrast,"Unknown vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder, Squalls, Thunder, Tornado"
+48,Weather_Condition_Broader,Helmert contrast,"Volcanic Ash vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder, Squalls, Thunder, Tornado, Unknown"
+49,Weather_Condition_Broader,Helmert contrast,"Wintry Mix vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder, Squalls, Thunder, Tornado, Unknown, Volcanic Ash"
+50,Weather_Condition_Broader,Helmert contrast,"Wintry Mix with Thunder vs Blowing Snow, Clear, Cloudy, Drizzle with Fog, Dusty, Fog, Freezing Rain, Funnel Cloud, Hail, Hail with Thunder, Haze, Rain, Rain with Thunder, Sleet, Sleet with Thunder, Smoke, Snow, Snow with Thunder, Squalls, Thunder, Tornado, Unknown, Volcanic Ash, Wintry Mix"
+51,Weather_Intensity,Helmert contrast,Light vs Heavy
+52,Weather_Intensity,Helmert contrast,"Not specified vs Heavy, Light"
+53,Wind_Direction_Standardized,Helmert contrast,E vs Calm
+54,Wind_Direction_Standardized,Helmert contrast,"ENE vs Calm, E"
+55,Wind_Direction_Standardized,Helmert contrast,"ESE vs Calm, E, ENE"
+56,Wind_Direction_Standardized,Helmert contrast,"N vs Calm, E, ENE, ESE"
+57,Wind_Direction_Standardized,Helmert contrast,"NE vs Calm, E, ENE, ESE, N"
+58,Wind_Direction_Standardized,Helmert contrast,"NNE vs Calm, E, ENE, ESE, N, NE"
+59,Wind_Direction_Standardized,Helmert contrast,"NNW vs Calm, E, ENE, ESE, N, NE, NNE"
+60,Wind_Direction_Standardized,Helmert contrast,"NW vs Calm, E, ENE, ESE, N, NE, NNE, NNW"
+61,Wind_Direction_Standardized,Helmert contrast,"S vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW"
+62,Wind_Direction_Standardized,Helmert contrast,"SE vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S"
+63,Wind_Direction_Standardized,Helmert contrast,"SSE vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE"
+64,Wind_Direction_Standardized,Helmert contrast,"SSW vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE"
+65,Wind_Direction_Standardized,Helmert contrast,"SW vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE, SSW"
+66,Wind_Direction_Standardized,Helmert contrast,"Unknown vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE, SSW, SW"
+67,Wind_Direction_Standardized,Helmert contrast,"Variable vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE, SSW, SW, Unknown"
+68,Wind_Direction_Standardized,Helmert contrast,"W vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE, SSW, SW, Unknown, Variable"
+69,Wind_Direction_Standardized,Helmert contrast,"WNW vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE, SSW, SW, Unknown, Variable, W"
+70,Wind_Direction_Standardized,Helmert contrast,"WSW vs Calm, E, ENE, ESE, N, NE, NNE, NNW, NW, S, SE, SSE, SSW, SW, Unknown, Variable, W, WNW"
+71,Sunrise_Sunset,Helmert contrast,Night vs Day
+72,Sunrise_Sunset,Helmert contrast,"Unknown vs Day, Night"

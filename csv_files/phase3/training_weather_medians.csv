@@ -1,0 +1,8 @@
+predictor,training_median
+Temperature(F),64.0
+Wind_Chill(F),58.0
+Humidity(%),68.0
+Pressure(in),29.93
+Visibility(mi),10.0
+Wind_Speed(mph),7.0
+Precipitation(in),0.0

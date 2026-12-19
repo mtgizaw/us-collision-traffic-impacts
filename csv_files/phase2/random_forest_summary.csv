@@ -1,0 +1,2 @@
+model,numTrees,maxDepth,minInstancesPerNode,featureSubsetStrategy,maxBins,subsamplingRate,minInfoGain,bootstrap,featuresCol,impurity,actual_tree_count,total_nodes,min_tree_depth,mean_tree_depth,max_tree_depth,predictors,selection_metric,num_folds,seed,cv_mean_error,cv_std_error,cv_seconds,final_fit_seconds_excluding_preprocessing
+Random Forest,20,8,100,onethird,32,1.0,0.0,True,Features,variance,20,8124,8,8.0,8,72,rmse,5,5644,9823.675767074581,539.4601562352029,698.6899192333221,7.704500913619995

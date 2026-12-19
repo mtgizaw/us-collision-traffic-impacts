@@ -1,0 +1,13 @@
+split,predictor,unseen_rows
+train,Weather_Condition_Broader,0
+train,Weather_Intensity,0
+train,Wind_Direction_Standardized,0
+train,Sunrise_Sunset,0
+validation,Weather_Condition_Broader,0
+validation,Weather_Intensity,0
+validation,Wind_Direction_Standardized,0
+validation,Sunrise_Sunset,0
+test,Weather_Condition_Broader,5
+test,Weather_Intensity,0
+test,Wind_Direction_Standardized,0
+test,Sunrise_Sunset,0

@@ -1,0 +1,73 @@
+model,feature_index,term,first_tested_zero_lambda,nonzero_after_first_zero
+Lasso,71,Sunrise_Sunset_Encoded_Night,0.092,False
+Lasso,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.095,False
+Lasso,0,Temperature(F)_Imputed,1.0,False
+Lasso,6,Precipitation(in)_Imputed,1.0,False
+Lasso,7,Amenity,1.0,False
+Lasso,27,Weather_Condition_Broader_Encoded_Tornado,1.0,False
+Lasso,28,Weather_Condition_Broader_Encoded_Hail with Thunder,1.0,False
+Lasso,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,1.0,False
+Lasso,30,Weather_Condition_Broader_Encoded_Funnel Cloud,1.0,False
+Lasso,31,Weather_Condition_Broader_Encoded_Volcanic Ash,1.0,False
+Lasso,32,Weather_Condition_Broader_Encoded_Hail,1.0,False
+Lasso,33,Weather_Condition_Broader_Encoded_Snow with Thunder,1.0,False
+Lasso,34,Weather_Condition_Broader_Encoded_Squalls,1.0,False
+Lasso,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,1.0,False
+Lasso,36,Weather_Condition_Broader_Encoded_Sleet,1.0,False
+Lasso,40,Weather_Condition_Broader_Encoded_Freezing Rain,1.0,False
+Lasso,47,Weather_Condition_Broader_Encoded_Unknown,1.0,False
+Lasso,8,Bump,10.0,False
+Lasso,10,Give_Way,10.0,False
+Lasso,12,No_Exit,10.0,False
+Lasso,13,Railway,10.0,False
+Lasso,14,Roundabout,10.0,False
+Lasso,17,Traffic_Calming,10.0,False
+Lasso,20,Weather_Nearby_Reported,10.0,False
+Lasso,21,Hour_Of_Day_sin,10.0,False
+Lasso,23,Day_Of_Week_sin,10.0,False
+Lasso,24,Day_Of_Week_cos,10.0,False
+Lasso,38,Weather_Condition_Broader_Encoded_Dusty,10.0,False
+Lasso,39,Weather_Condition_Broader_Encoded_Wintry Mix,10.0,False
+Lasso,41,Weather_Condition_Broader_Encoded_Smoke,10.0,False
+Lasso,42,Weather_Condition_Broader_Encoded_Rain with Thunder,10.0,False
+Lasso,43,Weather_Condition_Broader_Encoded_Thunder,10.0,False
+Lasso,45,Weather_Condition_Broader_Encoded_Fog,10.0,False
+Lasso,46,Weather_Condition_Broader_Encoded_Snow,10.0,False
+Lasso,49,Weather_Condition_Broader_Encoded_Clear,10.0,False
+Lasso,50,Weather_Intensity_Encoded_Heavy,10.0,False
+Lasso,57,Wind_Direction_Standardized_Encoded_SE,10.0,False
+Lasso,58,Wind_Direction_Standardized_Encoded_NNW,10.0,False
+Lasso,59,Wind_Direction_Standardized_Encoded_WSW,10.0,False
+Lasso,60,Wind_Direction_Standardized_Encoded_SSE,10.0,False
+Lasso,61,Wind_Direction_Standardized_Encoded_NW,10.0,False
+Lasso,64,Wind_Direction_Standardized_Encoded_WNW,10.0,False
+Lasso,65,Wind_Direction_Standardized_Encoded_Variable,10.0,False
+Lasso,66,Wind_Direction_Standardized_Encoded_SSW,10.0,False
+Lasso,67,Wind_Direction_Standardized_Encoded_N,10.0,False
+Lasso,68,Wind_Direction_Standardized_Encoded_W,10.0,False
+Lasso,1,Wind_Chill(F)_Imputed,100.0,False
+Lasso,2,Humidity(%)_Imputed,100.0,False
+Lasso,3,Pressure(in)_Imputed,100.0,False
+Lasso,4,Visibility(mi)_Imputed,100.0,False
+Lasso,5,Wind_Speed(mph)_Imputed,100.0,False
+Lasso,9,Crossing,100.0,False
+Lasso,11,Junction,100.0,False
+Lasso,15,Station,100.0,False
+Lasso,16,Stop,100.0,False
+Lasso,18,Traffic_Signal,100.0,False
+Lasso,19,Weather_Windy_Reported,100.0,False
+Lasso,22,Hour_Of_Day_cos,100.0,False
+Lasso,25,Month_sin,100.0,False
+Lasso,26,Month_cos,100.0,False
+Lasso,44,Weather_Condition_Broader_Encoded_Haze,100.0,False
+Lasso,48,Weather_Condition_Broader_Encoded_Rain,100.0,False
+Lasso,51,Weather_Intensity_Encoded_Light,100.0,False
+Lasso,52,Wind_Direction_Standardized_Encoded_Unknown,100.0,False
+Lasso,53,Wind_Direction_Standardized_Encoded_ESE,100.0,False
+Lasso,54,Wind_Direction_Standardized_Encoded_ENE,100.0,False
+Lasso,55,Wind_Direction_Standardized_Encoded_NNE,100.0,False
+Lasso,56,Wind_Direction_Standardized_Encoded_NE,100.0,False
+Lasso,62,Wind_Direction_Standardized_Encoded_SW,100.0,False
+Lasso,63,Wind_Direction_Standardized_Encoded_E,100.0,False
+Lasso,69,Wind_Direction_Standardized_Encoded_S,100.0,False
+Lasso,70,Sunrise_Sunset_Encoded_Unknown,100.0,False

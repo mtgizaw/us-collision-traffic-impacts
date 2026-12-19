@@ -1,0 +1,81 @@
+position,feature,training_std
+0,Temperature(F)_Imputed,18.34874612761912
+1,Wind_Chill(F)_Imputed,16.905787984617007
+2,Humidity(%)_Imputed,22.447560886765178
+3,Pressure(in)_Imputed,0.8412428167792503
+4,Visibility(mi)_Imputed,2.2908039760267016
+5,Wind_Speed(mph)_Imputed,4.778936956301929
+6,Precipitation(in)_Imputed,0.11703020902384614
+7,Amenity,0.11484398055738988
+8,Bump,0.018979704096632573
+9,Crossing,0.33390698481480446
+10,Give_Way,0.07506110034749675
+11,Junction,0.2750320686075023
+12,No_Exit,0.05033229714445125
+13,Railway,0.09765260432268219
+14,Roundabout,0.005793665793040008
+15,Station,0.15855363623410468
+16,Stop,0.16596198040796417
+17,Traffic_Calming,0.030083441549781223
+18,Traffic_Signal,0.3940139406996498
+19,Weather_Windy_Reported,0.09029827324576295
+20,Weather_Nearby_Reported,0.03389853023859501
+21,Hour_Of_Day_sin,0.7684746533369969
+22,Hour_Of_Day_cos,0.5663647627404188
+23,Day_Of_Week_sin,0.7350894518834388
+24,Day_Of_Week_cos,0.6452603334535443
+25,Month_sin,0.7152117676730189
+26,Month_cos,0.6888743621122971
+27,Weather_Condition_Broader=Blowing Snow,0.010408784194475681
+28,Weather_Condition_Broader=Clear,0.49059042073991377
+29,Weather_Condition_Broader=Cloudy,0.49755849040549227
+30,Weather_Condition_Broader=Drizzle with Fog,0.0063232463046255655
+31,Weather_Condition_Broader=Dusty,0.01043246489034786
+32,Weather_Condition_Broader=Fog,0.11127671933057615
+33,Weather_Condition_Broader=Freezing Rain,0.02778405443601142
+34,Weather_Condition_Broader=Funnel Cloud,0.002165544221004723
+35,Weather_Condition_Broader=Hail,0.0029391613005560267
+36,Weather_Condition_Broader=Hail with Thunder,0.0014904315894285704
+37,Weather_Condition_Broader=Haze,0.10513368747226244
+38,Weather_Condition_Broader=Rain,0.2565708836439767
+39,Weather_Condition_Broader=Rain with Thunder,0.05755560805000035
+40,Weather_Condition_Broader=Sleet,0.010095879624957105
+41,Weather_Condition_Broader=Smoke,0.043848930351731485
+42,Weather_Condition_Broader=Snow,0.12620664064313825
+43,Weather_Condition_Broader=Snow with Thunder,0.003441987750972335
+44,Weather_Condition_Broader=Squalls,0.003512963170745687
+45,Weather_Condition_Broader=Thunder,0.07045295686649274
+46,Weather_Condition_Broader=Tornado,0.0008605017165361873
+47,Weather_Condition_Broader=Unknown,0.1502744126774368
+48,Weather_Condition_Broader=Volcanic Ash,0.0023302442001488146
+49,Weather_Condition_Broader=Wintry Mix,0.024608514788222884
+50,Weather_Condition_Broader=Wintry Mix with Thunder,0.0016477337125792163
+51,Weather_Condition_Broader=<unseen>,0.0
+52,Weather_Intensity=Heavy,0.0795589724744205
+53,Weather_Intensity=Light,0.2567846161017507
+54,Weather_Intensity=Not specified,0.2671398630350013
+55,Weather_Intensity=<unseen>,0.0
+56,Wind_Direction_Standardized=Calm,0.37962006120780223
+57,Wind_Direction_Standardized=E,0.21392756549701702
+58,Wind_Direction_Standardized=ENE,0.17959241643051624
+59,Wind_Direction_Standardized=ESE,0.17881127163120591
+60,Wind_Direction_Standardized=N,0.24306617383684712
+61,Wind_Direction_Standardized=NE,0.18126117819006302
+62,Wind_Direction_Standardized=NNE,0.18104656084492712
+63,Wind_Direction_Standardized=NNW,0.20066540531004642
+64,Wind_Direction_Standardized=NW,0.2106883580150959
+65,Wind_Direction_Standardized=S,0.26831052127208005
+66,Wind_Direction_Standardized=SE,0.18920488086209464
+67,Wind_Direction_Standardized=SSE,0.20897257577801526
+68,Wind_Direction_Standardized=SSW,0.21795577773047167
+69,Wind_Direction_Standardized=SW,0.21236732635974817
+70,Wind_Direction_Standardized=Unknown,0.1372368389828718
+71,Wind_Direction_Standardized=Variable,0.2148739699931517
+72,Wind_Direction_Standardized=W,0.2574482033781032
+73,Wind_Direction_Standardized=WNW,0.2143499199288168
+74,Wind_Direction_Standardized=WSW,0.2085030302875646
+75,Wind_Direction_Standardized=<unseen>,0.0
+76,Sunrise_Sunset=Day,0.4568102499798773
+77,Sunrise_Sunset=Night,0.4567632249385067
+78,Sunrise_Sunset=Unknown,0.010277564675011652
+79,Sunrise_Sunset=<unseen>,0.0

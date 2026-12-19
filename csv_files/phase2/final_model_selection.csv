@@ -1,0 +1,2 @@
+selected_model,selection_metric,selection_year,validation_rmse_minutes,validation_mae_minutes,predictors,training_period,test_period,refitted_on_validation,mean_dur_minutes,featuresCol,fitIntercept,standardization,solver,regParam,elasticNetParam,maxIter,tol,loss
+OLS,rmse,2021,21083.143592994362,1092.44009198624,72,2016-2020,2022-2023,False,249.96484289875582,Features,True,True,normal,0.0,0.0,100,1e-06,squaredError

@@ -1,0 +1,9 @@
+model,plot,view,split,scale,x_min,x_max,y_min,y_max,bins_per_axis,zoom_lower_quantile,zoom_upper_quantile,zoom_source,full_range_source,quantile_accuracy,padding_fraction,symlog_linear_threshold_minutes,split_rows,inside_view,outside_view
+OLS,actual_vs_predicted,zoom,train,linear,-211.00923313333976,814.2838411725492,-211.00923313333976,814.2838411725492,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,4051516,4009960,41556
+OLS,actual_vs_predicted,zoom,test,linear,-211.00923313333976,814.2838411725492,-211.00923313333976,814.2838411725492,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,1988943,1949177,39766
+OLS,actual_vs_predicted,full,train,symlog,-793.8044347369525,4039365.289228516,-793.8044347369525,4039365.289228516,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,4051516,4051516,0
+OLS,actual_vs_predicted,full,test,symlog,-793.8044347369525,4039365.289228516,-793.8044347369525,4039365.289228516,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,1988943,1988943,0
+OLS,residual_vs_predicted,zoom,train,linear,-210.16774313102457,771.3678510544748,-694.9312069248039,559.3901638369344,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,4051516,4000908,50608
+OLS,residual_vs_predicted,zoom,test,linear,-210.16774313102457,771.3678510544748,-694.9312069248039,559.3901638369344,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,1988943,1944698,44245
+OLS,residual_vs_predicted,full,train,symlog,-697.9336027435158,5694.336059244755,-6627.2003045625825,4210509.65000865,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,4051516,4051516,0
+OLS,residual_vs_predicted,full,test,symlog,-697.9336027435158,5694.336059244755,-6627.2003045625825,4210509.65000865,100,0.005,0.995,training predictions,training and test extrema,10000,0.02,60.0,1988943,1988943,0

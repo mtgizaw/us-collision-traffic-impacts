@@ -1,0 +1,2 @@
+model,maxIter,stepSize,maxDepth,minInstancesPerNode,maxBins,subsamplingRate,minInfoGain,featuresCol,lossType,featureSubsetStrategy,early_stopping,actual_boosting_iterations,total_nodes,min_tree_depth,mean_tree_depth,max_tree_depth,predictors,selection_metric,num_folds,seed,cv_mean_error,cv_std_error,cv_seconds,final_fit_seconds_excluding_preprocessing
+Gradient-Boosted Tree,50,0.1,5,100,32,1.0,0.0,Features,squared,all,False,50,2986,5,5.0,5,72,rmse,5,5644,9848.856758723578,547.719222751344,1530.7556445598602,64.85186266899109

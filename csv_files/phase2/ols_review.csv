@@ -1,0 +1,2 @@
+model,predictors,train_r2,train_adjusted_r2,train_mse,train_rmse,train_mae,val_r2,val_mse,val_rmse,val_mae,baseline_val_rmse,val_rmse_difference,slope_intervals_above_zero,slope_intervals_below_zero,slope_intervals_include_zero,undefined_slope_intervals,overall_f,overall_p
+OLS,72,0.0003500450830030699,0.00033227985793282677,98873670.34770052,9943.524040686005,363.07029874749725,-0.000402030929282704,444498943.7628192,21083.143592994362,1092.44009198624,21091.618789438955,-8.475196444593166,26,6,40,0,19.703948666037224,5.929480550138022e-249

@@ -1,0 +1,1873 @@
+model,regParam,feature_index,term,coefficient,is_zero
+Lasso,0.001,0,Temperature(F)_Imputed,-0.3830549413111253,False
+Lasso,0.001,1,Wind_Chill(F)_Imputed,3.8293807747299704,False
+Lasso,0.001,2,Humidity(%)_Imputed,2.0762158299586346,False
+Lasso,0.001,3,Pressure(in)_Imputed,-23.69128906034609,False
+Lasso,0.001,4,Visibility(mi)_Imputed,16.13637245347761,False
+Lasso,0.001,5,Wind_Speed(mph)_Imputed,3.380874656108989,False
+Lasso,0.001,6,Precipitation(in)_Imputed,5.938158651279859,False
+Lasso,0.001,7,Amenity,4.1497339345063065,False
+Lasso,0.001,8,Bump,-102.96077845899761,False
+Lasso,0.001,9,Crossing,-41.792033298497685,False
+Lasso,0.001,10,Give_Way,-75.75335971823732,False
+Lasso,0.001,11,Junction,130.2873917896572,False
+Lasso,0.001,12,No_Exit,-60.538035408933666,False
+Lasso,0.001,13,Railway,74.87674181907899,False
+Lasso,0.001,14,Roundabout,-296.7136556218763,False
+Lasso,0.001,15,Station,-70.75717465780819,False
+Lasso,0.001,16,Stop,-106.99823948323242,False
+Lasso,0.001,17,Traffic_Calming,-53.10799107952916,False
+Lasso,0.001,18,Traffic_Signal,-141.57180295142655,False
+Lasso,0.001,19,Weather_Windy_Reported,95.63983479915225,False
+Lasso,0.001,20,Weather_Nearby_Reported,149.98794754489646,False
+Lasso,0.001,21,Hour_Of_Day_sin,-12.646313206476503,False
+Lasso,0.001,22,Hour_Of_Day_cos,151.42432891998422,False
+Lasso,0.001,23,Day_Of_Week_sin,-12.322990540215958,False
+Lasso,0.001,24,Day_Of_Week_cos,8.505383747966253,False
+Lasso,0.001,25,Month_sin,-83.93284790264947,False
+Lasso,0.001,26,Month_cos,89.21224686423425,False
+Lasso,0.001,27,Weather_Condition_Broader_Encoded_Tornado,-122.36332182078212,False
+Lasso,0.001,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-221.95808086944032,False
+Lasso,0.001,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-207.60436846318103,False
+Lasso,0.001,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-46.30642576833483,False
+Lasso,0.001,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-84.14882436823008,False
+Lasso,0.001,32,Weather_Condition_Broader_Encoded_Hail,-114.93725745839359,False
+Lasso,0.001,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-77.35685419522669,False
+Lasso,0.001,34,Weather_Condition_Broader_Encoded_Squalls,-207.89177199325425,False
+Lasso,0.001,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-159.27646509455582,False
+Lasso,0.001,36,Weather_Condition_Broader_Encoded_Sleet,-104.67778195397638,False
+Lasso,0.001,37,Weather_Condition_Broader_Encoded_Blowing Snow,-8.781847131858356,False
+Lasso,0.001,38,Weather_Condition_Broader_Encoded_Dusty,-96.78255236198656,False
+Lasso,0.001,39,Weather_Condition_Broader_Encoded_Wintry Mix,-183.4022477998077,False
+Lasso,0.001,40,Weather_Condition_Broader_Encoded_Freezing Rain,-49.475676834938014,False
+Lasso,0.001,41,Weather_Condition_Broader_Encoded_Smoke,93.48595440303579,False
+Lasso,0.001,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-72.89498765086007,False
+Lasso,0.001,43,Weather_Condition_Broader_Encoded_Thunder,7.413397137949086,False
+Lasso,0.001,44,Weather_Condition_Broader_Encoded_Haze,-43.56098448690676,False
+Lasso,0.001,45,Weather_Condition_Broader_Encoded_Fog,102.3289616099919,False
+Lasso,0.001,46,Weather_Condition_Broader_Encoded_Snow,-29.482073630837142,False
+Lasso,0.001,47,Weather_Condition_Broader_Encoded_Unknown,-5.334227060713941,False
+Lasso,0.001,48,Weather_Condition_Broader_Encoded_Rain,-85.10784964900702,False
+Lasso,0.001,49,Weather_Condition_Broader_Encoded_Clear,29.759718197560677,False
+Lasso,0.001,50,Weather_Intensity_Encoded_Heavy,95.19231218405749,False
+Lasso,0.001,51,Weather_Intensity_Encoded_Light,-15.34103432727094,False
+Lasso,0.001,52,Wind_Direction_Standardized_Encoded_Unknown,232.7200296480588,False
+Lasso,0.001,53,Wind_Direction_Standardized_Encoded_ESE,181.1402857240349,False
+Lasso,0.001,54,Wind_Direction_Standardized_Encoded_ENE,362.26864199517826,False
+Lasso,0.001,55,Wind_Direction_Standardized_Encoded_NNE,202.78737466335593,False
+Lasso,0.001,56,Wind_Direction_Standardized_Encoded_NE,176.71298174578146,False
+Lasso,0.001,57,Wind_Direction_Standardized_Encoded_SE,119.53856706686216,False
+Lasso,0.001,58,Wind_Direction_Standardized_Encoded_NNW,94.07235982693786,False
+Lasso,0.001,59,Wind_Direction_Standardized_Encoded_WSW,66.03995320566774,False
+Lasso,0.001,60,Wind_Direction_Standardized_Encoded_SSE,110.42749333110855,False
+Lasso,0.001,61,Wind_Direction_Standardized_Encoded_NW,95.88696805526757,False
+Lasso,0.001,62,Wind_Direction_Standardized_Encoded_SW,6.305063719126267,False
+Lasso,0.001,63,Wind_Direction_Standardized_Encoded_E,152.46462194624746,False
+Lasso,0.001,64,Wind_Direction_Standardized_Encoded_WNW,74.17702715091274,False
+Lasso,0.001,65,Wind_Direction_Standardized_Encoded_Variable,69.11253715743103,False
+Lasso,0.001,66,Wind_Direction_Standardized_Encoded_SSW,102.72198327240078,False
+Lasso,0.001,67,Wind_Direction_Standardized_Encoded_N,121.04721175701243,False
+Lasso,0.001,68,Wind_Direction_Standardized_Encoded_W,87.15544901115341,False
+Lasso,0.001,69,Wind_Direction_Standardized_Encoded_S,-6.9104223290574325,False
+Lasso,0.001,70,Sunrise_Sunset_Encoded_Unknown,3413.998355150632,False
+Lasso,0.001,71,Sunrise_Sunset_Encoded_Night,-1.132293064232212,False
+Lasso,0.01,0,Temperature(F)_Imputed,-0.37908196056527904,False
+Lasso,0.01,1,Wind_Chill(F)_Imputed,3.8251840557996104,False
+Lasso,0.01,2,Humidity(%)_Imputed,2.074840198724431,False
+Lasso,0.01,3,Pressure(in)_Imputed,-23.68499837120715,False
+Lasso,0.01,4,Visibility(mi)_Imputed,16.133568430956526,False
+Lasso,0.01,5,Wind_Speed(mph)_Imputed,3.3829867352865644,False
+Lasso,0.01,6,Precipitation(in)_Imputed,5.850784271421786,False
+Lasso,0.01,7,Amenity,4.043434010402233,False
+Lasso,0.01,8,Bump,-102.65600080741604,False
+Lasso,0.01,9,Crossing,-41.76984047107402,False
+Lasso,0.01,10,Give_Way,-75.64500716803418,False
+Lasso,0.01,11,Junction,130.25795875680694,False
+Lasso,0.01,12,No_Exit,-60.37752751186548,False
+Lasso,0.01,13,Railway,74.76044270997566,False
+Lasso,0.01,14,Roundabout,-295.12474614069043,False
+Lasso,0.01,15,Station,-70.69476345170935,False
+Lasso,0.01,16,Stop,-106.9504251713726,False
+Lasso,0.01,17,Traffic_Calming,-52.93904839498949,False
+Lasso,0.01,18,Traffic_Signal,-141.55963764615288,False
+Lasso,0.01,19,Weather_Windy_Reported,95.52592249588557,False
+Lasso,0.01,20,Weather_Nearby_Reported,149.77622263094995,False
+Lasso,0.01,21,Hour_Of_Day_sin,-12.631858435406619,False
+Lasso,0.01,22,Hour_Of_Day_cos,151.35449692263458,False
+Lasso,0.01,23,Day_Of_Week_sin,-12.309340529952966,False
+Lasso,0.01,24,Day_Of_Week_cos,8.490889538376306,False
+Lasso,0.01,25,Month_sin,-83.91230865909915,False
+Lasso,0.01,26,Month_cos,89.20245583130705,False
+Lasso,0.01,27,Weather_Condition_Broader_Encoded_Tornado,-111.90617850127958,False
+Lasso,0.01,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-215.65755397600145,False
+Lasso,0.01,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-202.078184017343,False
+Lasso,0.01,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-42.19782210554504,False
+Lasso,0.01,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-80.30260313413125,False
+Lasso,0.01,32,Weather_Condition_Broader_Encoded_Hail,-111.84470383864922,False
+Lasso,0.01,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-74.59695211565298,False
+Lasso,0.01,34,Weather_Condition_Broader_Encoded_Squalls,-205.29142231973518,False
+Lasso,0.01,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-157.81195919512243,False
+Lasso,0.01,36,Weather_Condition_Broader_Encoded_Sleet,-103.68855402251619,False
+Lasso,0.01,37,Weather_Condition_Broader_Encoded_Blowing Snow,-7.938145836332094,False
+Lasso,0.01,38,Weather_Condition_Broader_Encoded_Dusty,-95.91555510453111,False
+Lasso,0.01,39,Weather_Condition_Broader_Encoded_Wintry Mix,-183.0072560950997,False
+Lasso,0.01,40,Weather_Condition_Broader_Encoded_Freezing Rain,-49.013583961481345,False
+Lasso,0.01,41,Weather_Condition_Broader_Encoded_Smoke,93.24300403363766,False
+Lasso,0.01,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-72.58289648263484,False
+Lasso,0.01,43,Weather_Condition_Broader_Encoded_Thunder,7.41060685223525,False
+Lasso,0.01,44,Weather_Condition_Broader_Encoded_Haze,-43.51035002626717,False
+Lasso,0.01,45,Weather_Condition_Broader_Encoded_Fog,102.2296780307621,False
+Lasso,0.01,46,Weather_Condition_Broader_Encoded_Snow,-29.282243454130096,False
+Lasso,0.01,47,Weather_Condition_Broader_Encoded_Unknown,-5.076590482416068,False
+Lasso,0.01,48,Weather_Condition_Broader_Encoded_Rain,-84.91920443583177,False
+Lasso,0.01,49,Weather_Condition_Broader_Encoded_Clear,29.730380043808566,False
+Lasso,0.01,50,Weather_Intensity_Encoded_Heavy,94.96102197592896,False
+Lasso,0.01,51,Weather_Intensity_Encoded_Light,-15.469055309650518,False
+Lasso,0.01,52,Wind_Direction_Standardized_Encoded_Unknown,232.26177501878533,False
+Lasso,0.01,53,Wind_Direction_Standardized_Encoded_ESE,180.89756901978157,False
+Lasso,0.01,54,Wind_Direction_Standardized_Encoded_ENE,362.02794299585184,False
+Lasso,0.01,55,Wind_Direction_Standardized_Encoded_NNE,202.54790580150333,False
+Lasso,0.01,56,Wind_Direction_Standardized_Encoded_NE,176.4728410804457,False
+Lasso,0.01,57,Wind_Direction_Standardized_Encoded_SE,119.30151458933926,False
+Lasso,0.01,58,Wind_Direction_Standardized_Encoded_NNW,93.83588514315743,False
+Lasso,0.01,59,Wind_Direction_Standardized_Encoded_WSW,65.80458555697358,False
+Lasso,0.01,60,Wind_Direction_Standardized_Encoded_SSE,110.19270055261597,False
+Lasso,0.01,61,Wind_Direction_Standardized_Encoded_NW,95.65225939318739,False
+Lasso,0.01,62,Wind_Direction_Standardized_Encoded_SW,6.066572082343811,False
+Lasso,0.01,63,Wind_Direction_Standardized_Encoded_E,152.22839825696022,False
+Lasso,0.01,64,Wind_Direction_Standardized_Encoded_WNW,73.94106611188865,False
+Lasso,0.01,65,Wind_Direction_Standardized_Encoded_Variable,68.87406108058788,False
+Lasso,0.01,66,Wind_Direction_Standardized_Encoded_SSW,102.48925144964261,False
+Lasso,0.01,67,Wind_Direction_Standardized_Encoded_N,120.80569329854838,False
+Lasso,0.01,68,Wind_Direction_Standardized_Encoded_W,86.9270648728696,False
+Lasso,0.01,69,Wind_Direction_Standardized_Encoded_S,-7.074193828100411,False
+Lasso,0.01,70,Sunrise_Sunset_Encoded_Unknown,3413.208499532685,False
+Lasso,0.01,71,Sunrise_Sunset_Encoded_Night,-1.0268744185309402,False
+Lasso,0.02,0,Temperature(F)_Imputed,-0.37548416418414443,False
+Lasso,0.02,1,Wind_Chill(F)_Imputed,3.820547437790232,False
+Lasso,0.02,2,Humidity(%)_Imputed,2.0737388115982665,False
+Lasso,0.02,3,Pressure(in)_Imputed,-23.674827867152207,False
+Lasso,0.02,4,Visibility(mi)_Imputed,16.14788666497393,False
+Lasso,0.02,5,Wind_Speed(mph)_Imputed,3.383791315035666,False
+Lasso,0.02,6,Precipitation(in)_Imputed,5.736534928963276,False
+Lasso,0.02,7,Amenity,3.9211157715710327,False
+Lasso,0.02,8,Bump,-102.30230399668582,False
+Lasso,0.02,9,Crossing,-41.74613068715296,False
+Lasso,0.02,10,Give_Way,-75.51948269584568,False
+Lasso,0.02,11,Junction,130.22392060902405,False
+Lasso,0.02,12,No_Exit,-60.198000156923904,False
+Lasso,0.02,13,Railway,74.63113993030754,False
+Lasso,0.02,14,Roundabout,-293.3539992353337,False
+Lasso,0.02,15,Station,-70.62314366704526,False
+Lasso,0.02,16,Stop,-106.89351427812694,False
+Lasso,0.02,17,Traffic_Calming,-52.76868677448825,False
+Lasso,0.02,18,Traffic_Signal,-141.55267210240956,False
+Lasso,0.02,19,Weather_Windy_Reported,95.41432953631362,False
+Lasso,0.02,20,Weather_Nearby_Reported,149.3837999864507,False
+Lasso,0.02,21,Hour_Of_Day_sin,-12.6309176245002,False
+Lasso,0.02,22,Hour_Of_Day_cos,151.22303824360472,False
+Lasso,0.02,23,Day_Of_Week_sin,-12.292281601707211,False
+Lasso,0.02,24,Day_Of_Week_cos,8.473025001334264,False
+Lasso,0.02,25,Month_sin,-83.8831609562978,False
+Lasso,0.02,26,Month_cos,89.1573823867263,False
+Lasso,0.02,27,Weather_Condition_Broader_Encoded_Tornado,-100.24518974086706,False
+Lasso,0.02,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-208.47009175553063,False
+Lasso,0.02,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-195.93853865494765,False
+Lasso,0.02,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-37.63128173083321,False
+Lasso,0.02,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-76.10348312062473,False
+Lasso,0.02,32,Weather_Condition_Broader_Encoded_Hail,-108.38038915904673,False
+Lasso,0.02,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-71.24406064918645,False
+Lasso,0.02,34,Weather_Condition_Broader_Encoded_Squalls,-202.36963549172793,False
+Lasso,0.02,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-156.05325722901853,False
+Lasso,0.02,36,Weather_Condition_Broader_Encoded_Sleet,-102.3276793715976,False
+Lasso,0.02,37,Weather_Condition_Broader_Encoded_Blowing Snow,-6.954122585992668,False
+Lasso,0.02,38,Weather_Condition_Broader_Encoded_Dusty,-94.87641390233438,False
+Lasso,0.02,39,Weather_Condition_Broader_Encoded_Wintry Mix,-182.49637099493805,False
+Lasso,0.02,40,Weather_Condition_Broader_Encoded_Freezing Rain,-48.18561154784779,False
+Lasso,0.02,41,Weather_Condition_Broader_Encoded_Smoke,93.08762533107539,False
+Lasso,0.02,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-71.88797547205102,False
+Lasso,0.02,43,Weather_Condition_Broader_Encoded_Thunder,7.466862550412532,False
+Lasso,0.02,44,Weather_Condition_Broader_Encoded_Haze,-43.3887599322706,False
+Lasso,0.02,45,Weather_Condition_Broader_Encoded_Fog,102.26934441935961,False
+Lasso,0.02,46,Weather_Condition_Broader_Encoded_Snow,-28.740686466492917,False
+Lasso,0.02,47,Weather_Condition_Broader_Encoded_Unknown,-5.002884643656365,False
+Lasso,0.02,48,Weather_Condition_Broader_Encoded_Rain,-84.44423997713324,False
+Lasso,0.02,49,Weather_Condition_Broader_Encoded_Clear,29.698360120687415,False
+Lasso,0.02,50,Weather_Intensity_Encoded_Heavy,94.47947710059847,False
+Lasso,0.02,51,Weather_Intensity_Encoded_Light,-15.96370495999671,False
+Lasso,0.02,52,Wind_Direction_Standardized_Encoded_Unknown,232.00385386889423,False
+Lasso,0.02,53,Wind_Direction_Standardized_Encoded_ESE,180.65493740573868,False
+Lasso,0.02,54,Wind_Direction_Standardized_Encoded_ENE,361.8003467881488,False
+Lasso,0.02,55,Wind_Direction_Standardized_Encoded_NNE,202.32611048452745,False
+Lasso,0.02,56,Wind_Direction_Standardized_Encoded_NE,176.23545468712783,False
+Lasso,0.02,57,Wind_Direction_Standardized_Encoded_SE,119.06747396851381,False
+Lasso,0.02,58,Wind_Direction_Standardized_Encoded_NNW,93.59273461944612,False
+Lasso,0.02,59,Wind_Direction_Standardized_Encoded_WSW,65.56648744781282,False
+Lasso,0.02,60,Wind_Direction_Standardized_Encoded_SSE,109.96549214573052,False
+Lasso,0.02,61,Wind_Direction_Standardized_Encoded_NW,95.40352219133577,False
+Lasso,0.02,62,Wind_Direction_Standardized_Encoded_SW,5.838480161562372,False
+Lasso,0.02,63,Wind_Direction_Standardized_Encoded_E,152.00408404338825,False
+Lasso,0.02,64,Wind_Direction_Standardized_Encoded_WNW,73.6955064172505,False
+Lasso,0.02,65,Wind_Direction_Standardized_Encoded_Variable,68.61936030136627,False
+Lasso,0.02,66,Wind_Direction_Standardized_Encoded_SSW,102.2596928275874,False
+Lasso,0.02,67,Wind_Direction_Standardized_Encoded_N,120.57936567865971,False
+Lasso,0.02,68,Wind_Direction_Standardized_Encoded_W,86.69542871058596,False
+Lasso,0.02,69,Wind_Direction_Standardized_Encoded_S,-7.221689442572559,False
+Lasso,0.02,70,Sunrise_Sunset_Encoded_Unknown,3412.4155996142995,False
+Lasso,0.02,71,Sunrise_Sunset_Encoded_Night,-0.8549388712313484,False
+Lasso,0.03,0,Temperature(F)_Imputed,-0.36934660162387234,False
+Lasso,0.03,1,Wind_Chill(F)_Imputed,3.8150807732197025,False
+Lasso,0.03,2,Humidity(%)_Imputed,2.0723533610721367,False
+Lasso,0.03,3,Pressure(in)_Imputed,-23.67035640548872,False
+Lasso,0.03,4,Visibility(mi)_Imputed,16.14046452550698,False
+Lasso,0.03,5,Wind_Speed(mph)_Imputed,3.3883881866456256,False
+Lasso,0.03,6,Precipitation(in)_Imputed,5.649366727797477,False
+Lasso,0.03,7,Amenity,3.813013750467317,False
+Lasso,0.03,8,Bump,-102.01802379331252,False
+Lasso,0.03,9,Crossing,-41.71366993729,False
+Lasso,0.03,10,Give_Way,-75.39474286759385,False
+Lasso,0.03,11,Junction,130.1922801111409,False
+Lasso,0.03,12,No_Exit,-60.018359076257504,False
+Lasso,0.03,13,Railway,74.4894311545668,False
+Lasso,0.03,14,Roundabout,-291.58437778261,False
+Lasso,0.03,15,Station,-70.54682316745176,False
+Lasso,0.03,16,Stop,-106.84581595918856,False
+Lasso,0.03,17,Traffic_Calming,-52.55869012454493,False
+Lasso,0.03,18,Traffic_Signal,-141.55220463491543,False
+Lasso,0.03,19,Weather_Windy_Reported,95.28110726484857,False
+Lasso,0.03,20,Weather_Nearby_Reported,149.2259002417792,False
+Lasso,0.03,21,Hour_Of_Day_sin,-12.616405094752164,False
+Lasso,0.03,22,Hour_Of_Day_cos,151.07381394824841,False
+Lasso,0.03,23,Day_Of_Week_sin,-12.278282953161701,False
+Lasso,0.03,24,Day_Of_Week_cos,8.45812743349997,False
+Lasso,0.03,25,Month_sin,-83.85194868644135,False
+Lasso,0.03,26,Month_cos,89.15082857342905,False
+Lasso,0.03,27,Weather_Condition_Broader_Encoded_Tornado,-88.59907041967719,False
+Lasso,0.03,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-201.43379046821582,False
+Lasso,0.03,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-189.77069021153088,False
+Lasso,0.03,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-33.05810906665386,False
+Lasso,0.03,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-71.8153347744648,False
+Lasso,0.03,32,Weather_Condition_Broader_Encoded_Hail,-104.93430688322319,False
+Lasso,0.03,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-68.09882380543604,False
+Lasso,0.03,34,Weather_Condition_Broader_Encoded_Squalls,-199.47746779598947,False
+Lasso,0.03,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-154.39401443346705,False
+Lasso,0.03,36,Weather_Condition_Broader_Encoded_Sleet,-101.243638788859,False
+Lasso,0.03,37,Weather_Condition_Broader_Encoded_Blowing Snow,-6.010260003687314,False
+Lasso,0.03,38,Weather_Condition_Broader_Encoded_Dusty,-93.8969726971238,False
+Lasso,0.03,39,Weather_Condition_Broader_Encoded_Wintry Mix,-182.05660205333,False
+Lasso,0.03,40,Weather_Condition_Broader_Encoded_Freezing Rain,-47.759740206510074,False
+Lasso,0.03,41,Weather_Condition_Broader_Encoded_Smoke,92.78290600019744,False
+Lasso,0.03,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-71.6237486471043,False
+Lasso,0.03,43,Weather_Condition_Broader_Encoded_Thunder,7.464877633225384,False
+Lasso,0.03,44,Weather_Condition_Broader_Encoded_Haze,-43.36886315775525,False
+Lasso,0.03,45,Weather_Condition_Broader_Encoded_Fog,102.13223533331619,False
+Lasso,0.03,46,Weather_Condition_Broader_Encoded_Snow,-28.592762759816125,False
+Lasso,0.03,47,Weather_Condition_Broader_Encoded_Unknown,-4.681235480979253,False
+Lasso,0.03,48,Weather_Condition_Broader_Encoded_Rain,-84.30558127856725,False
+Lasso,0.03,49,Weather_Condition_Broader_Encoded_Clear,29.666602174761515,False
+Lasso,0.03,50,Weather_Intensity_Encoded_Heavy,94.22228070856849,False
+Lasso,0.03,51,Weather_Intensity_Encoded_Light,-16.054686181941115,False
+Lasso,0.03,52,Wind_Direction_Standardized_Encoded_Unknown,231.37159168201683,False
+Lasso,0.03,53,Wind_Direction_Standardized_Encoded_ESE,180.30368151252756,False
+Lasso,0.03,54,Wind_Direction_Standardized_Encoded_ENE,361.43626541336397,False
+Lasso,0.03,55,Wind_Direction_Standardized_Encoded_NNE,201.95704589514784,False
+Lasso,0.03,56,Wind_Direction_Standardized_Encoded_NE,175.88237175621478,False
+Lasso,0.03,57,Wind_Direction_Standardized_Encoded_SE,118.70284860492556,False
+Lasso,0.03,58,Wind_Direction_Standardized_Encoded_NNW,93.24638015327858,False
+Lasso,0.03,59,Wind_Direction_Standardized_Encoded_WSW,65.20380920792996,False
+Lasso,0.03,60,Wind_Direction_Standardized_Encoded_SSE,109.61154833048516,False
+Lasso,0.03,61,Wind_Direction_Standardized_Encoded_NW,95.05907476216848,False
+Lasso,0.03,62,Wind_Direction_Standardized_Encoded_SW,5.473820979183058,False
+Lasso,0.03,63,Wind_Direction_Standardized_Encoded_E,151.65860615982317,False
+Lasso,0.03,64,Wind_Direction_Standardized_Encoded_WNW,73.34423735884306,False
+Lasso,0.03,65,Wind_Direction_Standardized_Encoded_Variable,68.26434104870545,False
+Lasso,0.03,66,Wind_Direction_Standardized_Encoded_SSW,101.89441139511663,False
+Lasso,0.03,67,Wind_Direction_Standardized_Encoded_N,120.21709452018607,False
+Lasso,0.03,68,Wind_Direction_Standardized_Encoded_W,86.3436112746304,False
+Lasso,0.03,69,Wind_Direction_Standardized_Encoded_S,-7.505740393914936,False
+Lasso,0.03,70,Sunrise_Sunset_Encoded_Unknown,3411.574661007603,False
+Lasso,0.03,71,Sunrise_Sunset_Encoded_Night,-0.657096346814169,False
+Lasso,0.04,0,Temperature(F)_Imputed,-0.36577950036104623,False
+Lasso,0.04,1,Wind_Chill(F)_Imputed,3.811238202514317,False
+Lasso,0.04,2,Humidity(%)_Imputed,2.070007852211044,False
+Lasso,0.04,3,Pressure(in)_Imputed,-23.660446028461248,False
+Lasso,0.04,4,Visibility(mi)_Imputed,16.124228104897437,False
+Lasso,0.04,5,Wind_Speed(mph)_Imputed,3.394368202383545,False
+Lasso,0.04,6,Precipitation(in)_Imputed,5.565381237039769,False
+Lasso,0.04,7,Amenity,3.682537574536736,False
+Lasso,0.04,8,Bump,-101.68089550548798,False
+Lasso,0.04,9,Crossing,-41.70573623236159,False
+Lasso,0.04,10,Give_Way,-75.28558599338426,False
+Lasso,0.04,11,Junction,130.16226463220912,False
+Lasso,0.04,12,No_Exit,-59.8366774557423,False
+Lasso,0.04,13,Railway,74.37165984387003,False
+Lasso,0.04,14,Roundabout,-289.8007491099597,False
+Lasso,0.04,15,Station,-70.47974828777011,False
+Lasso,0.04,16,Stop,-106.7903507438151,False
+Lasso,0.04,17,Traffic_Calming,-52.35697521972809,False
+Lasso,0.04,18,Traffic_Signal,-141.52133930419586,False
+Lasso,0.04,19,Weather_Windy_Reported,95.11328871763688,False
+Lasso,0.04,20,Weather_Nearby_Reported,149.00945729064247,False
+Lasso,0.04,21,Hour_Of_Day_sin,-12.591646479975196,False
+Lasso,0.04,22,Hour_Of_Day_cos,151.0839426056941,False
+Lasso,0.04,23,Day_Of_Week_sin,-12.263669413103443,False
+Lasso,0.04,24,Day_Of_Week_cos,8.44278861818487,False
+Lasso,0.04,25,Month_sin,-83.83675949660913,False
+Lasso,0.04,26,Month_cos,89.14648720836352,False
+Lasso,0.04,27,Weather_Condition_Broader_Encoded_Tornado,-77.03524607162973,False
+Lasso,0.04,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-194.5574677409477,False
+Lasso,0.04,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-183.67936237364358,False
+Lasso,0.04,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-28.506275094631864,False
+Lasso,0.04,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-67.52893359723262,False
+Lasso,0.04,32,Weather_Condition_Broader_Encoded_Hail,-101.5179953925983,False
+Lasso,0.04,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-65.33072938659859,False
+Lasso,0.04,34,Weather_Condition_Broader_Encoded_Squalls,-196.71655344442223,False
+Lasso,0.04,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-152.89618207544572,False
+Lasso,0.04,36,Weather_Condition_Broader_Encoded_Sleet,-100.27651344426778,False
+Lasso,0.04,37,Weather_Condition_Broader_Encoded_Blowing Snow,-5.147631405182874,False
+Lasso,0.04,38,Weather_Condition_Broader_Encoded_Dusty,-93.09675131893454,False
+Lasso,0.04,39,Weather_Condition_Broader_Encoded_Wintry Mix,-181.6578224915035,False
+Lasso,0.04,40,Weather_Condition_Broader_Encoded_Freezing Rain,-47.404939890326325,False
+Lasso,0.04,41,Weather_Condition_Broader_Encoded_Smoke,92.42363233018436,False
+Lasso,0.04,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-71.45432352998677,False
+Lasso,0.04,43,Weather_Condition_Broader_Encoded_Thunder,7.42585154145671,False
+Lasso,0.04,44,Weather_Condition_Broader_Encoded_Haze,-43.40739386856275,False
+Lasso,0.04,45,Weather_Condition_Broader_Encoded_Fog,101.8846283798981,False
+Lasso,0.04,46,Weather_Condition_Broader_Encoded_Snow,-28.537261398207352,False
+Lasso,0.04,47,Weather_Condition_Broader_Encoded_Unknown,-4.1631266152399204,False
+Lasso,0.04,48,Weather_Condition_Broader_Encoded_Rain,-84.21862582143409,False
+Lasso,0.04,49,Weather_Condition_Broader_Encoded_Clear,29.618301396532406,False
+Lasso,0.04,50,Weather_Intensity_Encoded_Heavy,94.12523242185317,False
+Lasso,0.04,51,Weather_Intensity_Encoded_Light,-15.955463274876303,False
+Lasso,0.04,52,Wind_Direction_Standardized_Encoded_Unknown,230.5630851856919,False
+Lasso,0.04,53,Wind_Direction_Standardized_Encoded_ESE,179.98989422096827,False
+Lasso,0.04,54,Wind_Direction_Standardized_Encoded_ENE,361.1170350846586,False
+Lasso,0.04,55,Wind_Direction_Standardized_Encoded_NNE,201.64282184922385,False
+Lasso,0.04,56,Wind_Direction_Standardized_Encoded_NE,175.5712317998181,False
+Lasso,0.04,57,Wind_Direction_Standardized_Encoded_SE,118.40514280421539,False
+Lasso,0.04,58,Wind_Direction_Standardized_Encoded_NNW,92.93825659115483,False
+Lasso,0.04,59,Wind_Direction_Standardized_Encoded_WSW,64.90039562181552,False
+Lasso,0.04,60,Wind_Direction_Standardized_Encoded_SSE,109.30324593632828,False
+Lasso,0.04,61,Wind_Direction_Standardized_Encoded_NW,94.74844864740041,False
+Lasso,0.04,62,Wind_Direction_Standardized_Encoded_SW,5.1716746183092,False
+Lasso,0.04,63,Wind_Direction_Standardized_Encoded_E,151.3487625043912,False
+Lasso,0.04,64,Wind_Direction_Standardized_Encoded_WNW,73.03319769771265,False
+Lasso,0.04,65,Wind_Direction_Standardized_Encoded_Variable,67.97796216607982,False
+Lasso,0.04,66,Wind_Direction_Standardized_Encoded_SSW,101.59366141659794,False
+Lasso,0.04,67,Wind_Direction_Standardized_Encoded_N,119.88949687936423,False
+Lasso,0.04,68,Wind_Direction_Standardized_Encoded_W,86.04880736944533,False
+Lasso,0.04,69,Wind_Direction_Standardized_Encoded_S,-7.728119929931139,False
+Lasso,0.04,70,Sunrise_Sunset_Encoded_Unknown,3410.690339085269,False
+Lasso,0.04,71,Sunrise_Sunset_Encoded_Night,-0.6283213399848632,False
+Lasso,0.05,0,Temperature(F)_Imputed,-0.3613068706875143,False
+Lasso,0.05,1,Wind_Chill(F)_Imputed,3.8065875321198237,False
+Lasso,0.05,2,Humidity(%)_Imputed,2.0685134707689112,False
+Lasso,0.05,3,Pressure(in)_Imputed,-23.65368494077462,False
+Lasso,0.05,4,Visibility(mi)_Imputed,16.124381550540797,False
+Lasso,0.05,5,Wind_Speed(mph)_Imputed,3.3986428589147395,False
+Lasso,0.05,6,Precipitation(in)_Imputed,5.475767223262588,False
+Lasso,0.05,7,Amenity,3.5730697262776716,False
+Lasso,0.05,8,Bump,-101.35407237220274,False
+Lasso,0.05,9,Crossing,-41.688248612901205,False
+Lasso,0.05,10,Give_Way,-75.16167735228642,False
+Lasso,0.05,11,Junction,130.12866300029697,False
+Lasso,0.05,12,No_Exit,-59.650699848337894,False
+Lasso,0.05,13,Railway,74.25467228405121,False
+Lasso,0.05,14,Roundabout,-288.02973279014685,False
+Lasso,0.05,15,Station,-70.41068493514356,False
+Lasso,0.05,16,Stop,-106.73815725812081,False
+Lasso,0.05,17,Traffic_Calming,-52.16543300780844,False
+Lasso,0.05,18,Traffic_Signal,-141.50474432440663,False
+Lasso,0.05,19,Weather_Windy_Reported,94.97404242644525,False
+Lasso,0.05,20,Weather_Nearby_Reported,148.76260018154113,False
+Lasso,0.05,21,Hour_Of_Day_sin,-12.577361091087988,False
+Lasso,0.05,22,Hour_Of_Day_cos,151.02056002131175,False
+Lasso,0.05,23,Day_Of_Week_sin,-12.248525867915037,False
+Lasso,0.05,24,Day_Of_Week_cos,8.427422648713723,False
+Lasso,0.05,25,Month_sin,-83.81573210720695,False
+Lasso,0.05,26,Month_cos,89.12889165663398,False
+Lasso,0.05,27,Weather_Condition_Broader_Encoded_Tornado,-65.41129635333645,False
+Lasso,0.05,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-187.56277871312068,False
+Lasso,0.05,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-177.54955791534317,False
+Lasso,0.05,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-23.954865065903334,False
+Lasso,0.05,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-63.30885077765156,False
+Lasso,0.05,32,Weather_Condition_Broader_Encoded_Hail,-98.06956442189853,False
+Lasso,0.05,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-62.20449572901989,False
+Lasso,0.05,34,Weather_Condition_Broader_Encoded_Squalls,-193.884423704267,False
+Lasso,0.05,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-151.23707419949574,False
+Lasso,0.05,36,Weather_Condition_Broader_Encoded_Sleet,-99.19183504800247,False
+Lasso,0.05,37,Weather_Condition_Broader_Encoded_Blowing Snow,-4.231046978566244,False
+Lasso,0.05,38,Weather_Condition_Broader_Encoded_Dusty,-92.1549315346339,False
+Lasso,0.05,39,Weather_Condition_Broader_Encoded_Wintry Mix,-181.20993106099655,False
+Lasso,0.05,40,Weather_Condition_Broader_Encoded_Freezing Rain,-46.877079953383756,False
+Lasso,0.05,41,Weather_Condition_Broader_Encoded_Smoke,92.18218049016068,False
+Lasso,0.05,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-71.10228620961657,False
+Lasso,0.05,43,Weather_Condition_Broader_Encoded_Thunder,7.438826858024829,False
+Lasso,0.05,44,Weather_Condition_Broader_Encoded_Haze,-43.3611184262262,False
+Lasso,0.05,45,Weather_Condition_Broader_Encoded_Fog,101.78946714551867,False
+Lasso,0.05,46,Weather_Condition_Broader_Encoded_Snow,-28.285239519125813,False
+Lasso,0.05,47,Weather_Condition_Broader_Encoded_Unknown,-4.023741217384175,False
+Lasso,0.05,48,Weather_Condition_Broader_Encoded_Rain,-83.98142364011954,False
+Lasso,0.05,49,Weather_Condition_Broader_Encoded_Clear,29.57809374911107,False
+Lasso,0.05,50,Weather_Intensity_Encoded_Heavy,93.8439421745373,False
+Lasso,0.05,51,Weather_Intensity_Encoded_Light,-16.135832980105008,False
+Lasso,0.05,52,Wind_Direction_Standardized_Encoded_Unknown,230.18258576432032,False
+Lasso,0.05,53,Wind_Direction_Standardized_Encoded_ESE,179.6938585952951,False
+Lasso,0.05,54,Wind_Direction_Standardized_Encoded_ENE,360.8236170774822,False
+Lasso,0.05,55,Wind_Direction_Standardized_Encoded_NNE,201.34735397150888,False
+Lasso,0.05,56,Wind_Direction_Standardized_Encoded_NE,175.27703195227832,False
+Lasso,0.05,57,Wind_Direction_Standardized_Encoded_SE,118.11139478255448,False
+Lasso,0.05,58,Wind_Direction_Standardized_Encoded_NNW,92.64734693484276,False
+Lasso,0.05,59,Wind_Direction_Standardized_Encoded_WSW,64.60233946112274,False
+Lasso,0.05,60,Wind_Direction_Standardized_Encoded_SSE,109.01560556320344,False
+Lasso,0.05,61,Wind_Direction_Standardized_Encoded_NW,94.44606538243362,False
+Lasso,0.05,62,Wind_Direction_Standardized_Encoded_SW,4.876001544717778,False
+Lasso,0.05,63,Wind_Direction_Standardized_Encoded_E,151.06005745835472,False
+Lasso,0.05,64,Wind_Direction_Standardized_Encoded_WNW,72.73569923335896,False
+Lasso,0.05,65,Wind_Direction_Standardized_Encoded_Variable,67.69205549874002,False
+Lasso,0.05,66,Wind_Direction_Standardized_Encoded_SSW,101.30179457738082,False
+Lasso,0.05,67,Wind_Direction_Standardized_Encoded_N,119.59757065144896,False
+Lasso,0.05,68,Wind_Direction_Standardized_Encoded_W,85.76440720944792,False
+Lasso,0.05,69,Wind_Direction_Standardized_Encoded_S,-7.946099092506284,False
+Lasso,0.05,70,Sunrise_Sunset_Encoded_Unknown,3409.8072027240723,False
+Lasso,0.05,71,Sunrise_Sunset_Encoded_Night,-0.5397525058346458,False
+Lasso,0.06,0,Temperature(F)_Imputed,-0.35765197533705545,False
+Lasso,0.06,1,Wind_Chill(F)_Imputed,3.802492871375235,False
+Lasso,0.06,2,Humidity(%)_Imputed,2.0668328692177442,False
+Lasso,0.06,3,Pressure(in)_Imputed,-23.643347246717134,False
+Lasso,0.06,4,Visibility(mi)_Imputed,16.120534085968767,False
+Lasso,0.06,5,Wind_Speed(mph)_Imputed,3.401871359665192,False
+Lasso,0.06,6,Precipitation(in)_Imputed,5.3816686176898285,False
+Lasso,0.06,7,Amenity,3.4444804289620055,False
+Lasso,0.06,8,Bump,-101.04397878770908,False
+Lasso,0.06,9,Crossing,-41.66674231866911,False
+Lasso,0.06,10,Give_Way,-75.0470747930737,False
+Lasso,0.06,11,Junction,130.09860432401373,False
+Lasso,0.06,12,No_Exit,-59.475660139749415,False
+Lasso,0.06,13,Railway,74.11574745109257,False
+Lasso,0.06,14,Roundabout,-286.25152512525517,False
+Lasso,0.06,15,Station,-70.33565019335846,False
+Lasso,0.06,16,Stop,-106.68174056554398,False
+Lasso,0.06,17,Traffic_Calming,-51.96144040263714,False
+Lasso,0.06,18,Traffic_Signal,-141.4893338059357,False
+Lasso,0.06,19,Weather_Windy_Reported,94.84096986102199,False
+Lasso,0.06,20,Weather_Nearby_Reported,148.5285882763873,False
+Lasso,0.06,21,Hour_Of_Day_sin,-12.566232389122163,False
+Lasso,0.06,22,Hour_Of_Day_cos,150.92905928146905,False
+Lasso,0.06,23,Day_Of_Week_sin,-12.233496053955177,False
+Lasso,0.06,24,Day_Of_Week_cos,8.411096828551784,False
+Lasso,0.06,25,Month_sin,-83.79134269518943,False
+Lasso,0.06,26,Month_cos,89.10744334772855,False
+Lasso,0.06,27,Weather_Condition_Broader_Encoded_Tornado,-53.78753754381429,False
+Lasso,0.06,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-180.5151742899525,False
+Lasso,0.06,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-171.40323897469403,False
+Lasso,0.06,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-19.38226904953635,False
+Lasso,0.06,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-59.02572823124447,False
+Lasso,0.06,32,Weather_Condition_Broader_Encoded_Hail,-94.61684494653242,False
+Lasso,0.06,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-59.119426564993965,False
+Lasso,0.06,34,Weather_Condition_Broader_Encoded_Squalls,-190.98913872197937,False
+Lasso,0.06,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-149.61826959609343,False
+Lasso,0.06,36,Weather_Condition_Broader_Encoded_Sleet,-98.0177293284201,False
+Lasso,0.06,37,Weather_Condition_Broader_Encoded_Blowing Snow,-3.274504544069083,False
+Lasso,0.06,38,Weather_Condition_Broader_Encoded_Dusty,-91.21000827744601,False
+Lasso,0.06,39,Weather_Condition_Broader_Encoded_Wintry Mix,-180.75017230688653,False
+Lasso,0.06,40,Weather_Condition_Broader_Encoded_Freezing Rain,-46.310459698311675,False
+Lasso,0.06,41,Weather_Condition_Broader_Encoded_Smoke,91.89415586260371,False
+Lasso,0.06,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-70.71768946509157,False
+Lasso,0.06,43,Weather_Condition_Broader_Encoded_Thunder,7.417506492026188,False
+Lasso,0.06,44,Weather_Condition_Broader_Encoded_Haze,-43.317202375943864,False
+Lasso,0.06,45,Weather_Condition_Broader_Encoded_Fog,101.67798013800515,False
+Lasso,0.06,46,Weather_Condition_Broader_Encoded_Snow,-28.029241588402144,False
+Lasso,0.06,47,Weather_Condition_Broader_Encoded_Unknown,-3.7063400348361273,False
+Lasso,0.06,48,Weather_Condition_Broader_Encoded_Rain,-83.74707159199528,False
+Lasso,0.06,49,Weather_Condition_Broader_Encoded_Clear,29.54322335195756,False
+Lasso,0.06,50,Weather_Intensity_Encoded_Heavy,93.57295417598976,False
+Lasso,0.06,51,Weather_Intensity_Encoded_Light,-16.277753252760846,False
+Lasso,0.06,52,Wind_Direction_Standardized_Encoded_Unknown,229.61415650569012,False
+Lasso,0.06,53,Wind_Direction_Standardized_Encoded_ESE,179.3937774883262,False
+Lasso,0.06,54,Wind_Direction_Standardized_Encoded_ENE,360.52126229783306,False
+Lasso,0.06,55,Wind_Direction_Standardized_Encoded_NNE,201.04681225156233,False
+Lasso,0.06,56,Wind_Direction_Standardized_Encoded_NE,174.97725387662862,False
+Lasso,0.06,57,Wind_Direction_Standardized_Encoded_SE,117.820138210387,False
+Lasso,0.06,58,Wind_Direction_Standardized_Encoded_NNW,92.35337284058498,False
+Lasso,0.06,59,Wind_Direction_Standardized_Encoded_WSW,64.3066343124028,False
+Lasso,0.06,60,Wind_Direction_Standardized_Encoded_SSE,108.72729341144075,False
+Lasso,0.06,61,Wind_Direction_Standardized_Encoded_NW,94.15394763902083,False
+Lasso,0.06,62,Wind_Direction_Standardized_Encoded_SW,4.579246307118252,False
+Lasso,0.06,63,Wind_Direction_Standardized_Encoded_E,150.77014727725376,False
+Lasso,0.06,64,Wind_Direction_Standardized_Encoded_WNW,72.43644054155706,False
+Lasso,0.06,65,Wind_Direction_Standardized_Encoded_Variable,67.39260458600322,False
+Lasso,0.06,66,Wind_Direction_Standardized_Encoded_SSW,101.00661250406189,False
+Lasso,0.06,67,Wind_Direction_Standardized_Encoded_N,119.29954575904353,False
+Lasso,0.06,68,Wind_Direction_Standardized_Encoded_W,85.47200436551648,False
+Lasso,0.06,69,Wind_Direction_Standardized_Encoded_S,-8.157569534114346,False
+Lasso,0.06,70,Sunrise_Sunset_Encoded_Unknown,3408.9736721075215,False
+Lasso,0.06,71,Sunrise_Sunset_Encoded_Night,-0.4096582498760721,False
+Lasso,0.07,0,Temperature(F)_Imputed,-0.3536531996606575,False
+Lasso,0.07,1,Wind_Chill(F)_Imputed,3.7981689677371064,False
+Lasso,0.07,2,Humidity(%)_Imputed,2.0649697797112223,False
+Lasso,0.07,3,Pressure(in)_Imputed,-23.63373081112526,False
+Lasso,0.07,4,Visibility(mi)_Imputed,16.11626445887918,False
+Lasso,0.07,5,Wind_Speed(mph)_Imputed,3.4057312464709057,False
+Lasso,0.07,6,Precipitation(in)_Imputed,5.284636798899928,False
+Lasso,0.07,7,Amenity,3.330250113857805,False
+Lasso,0.07,8,Bump,-100.70081178009043,False
+Lasso,0.07,9,Crossing,-41.64496109570599,False
+Lasso,0.07,10,Give_Way,-74.9278536554957,False
+Lasso,0.07,11,Junction,130.0655487046294,False
+Lasso,0.07,12,No_Exit,-59.29239118792473,False
+Lasso,0.07,13,Railway,73.99258488712032,False
+Lasso,0.07,14,Roundabout,-284.4759728673911,False
+Lasso,0.07,15,Station,-70.2691636465651,False
+Lasso,0.07,16,Stop,-106.6258504786031,False
+Lasso,0.07,17,Traffic_Calming,-51.778436259355715,False
+Lasso,0.07,18,Traffic_Signal,-141.47471095546268,False
+Lasso,0.07,19,Weather_Windy_Reported,94.69343314527642,False
+Lasso,0.07,20,Weather_Nearby_Reported,148.28608889180236,False
+Lasso,0.07,21,Hour_Of_Day_sin,-12.552272771871566,False
+Lasso,0.07,22,Hour_Of_Day_cos,150.8482758840155,False
+Lasso,0.07,23,Day_Of_Week_sin,-12.217711292641162,False
+Lasso,0.07,24,Day_Of_Week_cos,8.394091295058738,False
+Lasso,0.07,25,Month_sin,-83.76584315617689,False
+Lasso,0.07,26,Month_cos,89.08512717013669,False
+Lasso,0.07,27,Weather_Condition_Broader_Encoded_Tornado,-42.19813772036422,False
+Lasso,0.07,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-173.50499932615116,False
+Lasso,0.07,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-165.27607484174055,False
+Lasso,0.07,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-14.818678545612547,False
+Lasso,0.07,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-54.75709237363027,False
+Lasso,0.07,32,Weather_Condition_Broader_Encoded_Hail,-91.17825831255851,False
+Lasso,0.07,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-56.034303601882335,False
+Lasso,0.07,34,Weather_Condition_Broader_Encoded_Squalls,-188.148437134298,False
+Lasso,0.07,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-147.98150349765316,False
+Lasso,0.07,36,Weather_Condition_Broader_Encoded_Sleet,-96.94403090450798,False
+Lasso,0.07,37,Weather_Condition_Broader_Encoded_Blowing Snow,-2.3475767154052862,False
+Lasso,0.07,38,Weather_Condition_Broader_Encoded_Dusty,-90.29093901140402,False
+Lasso,0.07,39,Weather_Condition_Broader_Encoded_Wintry Mix,-180.3026304304926,False
+Lasso,0.07,40,Weather_Condition_Broader_Encoded_Freezing Rain,-45.81923568789063,False
+Lasso,0.07,41,Weather_Condition_Broader_Encoded_Smoke,91.61569856054768,False
+Lasso,0.07,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-70.36196070372391,False
+Lasso,0.07,43,Weather_Condition_Broader_Encoded_Thunder,7.422266588068503,False
+Lasso,0.07,44,Weather_Condition_Broader_Encoded_Haze,-43.28696840943605,False
+Lasso,0.07,45,Weather_Condition_Broader_Encoded_Fog,101.55340328547281,False
+Lasso,0.07,46,Weather_Condition_Broader_Encoded_Snow,-27.797212460677343,False
+Lasso,0.07,47,Weather_Condition_Broader_Encoded_Unknown,-3.364293704910307,False
+Lasso,0.07,48,Weather_Condition_Broader_Encoded_Rain,-83.52149140472373,False
+Lasso,0.07,49,Weather_Condition_Broader_Encoded_Clear,29.49913268772186,False
+Lasso,0.07,50,Weather_Intensity_Encoded_Heavy,93.2967021124606,False
+Lasso,0.07,51,Weather_Intensity_Encoded_Light,-16.413059256269907,False
+Lasso,0.07,52,Wind_Direction_Standardized_Encoded_Unknown,228.99536841355177,False
+Lasso,0.07,53,Wind_Direction_Standardized_Encoded_ESE,179.09145949754324,False
+Lasso,0.07,54,Wind_Direction_Standardized_Encoded_ENE,360.2117822610298,False
+Lasso,0.07,55,Wind_Direction_Standardized_Encoded_NNE,200.7399167598021,False
+Lasso,0.07,56,Wind_Direction_Standardized_Encoded_NE,174.67520245132565,False
+Lasso,0.07,57,Wind_Direction_Standardized_Encoded_SE,117.51369086768186,False
+Lasso,0.07,58,Wind_Direction_Standardized_Encoded_NNW,92.04227762366887,False
+Lasso,0.07,59,Wind_Direction_Standardized_Encoded_WSW,64.0024066151745,False
+Lasso,0.07,60,Wind_Direction_Standardized_Encoded_SSE,108.42428897096481,False
+Lasso,0.07,61,Wind_Direction_Standardized_Encoded_NW,93.8486938481902,False
+Lasso,0.07,62,Wind_Direction_Standardized_Encoded_SW,4.2783599583649705,False
+Lasso,0.07,63,Wind_Direction_Standardized_Encoded_E,150.47803619722626,False
+Lasso,0.07,64,Wind_Direction_Standardized_Encoded_WNW,72.12952271994826,False
+Lasso,0.07,65,Wind_Direction_Standardized_Encoded_Variable,67.09357412583816,False
+Lasso,0.07,66,Wind_Direction_Standardized_Encoded_SSW,100.70627046023037,False
+Lasso,0.07,67,Wind_Direction_Standardized_Encoded_N,118.98206625012706,False
+Lasso,0.07,68,Wind_Direction_Standardized_Encoded_W,85.17402442887752,False
+Lasso,0.07,69,Wind_Direction_Standardized_Encoded_S,-8.379028988587097,False
+Lasso,0.07,70,Sunrise_Sunset_Encoded_Unknown,3408.12419407506,False
+Lasso,0.07,71,Sunrise_Sunset_Encoded_Night,-0.27380753601429614,False
+Lasso,0.08,0,Temperature(F)_Imputed,-0.3483608144713862,False
+Lasso,0.08,1,Wind_Chill(F)_Imputed,3.7929902140864074,False
+Lasso,0.08,2,Humidity(%)_Imputed,2.0633824852899507,False
+Lasso,0.08,3,Pressure(in)_Imputed,-23.62792504408685,False
+Lasso,0.08,4,Visibility(mi)_Imputed,16.109972545163703,False
+Lasso,0.08,5,Wind_Speed(mph)_Imputed,3.410710639890088,False
+Lasso,0.08,6,Precipitation(in)_Imputed,5.186425926478288,False
+Lasso,0.08,7,Amenity,3.20543683569114,False
+Lasso,0.08,8,Bump,-100.40612062363604,False
+Lasso,0.08,9,Crossing,-41.6134526431083,False
+Lasso,0.08,10,Give_Way,-74.80552855614226,False
+Lasso,0.08,11,Junction,130.03292463340918,False
+Lasso,0.08,12,No_Exit,-59.11732842123515,False
+Lasso,0.08,13,Railway,73.85273722831761,False
+Lasso,0.08,14,Roundabout,-282.7043568606051,False
+Lasso,0.08,15,Station,-70.1905834018977,False
+Lasso,0.08,16,Stop,-106.57867124387381,False
+Lasso,0.08,17,Traffic_Calming,-51.56433855437708,False
+Lasso,0.08,18,Traffic_Signal,-141.46928798127166,False
+Lasso,0.08,19,Weather_Windy_Reported,94.53537370217224,False
+Lasso,0.08,20,Weather_Nearby_Reported,147.95000274209949,False
+Lasso,0.08,21,Hour_Of_Day_sin,-12.537668484161443,False
+Lasso,0.08,22,Hour_Of_Day_cos,150.75574164934986,False
+Lasso,0.08,23,Day_Of_Week_sin,-12.202888917230146,False
+Lasso,0.08,24,Day_Of_Week_cos,8.378527368168687,False
+Lasso,0.08,25,Month_sin,-83.73865693427834,False
+Lasso,0.08,26,Month_cos,89.0782888587905,False
+Lasso,0.08,27,Weather_Condition_Broader_Encoded_Tornado,-30.55155608105561,False
+Lasso,0.08,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-166.52386247042114,False
+Lasso,0.08,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-159.15080414013116,False
+Lasso,0.08,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-10.260634429068837,False
+Lasso,0.08,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-50.496250850298296,False
+Lasso,0.08,32,Weather_Condition_Broader_Encoded_Hail,-87.73979815003996,False
+Lasso,0.08,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-53.010155426032554,False
+Lasso,0.08,34,Weather_Condition_Broader_Encoded_Squalls,-185.29715405565403,False
+Lasso,0.08,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-146.39451112752042,False
+Lasso,0.08,36,Weather_Condition_Broader_Encoded_Sleet,-95.8152235897565,False
+Lasso,0.08,37,Weather_Condition_Broader_Encoded_Blowing Snow,-1.4380811218899803,False
+Lasso,0.08,38,Weather_Condition_Broader_Encoded_Dusty,-89.37502326276905,False
+Lasso,0.08,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.8769187864962,False
+Lasso,0.08,40,Weather_Condition_Broader_Encoded_Freezing Rain,-45.2995266162691,False
+Lasso,0.08,41,Weather_Condition_Broader_Encoded_Smoke,91.33635994132864,False
+Lasso,0.08,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-70.00815823400556,False
+Lasso,0.08,43,Weather_Condition_Broader_Encoded_Thunder,7.459895029533481,False
+Lasso,0.08,44,Weather_Condition_Broader_Encoded_Haze,-43.27016448268772,False
+Lasso,0.08,45,Weather_Condition_Broader_Encoded_Fog,101.40093431406721,False
+Lasso,0.08,46,Weather_Condition_Broader_Encoded_Snow,-27.599930044334645,False
+Lasso,0.08,47,Weather_Condition_Broader_Encoded_Unknown,-3.0613850249818806,False
+Lasso,0.08,48,Weather_Condition_Broader_Encoded_Rain,-83.31960355617922,False
+Lasso,0.08,49,Weather_Condition_Broader_Encoded_Clear,29.46503708131883,False
+Lasso,0.08,50,Weather_Intensity_Encoded_Heavy,93.00327451198086,False
+Lasso,0.08,51,Weather_Intensity_Encoded_Light,-16.567552555357285,False
+Lasso,0.08,52,Wind_Direction_Standardized_Encoded_Unknown,228.41873810340613,False
+Lasso,0.08,53,Wind_Direction_Standardized_Encoded_ESE,178.75867461113447,False
+Lasso,0.08,54,Wind_Direction_Standardized_Encoded_ENE,359.8796934869338,False
+Lasso,0.08,55,Wind_Direction_Standardized_Encoded_NNE,200.41430882201493,False
+Lasso,0.08,56,Wind_Direction_Standardized_Encoded_NE,174.34717209164384,False
+Lasso,0.08,57,Wind_Direction_Standardized_Encoded_SE,117.18473815259269,False
+Lasso,0.08,58,Wind_Direction_Standardized_Encoded_NNW,91.71524608188547,False
+Lasso,0.08,59,Wind_Direction_Standardized_Encoded_WSW,63.67276202701195,False
+Lasso,0.08,60,Wind_Direction_Standardized_Encoded_SSE,108.09639527806311,False
+Lasso,0.08,61,Wind_Direction_Standardized_Encoded_NW,93.52081009483224,False
+Lasso,0.08,62,Wind_Direction_Standardized_Encoded_SW,3.948412680924565,False
+Lasso,0.08,63,Wind_Direction_Standardized_Encoded_E,150.1545786163305,False
+Lasso,0.08,64,Wind_Direction_Standardized_Encoded_WNW,71.79993421251474,False
+Lasso,0.08,65,Wind_Direction_Standardized_Encoded_Variable,66.77014413050624,False
+Lasso,0.08,66,Wind_Direction_Standardized_Encoded_SSW,100.377922681641,False
+Lasso,0.08,67,Wind_Direction_Standardized_Encoded_N,118.65826093329459,False
+Lasso,0.08,68,Wind_Direction_Standardized_Encoded_W,84.8516241797925,False
+Lasso,0.08,69,Wind_Direction_Standardized_Encoded_S,-8.623067472791822,False
+Lasso,0.08,70,Sunrise_Sunset_Encoded_Unknown,3407.276432128712,False
+Lasso,0.08,71,Sunrise_Sunset_Encoded_Night,-0.14936503328337153,False
+Lasso,0.09,0,Temperature(F)_Imputed,-0.3442580895588414,False
+Lasso,0.09,1,Wind_Chill(F)_Imputed,3.7885645736000555,False
+Lasso,0.09,2,Humidity(%)_Imputed,2.061728282307428,False
+Lasso,0.09,3,Pressure(in)_Imputed,-23.61975675973002,False
+Lasso,0.09,4,Visibility(mi)_Imputed,16.10483532437269,False
+Lasso,0.09,5,Wind_Speed(mph)_Imputed,3.414629799019519,False
+Lasso,0.09,6,Precipitation(in)_Imputed,5.0922862020069735,False
+Lasso,0.09,7,Amenity,3.0824284815342544,False
+Lasso,0.09,8,Bump,-100.0827479945962,False
+Lasso,0.09,9,Crossing,-41.59809259319249,False
+Lasso,0.09,10,Give_Way,-74.68621052084761,False
+Lasso,0.09,11,Junction,130.0013826284668,False
+Lasso,0.09,12,No_Exit,-58.940957288724675,False
+Lasso,0.09,13,Railway,73.72397182390533,False
+Lasso,0.09,14,Roundabout,-280.9300503714648,False
+Lasso,0.09,15,Station,-70.12074848029262,False
+Lasso,0.09,16,Stop,-106.52484699547601,False
+Lasso,0.09,17,Traffic_Calming,-51.37212691455894,False
+Lasso,0.09,18,Traffic_Signal,-141.4570858829092,False
+Lasso,0.09,19,Weather_Windy_Reported,94.39255590007961,False
+Lasso,0.09,20,Weather_Nearby_Reported,147.70015121402173,False
+Lasso,0.09,21,Hour_Of_Day_sin,-12.524727125150589,False
+Lasso,0.09,22,Hour_Of_Day_cos,150.67164505853356,False
+Lasso,0.09,23,Day_Of_Week_sin,-12.187686947098424,False
+Lasso,0.09,24,Day_Of_Week_cos,8.362484676838452,False
+Lasso,0.09,25,Month_sin,-83.71479663838221,False
+Lasso,0.09,26,Month_cos,89.05636178952447,False
+Lasso,0.09,27,Weather_Condition_Broader_Encoded_Tornado,-18.936717338205728,False
+Lasso,0.09,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-159.52628784433108,False
+Lasso,0.09,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-153.03141974952675,False
+Lasso,0.09,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-5.6979751585795,False
+Lasso,0.09,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-46.2368981829592,False
+Lasso,0.09,32,Weather_Condition_Broader_Encoded_Hail,-84.31023053424512,False
+Lasso,0.09,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-49.94011147516597,False
+Lasso,0.09,34,Weather_Condition_Broader_Encoded_Squalls,-182.4494673615109,False
+Lasso,0.09,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-144.79210692752946,False
+Lasso,0.09,36,Weather_Condition_Broader_Encoded_Sleet,-94.70257093354985,False
+Lasso,0.09,37,Weather_Condition_Broader_Encoded_Blowing Snow,-0.514656997322966,False
+Lasso,0.09,38,Weather_Condition_Broader_Encoded_Dusty,-88.45186152614777,False
+Lasso,0.09,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.4510244161239,False
+Lasso,0.09,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.76268937304996,False
+Lasso,0.09,41,Weather_Condition_Broader_Encoded_Smoke,91.04480843555226,False
+Lasso,0.09,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.64138832802858,False
+Lasso,0.09,43,Weather_Condition_Broader_Encoded_Thunder,7.458373546229757,False
+Lasso,0.09,44,Weather_Condition_Broader_Encoded_Haze,-43.24914898739615,False
+Lasso,0.09,45,Weather_Condition_Broader_Encoded_Fog,101.26413886190676,False
+Lasso,0.09,46,Weather_Condition_Broader_Encoded_Snow,-27.368093287051764,False
+Lasso,0.09,47,Weather_Condition_Broader_Encoded_Unknown,-2.781385096225235,False
+Lasso,0.09,48,Weather_Condition_Broader_Encoded_Rain,-83.09041506786005,False
+Lasso,0.09,49,Weather_Condition_Broader_Encoded_Clear,29.424376810222867,False
+Lasso,0.09,50,Weather_Intensity_Encoded_Heavy,92.7194251920299,False
+Lasso,0.09,51,Weather_Intensity_Encoded_Light,-16.72135688148009,False
+Lasso,0.09,52,Wind_Direction_Standardized_Encoded_Unknown,227.87088552067846,False
+Lasso,0.09,53,Wind_Direction_Standardized_Encoded_ESE,178.4547596966147,False
+Lasso,0.09,54,Wind_Direction_Standardized_Encoded_ENE,359.57560343329226,False
+Lasso,0.09,55,Wind_Direction_Standardized_Encoded_NNE,200.11037223050027,False
+Lasso,0.09,56,Wind_Direction_Standardized_Encoded_NE,174.04333381159333,False
+Lasso,0.09,57,Wind_Direction_Standardized_Encoded_SE,116.88668351668836,False
+Lasso,0.09,58,Wind_Direction_Standardized_Encoded_NNW,91.41595919745264,False
+Lasso,0.09,59,Wind_Direction_Standardized_Encoded_WSW,63.367963122995256,False
+Lasso,0.09,60,Wind_Direction_Standardized_Encoded_SSE,107.80105945948486,False
+Lasso,0.09,61,Wind_Direction_Standardized_Encoded_NW,93.21708026875834,False
+Lasso,0.09,62,Wind_Direction_Standardized_Encoded_SW,3.6473497951854625,False
+Lasso,0.09,63,Wind_Direction_Standardized_Encoded_E,149.86118481147489,False
+Lasso,0.09,64,Wind_Direction_Standardized_Encoded_WNW,71.49397354272755,False
+Lasso,0.09,65,Wind_Direction_Standardized_Encoded_Variable,66.46994911898989,False
+Lasso,0.09,66,Wind_Direction_Standardized_Encoded_SSW,100.07963530817665,False
+Lasso,0.09,67,Wind_Direction_Standardized_Encoded_N,118.35194753118078,False
+Lasso,0.09,68,Wind_Direction_Standardized_Encoded_W,84.55500937306554,False
+Lasso,0.09,69,Wind_Direction_Standardized_Encoded_S,-8.844981287675324,False
+Lasso,0.09,70,Sunrise_Sunset_Encoded_Unknown,3406.4332248888786,False
+Lasso,0.09,71,Sunrise_Sunset_Encoded_Night,-0.024180116518165883,False
+Lasso,0.091,0,Temperature(F)_Imputed,-0.34374241426596736,False
+Lasso,0.091,1,Wind_Chill(F)_Imputed,3.7881570134654403,False
+Lasso,0.091,2,Humidity(%)_Imputed,2.0615572487727953,False
+Lasso,0.091,3,Pressure(in)_Imputed,-23.61903112010154,False
+Lasso,0.091,4,Visibility(mi)_Imputed,16.105942388532053,False
+Lasso,0.091,5,Wind_Speed(mph)_Imputed,3.4151222344071566,False
+Lasso,0.091,6,Precipitation(in)_Imputed,5.0805023226016255,False
+Lasso,0.091,7,Amenity,3.0739869369920285,False
+Lasso,0.091,8,Bump,-100.05144311930479,False
+Lasso,0.091,9,Crossing,-41.594994030657716,False
+Lasso,0.091,10,Give_Way,-74.67377413168556,False
+Lasso,0.091,11,Junction,129.9977710377763,False
+Lasso,0.091,12,No_Exit,-58.918779219923344,False
+Lasso,0.091,13,Railway,73.7136011335563,False
+Lasso,0.091,14,Roundabout,-280.7536941840993,False
+Lasso,0.091,15,Station,-70.11289329111777,False
+Lasso,0.091,16,Stop,-106.51855525274036,False
+Lasso,0.091,17,Traffic_Calming,-51.350099215170275,False
+Lasso,0.091,18,Traffic_Signal,-141.4536950728785,False
+Lasso,0.091,19,Weather_Windy_Reported,94.37879294418052,False
+Lasso,0.091,20,Weather_Nearby_Reported,147.6887916714778,False
+Lasso,0.091,21,Hour_Of_Day_sin,-12.522338644956115,False
+Lasso,0.091,22,Hour_Of_Day_cos,150.6666100547111,False
+Lasso,0.091,23,Day_Of_Week_sin,-12.186221396084594,False
+Lasso,0.091,24,Day_Of_Week_cos,8.360791375202426,False
+Lasso,0.091,25,Month_sin,-83.7123076312302,False
+Lasso,0.091,26,Month_cos,89.05676153185226,False
+Lasso,0.091,27,Weather_Condition_Broader_Encoded_Tornado,-17.766478393833033,False
+Lasso,0.091,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-158.82297271766288,False
+Lasso,0.091,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-152.42179817651106,False
+Lasso,0.091,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-5.238632745665895,False
+Lasso,0.091,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-45.81216183808311,False
+Lasso,0.091,32,Weather_Condition_Broader_Encoded_Hail,-83.95751778837293,False
+Lasso,0.091,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-49.61525596129805,False
+Lasso,0.091,34,Weather_Condition_Broader_Encoded_Squalls,-182.16822447895498,False
+Lasso,0.091,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-144.60227739418164,False
+Lasso,0.091,36,Weather_Condition_Broader_Encoded_Sleet,-94.57672807049379,False
+Lasso,0.091,37,Weather_Condition_Broader_Encoded_Blowing Snow,-0.4205271241671285,False
+Lasso,0.091,38,Weather_Condition_Broader_Encoded_Dusty,-88.34637460958007,False
+Lasso,0.091,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.39294459787365,False
+Lasso,0.091,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.706517394643306,False
+Lasso,0.091,41,Weather_Condition_Broader_Encoded_Smoke,91.0319648231929,False
+Lasso,0.091,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.61352524089223,False
+Lasso,0.091,43,Weather_Condition_Broader_Encoded_Thunder,7.460050597451685,False
+Lasso,0.091,44,Weather_Condition_Broader_Encoded_Haze,-43.24170514287593,False
+Lasso,0.091,45,Weather_Condition_Broader_Encoded_Fog,101.25678798349577,False
+Lasso,0.091,46,Weather_Condition_Broader_Encoded_Snow,-27.332363315248998,False
+Lasso,0.091,47,Weather_Condition_Broader_Encoded_Unknown,-2.7558518444309485,False
+Lasso,0.091,48,Weather_Condition_Broader_Encoded_Rain,-83.06919180684235,False
+Lasso,0.091,49,Weather_Condition_Broader_Encoded_Clear,29.4209715521719,False
+Lasso,0.091,50,Weather_Intensity_Encoded_Heavy,92.69582289842936,False
+Lasso,0.091,51,Weather_Intensity_Encoded_Light,-16.730466792063243,False
+Lasso,0.091,52,Wind_Direction_Standardized_Encoded_Unknown,227.82365931010105,False
+Lasso,0.091,53,Wind_Direction_Standardized_Encoded_ESE,178.42202444481262,False
+Lasso,0.091,54,Wind_Direction_Standardized_Encoded_ENE,359.5456328504721,False
+Lasso,0.091,55,Wind_Direction_Standardized_Encoded_NNE,200.07975667385364,False
+Lasso,0.091,56,Wind_Direction_Standardized_Encoded_NE,174.01439728366873,False
+Lasso,0.091,57,Wind_Direction_Standardized_Encoded_SE,116.8565837575242,False
+Lasso,0.091,58,Wind_Direction_Standardized_Encoded_NNW,91.3861135885692,False
+Lasso,0.091,59,Wind_Direction_Standardized_Encoded_WSW,63.3371030757709,False
+Lasso,0.091,60,Wind_Direction_Standardized_Encoded_SSE,107.77129315585587,False
+Lasso,0.091,61,Wind_Direction_Standardized_Encoded_NW,93.18671738761205,False
+Lasso,0.091,62,Wind_Direction_Standardized_Encoded_SW,3.61817774196996,False
+Lasso,0.091,63,Wind_Direction_Standardized_Encoded_E,149.83089960808454,False
+Lasso,0.091,64,Wind_Direction_Standardized_Encoded_WNW,71.4623784994941,False
+Lasso,0.091,65,Wind_Direction_Standardized_Encoded_Variable,66.4408823315794,False
+Lasso,0.091,66,Wind_Direction_Standardized_Encoded_SSW,100.04966473928721,False
+Lasso,0.091,67,Wind_Direction_Standardized_Encoded_N,118.32149383520607,False
+Lasso,0.091,68,Wind_Direction_Standardized_Encoded_W,84.52643254718176,False
+Lasso,0.091,69,Wind_Direction_Standardized_Encoded_S,-8.867884856447395,False
+Lasso,0.091,70,Sunrise_Sunset_Encoded_Unknown,3406.343922986477,False
+Lasso,0.091,71,Sunrise_Sunset_Encoded_Night,-0.015304862976655117,False
+Lasso,0.092,0,Temperature(F)_Imputed,-0.3437190576900269,False
+Lasso,0.092,1,Wind_Chill(F)_Imputed,3.786997618226613,False
+Lasso,0.092,2,Humidity(%)_Imputed,2.061996022340771,False
+Lasso,0.092,3,Pressure(in)_Imputed,-23.615995574933915,False
+Lasso,0.092,4,Visibility(mi)_Imputed,16.11659706417752,False
+Lasso,0.092,5,Wind_Speed(mph)_Imputed,3.411414648352314,False
+Lasso,0.092,6,Precipitation(in)_Imputed,5.067596864245789,False
+Lasso,0.092,7,Amenity,3.0608547323057214,False
+Lasso,0.092,8,Bump,-99.99063489275302,False
+Lasso,0.092,9,Crossing,-41.565763514287504,False
+Lasso,0.092,10,Give_Way,-74.6590793755662,False
+Lasso,0.092,11,Junction,129.9921798446808,False
+Lasso,0.092,12,No_Exit,-58.905885692956275,False
+Lasso,0.092,13,Railway,73.6930830995207,False
+Lasso,0.092,14,Roundabout,-280.5812133521817,False
+Lasso,0.092,15,Station,-70.11042566641407,False
+Lasso,0.092,16,Stop,-106.52745665032279,False
+Lasso,0.092,17,Traffic_Calming,-51.34992877595172,False
+Lasso,0.092,18,Traffic_Signal,-141.4758990151542,False
+Lasso,0.092,19,Weather_Windy_Reported,94.42658235655963,False
+Lasso,0.092,20,Weather_Nearby_Reported,147.5904624854546,False
+Lasso,0.092,21,Hour_Of_Day_sin,-12.534052877813187,False
+Lasso,0.092,22,Hour_Of_Day_cos,150.6440855267553,False
+Lasso,0.092,23,Day_Of_Week_sin,-12.183167191887215,False
+Lasso,0.092,24,Day_Of_Week_cos,8.358539081865723,False
+Lasso,0.092,25,Month_sin,-83.70774131679701,False
+Lasso,0.092,26,Month_cos,89.03718575134599,False
+Lasso,0.092,27,Weather_Condition_Broader_Encoded_Tornado,-16.564370251570825,False
+Lasso,0.092,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-158.02127262437207,False
+Lasso,0.092,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-151.76305886736606,False
+Lasso,0.092,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-4.8021355666326135,False
+Lasso,0.092,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-45.40697488839768,False
+Lasso,0.092,32,Weather_Condition_Broader_Encoded_Hail,-83.58687387534827,False
+Lasso,0.092,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-49.08359186676451,False
+Lasso,0.092,34,Weather_Condition_Broader_Encoded_Squalls,-181.7871129495427,False
+Lasso,0.092,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-144.34821364666303,False
+Lasso,0.092,36,Weather_Condition_Broader_Encoded_Sleet,-94.27167480522367,False
+Lasso,0.092,37,Weather_Condition_Broader_Encoded_Blowing Snow,-0.2957697890082781,False
+Lasso,0.092,38,Weather_Condition_Broader_Encoded_Dusty,-88.10264794801788,False
+Lasso,0.092,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.32454927238248,False
+Lasso,0.092,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.4345301432167,False
+Lasso,0.092,41,Weather_Condition_Broader_Encoded_Smoke,91.1053416706191,False
+Lasso,0.092,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.36528849578222,False
+Lasso,0.092,43,Weather_Condition_Broader_Encoded_Thunder,7.506919713940902,False
+Lasso,0.092,44,Weather_Condition_Broader_Encoded_Haze,-43.16635349074763,False
+Lasso,0.092,45,Weather_Condition_Broader_Encoded_Fog,101.35499952266358,False
+Lasso,0.092,46,Weather_Condition_Broader_Encoded_Snow,-27.08796869145569,False
+Lasso,0.092,47,Weather_Condition_Broader_Encoded_Unknown,-2.819735618286029,False
+Lasso,0.092,48,Weather_Condition_Broader_Encoded_Rain,-82.84575452234995,False
+Lasso,0.092,49,Weather_Condition_Broader_Encoded_Clear,29.42116639376154,False
+Lasso,0.092,50,Weather_Intensity_Encoded_Heavy,92.60046754665292,False
+Lasso,0.092,51,Weather_Intensity_Encoded_Light,-16.91563770931336,False
+Lasso,0.092,52,Wind_Direction_Standardized_Encoded_Unknown,227.9078346471885,False
+Lasso,0.092,53,Wind_Direction_Standardized_Encoded_ESE,178.44946230932766,False
+Lasso,0.092,54,Wind_Direction_Standardized_Encoded_ENE,359.5844926987493,False
+Lasso,0.092,55,Wind_Direction_Standardized_Encoded_NNE,200.10250783300816,False
+Lasso,0.092,56,Wind_Direction_Standardized_Encoded_NE,174.04974986289832,False
+Lasso,0.092,57,Wind_Direction_Standardized_Encoded_SE,116.88467668602851,False
+Lasso,0.092,58,Wind_Direction_Standardized_Encoded_NNW,91.41571567280506,False
+Lasso,0.092,59,Wind_Direction_Standardized_Encoded_WSW,63.357478769716465,False
+Lasso,0.092,60,Wind_Direction_Standardized_Encoded_SSE,107.79672093957886,False
+Lasso,0.092,61,Wind_Direction_Standardized_Encoded_NW,93.20784901734132,False
+Lasso,0.092,62,Wind_Direction_Standardized_Encoded_SW,3.655977226969442,False
+Lasso,0.092,63,Wind_Direction_Standardized_Encoded_E,149.86161474646255,False
+Lasso,0.092,64,Wind_Direction_Standardized_Encoded_WNW,71.48624699963766,False
+Lasso,0.092,65,Wind_Direction_Standardized_Encoded_Variable,66.44912338470007,False
+Lasso,0.092,66,Wind_Direction_Standardized_Encoded_SSW,100.07736229389437,False
+Lasso,0.092,67,Wind_Direction_Standardized_Encoded_N,118.35684638403555,False
+Lasso,0.092,68,Wind_Direction_Standardized_Encoded_W,84.55773111194011,False
+Lasso,0.092,69,Wind_Direction_Standardized_Encoded_S,-8.828763907810671,False
+Lasso,0.092,70,Sunrise_Sunset_Encoded_Unknown,3406.2398238083338,False
+Lasso,0.092,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.093,0,Temperature(F)_Imputed,-0.34300686019382487,False
+Lasso,0.093,1,Wind_Chill(F)_Imputed,3.78643357338153,False
+Lasso,0.093,2,Humidity(%)_Imputed,2.0617991647349503,False
+Lasso,0.093,3,Pressure(in)_Imputed,-23.615883630044124,False
+Lasso,0.093,4,Visibility(mi)_Imputed,16.11418490881772,False
+Lasso,0.093,5,Wind_Speed(mph)_Imputed,3.411872778455457,False
+Lasso,0.093,6,Precipitation(in)_Imputed,5.057358294717937,False
+Lasso,0.093,7,Amenity,3.049353086063206,False
+Lasso,0.093,8,Bump,-99.97562618393331,False
+Lasso,0.093,9,Crossing,-41.581404064963934,False
+Lasso,0.093,10,Give_Way,-74.6441484545408,False
+Lasso,0.093,11,Junction,129.98981557126535,False
+Lasso,0.093,12,No_Exit,-58.88301932520327,False
+Lasso,0.093,13,Railway,73.68786278546189,False
+Lasso,0.093,14,Roundabout,-280.4004669018182,False
+Lasso,0.093,15,Station,-70.09938116214781,False
+Lasso,0.093,16,Stop,-106.50987391930762,False
+Lasso,0.093,17,Traffic_Calming,-51.31777603587071,False
+Lasso,0.093,18,Traffic_Signal,-141.456407593537,False
+Lasso,0.093,19,Weather_Windy_Reported,94.41361685459454,False
+Lasso,0.093,20,Weather_Nearby_Reported,147.5604037319889,False
+Lasso,0.093,21,Hour_Of_Day_sin,-12.53235632793131,False
+Lasso,0.093,22,Hour_Of_Day_cos,150.64213614642895,False
+Lasso,0.093,23,Day_Of_Week_sin,-12.18156401792565,False
+Lasso,0.093,24,Day_Of_Week_cos,8.356647519005252,False
+Lasso,0.093,25,Month_sin,-83.70642975506594,False
+Lasso,0.093,26,Month_cos,89.03765803329873,False
+Lasso,0.093,27,Weather_Condition_Broader_Encoded_Tornado,-15.403922606653493,False
+Lasso,0.093,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-157.29309664693656,False
+Lasso,0.093,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-151.14364747332814,False
+Lasso,0.093,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-4.3517079924193585,False
+Lasso,0.093,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-44.98047799674755,False
+Lasso,0.093,32,Weather_Condition_Broader_Encoded_Hail,-83.25365514061738,False
+Lasso,0.093,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-48.780876086590055,False
+Lasso,0.093,34,Weather_Condition_Broader_Encoded_Squalls,-181.48683891363345,False
+Lasso,0.093,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-144.20195849112213,False
+Lasso,0.093,36,Weather_Condition_Broader_Encoded_Sleet,-94.1625821792804,False
+Lasso,0.093,37,Weather_Condition_Broader_Encoded_Blowing Snow,-0.20235025011290184,False
+Lasso,0.093,38,Weather_Condition_Broader_Encoded_Dusty,-88.01332103385282,False
+Lasso,0.093,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.2809558817593,False
+Lasso,0.093,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.386324555499854,False
+Lasso,0.093,41,Weather_Condition_Broader_Encoded_Smoke,91.07246182063173,False
+Lasso,0.093,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.36018064974655,False
+Lasso,0.093,43,Weather_Condition_Broader_Encoded_Thunder,7.516915500128448,False
+Lasso,0.093,44,Weather_Condition_Broader_Encoded_Haze,-43.16424516973754,False
+Lasso,0.093,45,Weather_Condition_Broader_Encoded_Fog,101.31993881105784,False
+Lasso,0.093,46,Weather_Condition_Broader_Encoded_Snow,-27.068294366760536,False
+Lasso,0.093,47,Weather_Condition_Broader_Encoded_Unknown,-2.791562957478311,False
+Lasso,0.093,48,Weather_Condition_Broader_Encoded_Rain,-82.82942877908877,False
+Lasso,0.093,49,Weather_Condition_Broader_Encoded_Clear,29.41896493618211,False
+Lasso,0.093,50,Weather_Intensity_Encoded_Heavy,92.54450184064663,False
+Lasso,0.093,51,Weather_Intensity_Encoded_Light,-16.922655192031904,False
+Lasso,0.093,52,Wind_Direction_Standardized_Encoded_Unknown,227.8537903071658,False
+Lasso,0.093,53,Wind_Direction_Standardized_Encoded_ESE,178.41899310240063,False
+Lasso,0.093,54,Wind_Direction_Standardized_Encoded_ENE,359.55062389466923,False
+Lasso,0.093,55,Wind_Direction_Standardized_Encoded_NNE,200.0718491995356,False
+Lasso,0.093,56,Wind_Direction_Standardized_Encoded_NE,174.01567383452164,False
+Lasso,0.093,57,Wind_Direction_Standardized_Encoded_SE,116.8533061955253,False
+Lasso,0.093,58,Wind_Direction_Standardized_Encoded_NNW,91.38171957982644,False
+Lasso,0.093,59,Wind_Direction_Standardized_Encoded_WSW,63.32538593804569,False
+Lasso,0.093,60,Wind_Direction_Standardized_Encoded_SSE,107.76535923323559,False
+Lasso,0.093,61,Wind_Direction_Standardized_Encoded_NW,93.17683327338595,False
+Lasso,0.093,62,Wind_Direction_Standardized_Encoded_SW,3.62195039141071,False
+Lasso,0.093,63,Wind_Direction_Standardized_Encoded_E,149.83086525139348,False
+Lasso,0.093,64,Wind_Direction_Standardized_Encoded_WNW,71.45299846131861,False
+Lasso,0.093,65,Wind_Direction_Standardized_Encoded_Variable,66.41712521632608,False
+Lasso,0.093,66,Wind_Direction_Standardized_Encoded_SSW,100.04470321376486,False
+Lasso,0.093,67,Wind_Direction_Standardized_Encoded_N,118.32285670492783,False
+Lasso,0.093,68,Wind_Direction_Standardized_Encoded_W,84.52390744698444,False
+Lasso,0.093,69,Wind_Direction_Standardized_Encoded_S,-8.851504422517836,False
+Lasso,0.093,70,Sunrise_Sunset_Encoded_Unknown,3406.165453422219,False
+Lasso,0.093,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.094,0,Temperature(F)_Imputed,-0.3428291741887069,False
+Lasso,0.094,1,Wind_Chill(F)_Imputed,3.7862681618002183,False
+Lasso,0.094,2,Humidity(%)_Imputed,2.061714233971313,False
+Lasso,0.094,3,Pressure(in)_Imputed,-23.615229817818193,False
+Lasso,0.094,4,Visibility(mi)_Imputed,16.116072684353927,False
+Lasso,0.094,5,Wind_Speed(mph)_Imputed,3.411994348824599,False
+Lasso,0.094,6,Precipitation(in)_Imputed,5.041080731807354,False
+Lasso,0.094,7,Amenity,3.0385641170644533,False
+Lasso,0.094,8,Bump,-99.94925348416336,False
+Lasso,0.094,9,Crossing,-41.57818926442056,False
+Lasso,0.094,10,Give_Way,-74.63103626946217,False
+Lasso,0.094,11,Junction,129.98616448112588,False
+Lasso,0.094,12,No_Exit,-58.864588870609644,False
+Lasso,0.094,13,Railway,73.67731911922708,False
+Lasso,0.094,14,Roundabout,-280.2216973016128,False
+Lasso,0.094,15,Station,-70.09536053432942,False
+Lasso,0.094,16,Stop,-106.50578839019857,False
+Lasso,0.094,17,Traffic_Calming,-51.299867770499844,False
+Lasso,0.094,18,Traffic_Signal,-141.45653368753966,False
+Lasso,0.094,19,Weather_Windy_Reported,94.40780135065017,False
+Lasso,0.094,20,Weather_Nearby_Reported,147.54380735516284,False
+Lasso,0.094,21,Hour_Of_Day_sin,-12.53032015278271,False
+Lasso,0.094,22,Hour_Of_Day_cos,150.6411362752557,False
+Lasso,0.094,23,Day_Of_Week_sin,-12.180033243361843,False
+Lasso,0.094,24,Day_Of_Week_cos,8.355111891025986,False
+Lasso,0.094,25,Month_sin,-83.70404262932598,False
+Lasso,0.094,26,Month_cos,89.04173841590779,False
+Lasso,0.094,27,Weather_Condition_Broader_Encoded_Tornado,-14.241218102584758,False
+Lasso,0.094,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-156.5908240893991,False
+Lasso,0.094,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-150.50639686558924,False
+Lasso,0.094,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-3.8891183880653446,False
+Lasso,0.094,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-44.55288234273808,False
+Lasso,0.094,32,Weather_Condition_Broader_Encoded_Hail,-82.89069038390055,False
+Lasso,0.094,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-48.46120469310135,False
+Lasso,0.094,34,Weather_Condition_Broader_Encoded_Squalls,-181.17664928265881,False
+Lasso,0.094,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-144.03456585862114,False
+Lasso,0.094,36,Weather_Condition_Broader_Encoded_Sleet,-94.04012298333492,False
+Lasso,0.094,37,Weather_Condition_Broader_Encoded_Blowing Snow,-0.08826748837891114,False
+Lasso,0.094,38,Weather_Condition_Broader_Encoded_Dusty,-87.91277784985847,False
+Lasso,0.094,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.22786739223184,False
+Lasso,0.094,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.327820343365225,False
+Lasso,0.094,41,Weather_Condition_Broader_Encoded_Smoke,91.04813699122968,False
+Lasso,0.094,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.32408380508367,False
+Lasso,0.094,43,Weather_Condition_Broader_Encoded_Thunder,7.511908904647816,False
+Lasso,0.094,44,Weather_Condition_Broader_Encoded_Haze,-43.159660605723545,False
+Lasso,0.094,45,Weather_Condition_Broader_Encoded_Fog,101.3197599294622,False
+Lasso,0.094,46,Weather_Condition_Broader_Encoded_Snow,-27.03971968814159,False
+Lasso,0.094,47,Weather_Condition_Broader_Encoded_Unknown,-2.763234437932531,False
+Lasso,0.094,48,Weather_Condition_Broader_Encoded_Rain,-82.80879529620591,False
+Lasso,0.094,49,Weather_Condition_Broader_Encoded_Clear,29.416658580343068,False
+Lasso,0.094,50,Weather_Intensity_Encoded_Heavy,92.5793214171328,False
+Lasso,0.094,51,Weather_Intensity_Encoded_Light,-16.935293712436614,False
+Lasso,0.094,52,Wind_Direction_Standardized_Encoded_Unknown,227.8055799829765,False
+Lasso,0.094,53,Wind_Direction_Standardized_Encoded_ESE,178.38832914377653,False
+Lasso,0.094,54,Wind_Direction_Standardized_Encoded_ENE,359.5261326809052,False
+Lasso,0.094,55,Wind_Direction_Standardized_Encoded_NNE,200.04593438893022,False
+Lasso,0.094,56,Wind_Direction_Standardized_Encoded_NE,173.99147472096314,False
+Lasso,0.094,57,Wind_Direction_Standardized_Encoded_SE,116.82398852042262,False
+Lasso,0.094,58,Wind_Direction_Standardized_Encoded_NNW,91.3521263939999,False
+Lasso,0.094,59,Wind_Direction_Standardized_Encoded_WSW,63.301989001392485,False
+Lasso,0.094,60,Wind_Direction_Standardized_Encoded_SSE,107.74380140546458,False
+Lasso,0.094,61,Wind_Direction_Standardized_Encoded_NW,93.15209393383643,False
+Lasso,0.094,62,Wind_Direction_Standardized_Encoded_SW,3.598596044219067,False
+Lasso,0.094,63,Wind_Direction_Standardized_Encoded_E,149.80463660235307,False
+Lasso,0.094,64,Wind_Direction_Standardized_Encoded_WNW,71.42826901654799,False
+Lasso,0.094,65,Wind_Direction_Standardized_Encoded_Variable,66.39259463203673,False
+Lasso,0.094,66,Wind_Direction_Standardized_Encoded_SSW,100.02020097647798,False
+Lasso,0.094,67,Wind_Direction_Standardized_Encoded_N,118.29256789572938,False
+Lasso,0.094,68,Wind_Direction_Standardized_Encoded_W,84.49981885485485,False
+Lasso,0.094,69,Wind_Direction_Standardized_Encoded_S,-8.86966100638077,False
+Lasso,0.094,70,Sunrise_Sunset_Encoded_Unknown,3406.0708574557925,False
+Lasso,0.094,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.095,0,Temperature(F)_Imputed,-0.34236690136572595,False
+Lasso,0.095,1,Wind_Chill(F)_Imputed,3.785757330520459,False
+Lasso,0.095,2,Humidity(%)_Imputed,2.0616185155747364,False
+Lasso,0.095,3,Pressure(in)_Imputed,-23.614918653431985,False
+Lasso,0.095,4,Visibility(mi)_Imputed,16.115261707907994,False
+Lasso,0.095,5,Wind_Speed(mph)_Imputed,3.4124017247892473,False
+Lasso,0.095,6,Precipitation(in)_Imputed,5.031255880188906,False
+Lasso,0.095,7,Amenity,3.025102458740439,False
+Lasso,0.095,8,Bump,-99.9174806984686,False
+Lasso,0.095,9,Crossing,-41.575427851791936,False
+Lasso,0.095,10,Give_Way,-74.61932942483388,False
+Lasso,0.095,11,Junction,129.98370811038768,False
+Lasso,0.095,12,No_Exit,-58.84728456108285,False
+Lasso,0.095,13,Railway,73.65943027039626,False
+Lasso,0.095,14,Roundabout,-280.04400374294505,False
+Lasso,0.095,15,Station,-70.0874337947059,False
+Lasso,0.095,16,Stop,-106.50139032275487,False
+Lasso,0.095,17,Traffic_Calming,-51.2757301703833,False
+Lasso,0.095,18,Traffic_Signal,-141.45498510927163,False
+Lasso,0.095,19,Weather_Windy_Reported,94.39168905121399,False
+Lasso,0.095,20,Weather_Nearby_Reported,147.52112618740256,False
+Lasso,0.095,21,Hour_Of_Day_sin,-12.530052168141454,False
+Lasso,0.095,22,Hour_Of_Day_cos,150.63821272595357,False
+Lasso,0.095,23,Day_Of_Week_sin,-12.178711277472464,False
+Lasso,0.095,24,Day_Of_Week_cos,8.353502005448641,False
+Lasso,0.095,25,Month_sin,-83.7012898450717,False
+Lasso,0.095,26,Month_cos,89.0417083660171,False
+Lasso,0.095,27,Weather_Condition_Broader_Encoded_Tornado,-13.075004048211818,False
+Lasso,0.095,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-155.85399872187023,False
+Lasso,0.095,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-149.88977490457228,False
+Lasso,0.095,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-3.4303751144414156,False
+Lasso,0.095,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-44.12411764250602,False
+Lasso,0.095,32,Weather_Condition_Broader_Encoded_Hail,-82.54781921532576,False
+Lasso,0.095,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-48.14765426901044,False
+Lasso,0.095,34,Weather_Condition_Broader_Encoded_Squalls,-180.89429723642044,False
+Lasso,0.095,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-143.86126532440002,False
+Lasso,0.095,36,Weather_Condition_Broader_Encoded_Sleet,-93.92699595732931,False
+Lasso,0.095,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,0.095,38,Weather_Condition_Broader_Encoded_Dusty,-87.81864662830587,False
+Lasso,0.095,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.17516958056245,False
+Lasso,0.095,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.269707936854545,False
+Lasso,0.095,41,Weather_Condition_Broader_Encoded_Smoke,91.0231679071863,False
+Lasso,0.095,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.278366438859,False
+Lasso,0.095,43,Weather_Condition_Broader_Encoded_Thunder,7.513637503830287,False
+Lasso,0.095,44,Weather_Condition_Broader_Encoded_Haze,-43.15595022877025,False
+Lasso,0.095,45,Weather_Condition_Broader_Encoded_Fog,101.30441122669677,False
+Lasso,0.095,46,Weather_Condition_Broader_Encoded_Snow,-27.012474331406743,False
+Lasso,0.095,47,Weather_Condition_Broader_Encoded_Unknown,-2.73729457071857,False
+Lasso,0.095,48,Weather_Condition_Broader_Encoded_Rain,-82.77998604380794,False
+Lasso,0.095,49,Weather_Condition_Broader_Encoded_Clear,29.41500321661131,False
+Lasso,0.095,50,Weather_Intensity_Encoded_Heavy,92.49082318560689,False
+Lasso,0.095,51,Weather_Intensity_Encoded_Light,-16.950835453990944,False
+Lasso,0.095,52,Wind_Direction_Standardized_Encoded_Unknown,227.75342197040763,False
+Lasso,0.095,53,Wind_Direction_Standardized_Encoded_ESE,178.35865521183337,False
+Lasso,0.095,54,Wind_Direction_Standardized_Encoded_ENE,359.4944773604383,False
+Lasso,0.095,55,Wind_Direction_Standardized_Encoded_NNE,200.01880867050644,False
+Lasso,0.095,56,Wind_Direction_Standardized_Encoded_NE,173.96029317616572,False
+Lasso,0.095,57,Wind_Direction_Standardized_Encoded_SE,116.79198266608762,False
+Lasso,0.095,58,Wind_Direction_Standardized_Encoded_NNW,91.32214215632568,False
+Lasso,0.095,59,Wind_Direction_Standardized_Encoded_WSW,63.270717858385176,False
+Lasso,0.095,60,Wind_Direction_Standardized_Encoded_SSE,107.7122243676288,False
+Lasso,0.095,61,Wind_Direction_Standardized_Encoded_NW,93.12612843553994,False
+Lasso,0.095,62,Wind_Direction_Standardized_Encoded_SW,3.566534938368896,False
+Lasso,0.095,63,Wind_Direction_Standardized_Encoded_E,149.77439108586296,False
+Lasso,0.095,64,Wind_Direction_Standardized_Encoded_WNW,71.3968258547971,False
+Lasso,0.095,65,Wind_Direction_Standardized_Encoded_Variable,66.36073130526073,False
+Lasso,0.095,66,Wind_Direction_Standardized_Encoded_SSW,99.98939235970747,False
+Lasso,0.095,67,Wind_Direction_Standardized_Encoded_N,118.26545641363685,False
+Lasso,0.095,68,Wind_Direction_Standardized_Encoded_W,84.46839769862876,False
+Lasso,0.095,69,Wind_Direction_Standardized_Encoded_S,-8.895130833584023,False
+Lasso,0.095,70,Sunrise_Sunset_Encoded_Unknown,3405.9785958453467,False
+Lasso,0.095,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.096,0,Temperature(F)_Imputed,-0.3416081149373251,False
+Lasso,0.096,1,Wind_Chill(F)_Imputed,3.7850491836479647,False
+Lasso,0.096,2,Humidity(%)_Imputed,2.062384344585973,False
+Lasso,0.096,3,Pressure(in)_Imputed,-23.61715255400245,False
+Lasso,0.096,4,Visibility(mi)_Imputed,16.121470583988046,False
+Lasso,0.096,5,Wind_Speed(mph)_Imputed,3.4114962772692214,False
+Lasso,0.096,6,Precipitation(in)_Imputed,5.011587781037111,False
+Lasso,0.096,7,Amenity,3.0166173604433473,False
+Lasso,0.096,8,Bump,-99.85455879847525,False
+Lasso,0.096,9,Crossing,-41.56960336647226,False
+Lasso,0.096,10,Give_Way,-74.6096647473417,False
+Lasso,0.096,11,Junction,129.9819786101526,False
+Lasso,0.096,12,No_Exit,-58.83300924443037,False
+Lasso,0.096,13,Railway,73.63318232505299,False
+Lasso,0.096,14,Roundabout,-279.8764447714962,False
+Lasso,0.096,15,Station,-70.0849656622166,False
+Lasso,0.096,16,Stop,-106.49848964692103,False
+Lasso,0.096,17,Traffic_Calming,-51.27431862478973,False
+Lasso,0.096,18,Traffic_Signal,-141.46094488021163,False
+Lasso,0.096,19,Weather_Windy_Reported,94.41126858641596,False
+Lasso,0.096,20,Weather_Nearby_Reported,147.46847619011876,False
+Lasso,0.096,21,Hour_Of_Day_sin,-12.544290274178202,False
+Lasso,0.096,22,Hour_Of_Day_cos,150.6261970897804,False
+Lasso,0.096,23,Day_Of_Week_sin,-12.177376020017448,False
+Lasso,0.096,24,Day_Of_Week_cos,8.352228395119667,False
+Lasso,0.096,25,Month_sin,-83.69762642312185,False
+Lasso,0.096,26,Month_cos,89.04681066573043,False
+Lasso,0.096,27,Weather_Condition_Broader_Encoded_Tornado,-11.896701851256557,False
+Lasso,0.096,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-155.02535824064515,False
+Lasso,0.096,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-149.22736537852995,False
+Lasso,0.096,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-3.000310343256505,False
+Lasso,0.096,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-43.69971561354554,False
+Lasso,0.096,32,Weather_Condition_Broader_Encoded_Hail,-82.18911139755166,False
+Lasso,0.096,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-47.64309438829093,False
+Lasso,0.096,34,Weather_Condition_Broader_Encoded_Squalls,-180.55460239538672,False
+Lasso,0.096,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-143.65340848008003,False
+Lasso,0.096,36,Weather_Condition_Broader_Encoded_Sleet,-93.74363593614085,False
+Lasso,0.096,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,0.096,38,Weather_Condition_Broader_Encoded_Dusty,-87.60430608897097,False
+Lasso,0.096,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.10136229528646,False
+Lasso,0.096,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.009444562600116,False
+Lasso,0.096,41,Weather_Condition_Broader_Encoded_Smoke,91.07245116558286,False
+Lasso,0.096,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.0837438527658,False
+Lasso,0.096,43,Weather_Condition_Broader_Encoded_Thunder,7.52514539246588,False
+Lasso,0.096,44,Weather_Condition_Broader_Encoded_Haze,-43.116296185819074,False
+Lasso,0.096,45,Weather_Condition_Broader_Encoded_Fog,101.34008126679493,False
+Lasso,0.096,46,Weather_Condition_Broader_Encoded_Snow,-26.781752863239493,False
+Lasso,0.096,47,Weather_Condition_Broader_Encoded_Unknown,-2.6647451996631557,False
+Lasso,0.096,48,Weather_Condition_Broader_Encoded_Rain,-82.59029961499475,False
+Lasso,0.096,49,Weather_Condition_Broader_Encoded_Clear,29.41941684723595,False
+Lasso,0.096,50,Weather_Intensity_Encoded_Heavy,92.37149230683269,False
+Lasso,0.096,51,Weather_Intensity_Encoded_Light,-17.11577107134494,False
+Lasso,0.096,52,Wind_Direction_Standardized_Encoded_Unknown,227.66351755274914,False
+Lasso,0.096,53,Wind_Direction_Standardized_Encoded_ESE,178.33873609336794,False
+Lasso,0.096,54,Wind_Direction_Standardized_Encoded_ENE,359.48557211443347,False
+Lasso,0.096,55,Wind_Direction_Standardized_Encoded_NNE,200.00059785962264,False
+Lasso,0.096,56,Wind_Direction_Standardized_Encoded_NE,173.9433311167519,False
+Lasso,0.096,57,Wind_Direction_Standardized_Encoded_SE,116.7723939781865,False
+Lasso,0.096,58,Wind_Direction_Standardized_Encoded_NNW,91.30545589946144,False
+Lasso,0.096,59,Wind_Direction_Standardized_Encoded_WSW,63.25328303087307,False
+Lasso,0.096,60,Wind_Direction_Standardized_Encoded_SSE,107.69035165412016,False
+Lasso,0.096,61,Wind_Direction_Standardized_Encoded_NW,93.11415969208542,False
+Lasso,0.096,62,Wind_Direction_Standardized_Encoded_SW,3.555075728934455,False
+Lasso,0.096,63,Wind_Direction_Standardized_Encoded_E,149.75098534949143,False
+Lasso,0.096,64,Wind_Direction_Standardized_Encoded_WNW,71.38614925759414,False
+Lasso,0.096,65,Wind_Direction_Standardized_Encoded_Variable,66.33870555670005,False
+Lasso,0.096,66,Wind_Direction_Standardized_Encoded_SSW,99.96786041251534,False
+Lasso,0.096,67,Wind_Direction_Standardized_Encoded_N,118.2453774173963,False
+Lasso,0.096,68,Wind_Direction_Standardized_Encoded_W,84.4593974622292,False
+Lasso,0.096,69,Wind_Direction_Standardized_Encoded_S,-8.909016749646502,False
+Lasso,0.096,70,Sunrise_Sunset_Encoded_Unknown,3405.8578507323837,False
+Lasso,0.096,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.097,0,Temperature(F)_Imputed,-0.341524599178207,False
+Lasso,0.097,1,Wind_Chill(F)_Imputed,3.784901731567002,False
+Lasso,0.097,2,Humidity(%)_Imputed,2.0623043767606397,False
+Lasso,0.097,3,Pressure(in)_Imputed,-23.615328285433076,False
+Lasso,0.097,4,Visibility(mi)_Imputed,16.12060400062637,False
+Lasso,0.097,5,Wind_Speed(mph)_Imputed,3.412095931698035,False
+Lasso,0.097,6,Precipitation(in)_Imputed,5.0018380798447115,False
+Lasso,0.097,7,Amenity,3.001037315805181,False
+Lasso,0.097,8,Bump,-99.8232833988428,False
+Lasso,0.097,9,Crossing,-41.56304404535466,False
+Lasso,0.097,10,Give_Way,-74.59628600070839,False
+Lasso,0.097,11,Junction,129.9790385387012,False
+Lasso,0.097,12,No_Exit,-58.81344567886724,False
+Lasso,0.097,13,Railway,73.62011059904873,False
+Lasso,0.097,14,Roundabout,-279.70139135972437,False
+Lasso,0.097,15,Station,-70.07499638498523,False
+Lasso,0.097,16,Stop,-106.49314402709265,False
+Lasso,0.097,17,Traffic_Calming,-51.25475406836547,False
+Lasso,0.097,18,Traffic_Signal,-141.45917380774554,False
+Lasso,0.097,19,Weather_Windy_Reported,94.39523136686758,False
+Lasso,0.097,20,Weather_Nearby_Reported,147.44431679381728,False
+Lasso,0.097,21,Hour_Of_Day_sin,-12.545807963777893,False
+Lasso,0.097,22,Hour_Of_Day_cos,150.62481175912038,False
+Lasso,0.097,23,Day_Of_Week_sin,-12.176257691045704,False
+Lasso,0.097,24,Day_Of_Week_cos,8.35072554514299,False
+Lasso,0.097,25,Month_sin,-83.69552520914418,False
+Lasso,0.097,26,Month_cos,89.04432846207135,False
+Lasso,0.097,27,Weather_Condition_Broader_Encoded_Tornado,-10.760347682227453,False
+Lasso,0.097,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-154.32328736141704,False
+Lasso,0.097,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-148.63398625558153,False
+Lasso,0.097,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-2.541049794146172,False
+Lasso,0.097,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-43.25529012983625,False
+Lasso,0.097,32,Weather_Condition_Broader_Encoded_Hail,-81.84194202766179,False
+Lasso,0.097,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-47.3580409853567,False
+Lasso,0.097,34,Weather_Condition_Broader_Encoded_Squalls,-180.26276683530827,False
+Lasso,0.097,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-143.49394217016237,False
+Lasso,0.097,36,Weather_Condition_Broader_Encoded_Sleet,-93.53574928168737,False
+Lasso,0.097,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,0.097,38,Weather_Condition_Broader_Encoded_Dusty,-87.50574335892834,False
+Lasso,0.097,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.0593573244602,False
+Lasso,0.097,40,Weather_Condition_Broader_Encoded_Freezing Rain,-43.9719764141079,False
+Lasso,0.097,41,Weather_Condition_Broader_Encoded_Smoke,91.04732856940392,False
+Lasso,0.097,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.04034504093188,False
+Lasso,0.097,43,Weather_Condition_Broader_Encoded_Thunder,7.46161098215425,False
+Lasso,0.097,44,Weather_Condition_Broader_Encoded_Haze,-43.1182549141017,False
+Lasso,0.097,45,Weather_Condition_Broader_Encoded_Fog,101.33094982305151,False
+Lasso,0.097,46,Weather_Condition_Broader_Encoded_Snow,-26.77600103378549,False
+Lasso,0.097,47,Weather_Condition_Broader_Encoded_Unknown,-2.6223509651672194,False
+Lasso,0.097,48,Weather_Condition_Broader_Encoded_Rain,-82.5799040964004,False
+Lasso,0.097,49,Weather_Condition_Broader_Encoded_Clear,29.416821215824488,False
+Lasso,0.097,50,Weather_Intensity_Encoded_Heavy,92.33355595087694,False
+Lasso,0.097,51,Weather_Intensity_Encoded_Light,-17.132584187066097,False
+Lasso,0.097,52,Wind_Direction_Standardized_Encoded_Unknown,227.59418621601228,False
+Lasso,0.097,53,Wind_Direction_Standardized_Encoded_ESE,178.30569372317098,False
+Lasso,0.097,54,Wind_Direction_Standardized_Encoded_ENE,359.45370204975455,False
+Lasso,0.097,55,Wind_Direction_Standardized_Encoded_NNE,199.9669545790587,False
+Lasso,0.097,56,Wind_Direction_Standardized_Encoded_NE,173.91422941858622,False
+Lasso,0.097,57,Wind_Direction_Standardized_Encoded_SE,116.74159426512145,False
+Lasso,0.097,58,Wind_Direction_Standardized_Encoded_NNW,91.27434876695149,False
+Lasso,0.097,59,Wind_Direction_Standardized_Encoded_WSW,63.220872957425456,False
+Lasso,0.097,60,Wind_Direction_Standardized_Encoded_SSE,107.65836624150529,False
+Lasso,0.097,61,Wind_Direction_Standardized_Encoded_NW,93.07865773407529,False
+Lasso,0.097,62,Wind_Direction_Standardized_Encoded_SW,3.524849129574103,False
+Lasso,0.097,63,Wind_Direction_Standardized_Encoded_E,149.72352813234664,False
+Lasso,0.097,64,Wind_Direction_Standardized_Encoded_WNW,71.35464005260985,False
+Lasso,0.097,65,Wind_Direction_Standardized_Encoded_Variable,66.30892276462774,False
+Lasso,0.097,66,Wind_Direction_Standardized_Encoded_SSW,99.93999191670072,False
+Lasso,0.097,67,Wind_Direction_Standardized_Encoded_N,118.20885889635011,False
+Lasso,0.097,68,Wind_Direction_Standardized_Encoded_W,84.42807194874237,False
+Lasso,0.097,69,Wind_Direction_Standardized_Encoded_S,-8.924412081678684,False
+Lasso,0.097,70,Sunrise_Sunset_Encoded_Unknown,3405.7787848699118,False
+Lasso,0.097,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.098,0,Temperature(F)_Imputed,-0.3412432326519081,False
+Lasso,0.098,1,Wind_Chill(F)_Imputed,3.784435123802788,False
+Lasso,0.098,2,Humidity(%)_Imputed,2.0620978696868293,False
+Lasso,0.098,3,Pressure(in)_Imputed,-23.615001639036677,False
+Lasso,0.098,4,Visibility(mi)_Imputed,16.122155427949952,False
+Lasso,0.098,5,Wind_Speed(mph)_Imputed,3.4127960990835677,False
+Lasso,0.098,6,Precipitation(in)_Imputed,4.9892683396461175,False
+Lasso,0.098,7,Amenity,2.9924673714436674,False
+Lasso,0.098,8,Bump,-99.81341524581899,False
+Lasso,0.098,9,Crossing,-41.57133449178881,False
+Lasso,0.098,10,Give_Way,-74.57466275663619,False
+Lasso,0.098,11,Junction,129.97367485197952,False
+Lasso,0.098,12,No_Exit,-58.78737185457071,False
+Lasso,0.098,13,Railway,73.62806220372943,False
+Lasso,0.098,14,Roundabout,-279.5295729422936,False
+Lasso,0.098,15,Station,-70.06608789573423,False
+Lasso,0.098,16,Stop,-106.4802045208545,False
+Lasso,0.098,17,Traffic_Calming,-51.21772745158009,False
+Lasso,0.098,18,Traffic_Signal,-141.4510050407278,False
+Lasso,0.098,19,Weather_Windy_Reported,94.3728242158532,False
+Lasso,0.098,20,Weather_Nearby_Reported,147.343909324163,False
+Lasso,0.098,21,Hour_Of_Day_sin,-12.53986975176483,False
+Lasso,0.098,22,Hour_Of_Day_cos,150.6221759805545,False
+Lasso,0.098,23,Day_Of_Week_sin,-12.174654943621313,False
+Lasso,0.098,24,Day_Of_Week_cos,8.349202014580275,False
+Lasso,0.098,25,Month_sin,-83.69377058698599,False
+Lasso,0.098,26,Month_cos,89.03880455861513,False
+Lasso,0.098,27,Weather_Condition_Broader_Encoded_Tornado,-9.597243303477573,False
+Lasso,0.098,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-153.67303308145694,False
+Lasso,0.098,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-147.97753068439752,False
+Lasso,0.098,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-2.0995868572730316,False
+Lasso,0.098,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-42.81987431398316,False
+Lasso,0.098,32,Weather_Condition_Broader_Encoded_Hail,-81.49359139858669,False
+Lasso,0.098,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-47.07227900549626,False
+Lasso,0.098,34,Weather_Condition_Broader_Encoded_Squalls,-179.97447946044255,False
+Lasso,0.098,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-143.3351069155442,False
+Lasso,0.098,36,Weather_Condition_Broader_Encoded_Sleet,-93.4464532763574,False
+Lasso,0.098,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,0.098,38,Weather_Condition_Broader_Encoded_Dusty,-87.40969132041981,False
+Lasso,0.098,39,Weather_Condition_Broader_Encoded_Wintry Mix,-179.02529473628087,False
+Lasso,0.098,40,Weather_Condition_Broader_Encoded_Freezing Rain,-43.92927218023668,False
+Lasso,0.098,41,Weather_Condition_Broader_Encoded_Smoke,91.0127847355564,False
+Lasso,0.098,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.04991327999689,False
+Lasso,0.098,43,Weather_Condition_Broader_Encoded_Thunder,7.50173960349053,False
+Lasso,0.098,44,Weather_Condition_Broader_Encoded_Haze,-43.10003974010857,False
+Lasso,0.098,45,Weather_Condition_Broader_Encoded_Fog,101.33889536264189,False
+Lasso,0.098,46,Weather_Condition_Broader_Encoded_Snow,-26.760900358821242,False
+Lasso,0.098,47,Weather_Condition_Broader_Encoded_Unknown,-2.632955502889139,False
+Lasso,0.098,48,Weather_Condition_Broader_Encoded_Rain,-82.56157106618112,False
+Lasso,0.098,49,Weather_Condition_Broader_Encoded_Clear,29.41170716736756,False
+Lasso,0.098,50,Weather_Intensity_Encoded_Heavy,92.40565536970328,False
+Lasso,0.098,51,Weather_Intensity_Encoded_Light,-17.136210857640574,False
+Lasso,0.098,52,Wind_Direction_Standardized_Encoded_Unknown,227.57491344170037,False
+Lasso,0.098,53,Wind_Direction_Standardized_Encoded_ESE,178.27412644302427,False
+Lasso,0.098,54,Wind_Direction_Standardized_Encoded_ENE,359.41840161922676,False
+Lasso,0.098,55,Wind_Direction_Standardized_Encoded_NNE,199.92995377277234,False
+Lasso,0.098,56,Wind_Direction_Standardized_Encoded_NE,173.86518355782047,False
+Lasso,0.098,57,Wind_Direction_Standardized_Encoded_SE,116.70778009705053,False
+Lasso,0.098,58,Wind_Direction_Standardized_Encoded_NNW,91.23850446680888,False
+Lasso,0.098,59,Wind_Direction_Standardized_Encoded_WSW,63.19319318655491,False
+Lasso,0.098,60,Wind_Direction_Standardized_Encoded_SSE,107.62114213530091,False
+Lasso,0.098,61,Wind_Direction_Standardized_Encoded_NW,93.0501259923815,False
+Lasso,0.098,62,Wind_Direction_Standardized_Encoded_SW,3.4858125720414233,False
+Lasso,0.098,63,Wind_Direction_Standardized_Encoded_E,149.68587316653728,False
+Lasso,0.098,64,Wind_Direction_Standardized_Encoded_WNW,71.31913755002189,False
+Lasso,0.098,65,Wind_Direction_Standardized_Encoded_Variable,66.27348105272307,False
+Lasso,0.098,66,Wind_Direction_Standardized_Encoded_SSW,99.90479132461886,False
+Lasso,0.098,67,Wind_Direction_Standardized_Encoded_N,118.17922848617634,False
+Lasso,0.098,68,Wind_Direction_Standardized_Encoded_W,84.38468977016271,False
+Lasso,0.098,69,Wind_Direction_Standardized_Encoded_S,-8.95432519212837,False
+Lasso,0.098,70,Sunrise_Sunset_Encoded_Unknown,3405.6851631015065,False
+Lasso,0.098,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.099,0,Temperature(F)_Imputed,-0.34021686716472443,False
+Lasso,0.099,1,Wind_Chill(F)_Imputed,3.7835023115335478,False
+Lasso,0.099,2,Humidity(%)_Imputed,2.060614893013402,False
+Lasso,0.099,3,Pressure(in)_Imputed,-23.611257818054,False
+Lasso,0.099,4,Visibility(mi)_Imputed,16.11342102770068,False
+Lasso,0.099,5,Wind_Speed(mph)_Imputed,3.415140619854743,False
+Lasso,0.099,6,Precipitation(in)_Imputed,4.995052771137041,False
+Lasso,0.099,7,Amenity,2.9753074907152692,False
+Lasso,0.099,8,Bump,-99.79875234703428,False
+Lasso,0.099,9,Crossing,-41.551696789984845,False
+Lasso,0.099,10,Give_Way,-74.5672121724509,False
+Lasso,0.099,11,Junction,129.96837811850784,False
+Lasso,0.099,12,No_Exit,-58.778217582763915,False
+Lasso,0.099,13,Railway,73.60072923619967,False
+Lasso,0.099,14,Roundabout,-279.3511846969986,False
+Lasso,0.099,15,Station,-70.05739609134672,False
+Lasso,0.099,16,Stop,-106.49382360852701,False
+Lasso,0.099,17,Traffic_Calming,-51.19689797844444,False
+Lasso,0.099,18,Traffic_Signal,-141.4667446397364,False
+Lasso,0.099,19,Weather_Windy_Reported,94.31654534221812,False
+Lasso,0.099,20,Weather_Nearby_Reported,147.3399005592644,False
+Lasso,0.099,21,Hour_Of_Day_sin,-12.51691042610364,False
+Lasso,0.099,22,Hour_Of_Day_cos,150.63861211258455,False
+Lasso,0.099,23,Day_Of_Week_sin,-12.17333177984894,False
+Lasso,0.099,24,Day_Of_Week_cos,8.347839688275078,False
+Lasso,0.099,25,Month_sin,-83.69576558153936,False
+Lasso,0.099,26,Month_cos,89.04143766918696,False
+Lasso,0.099,27,Weather_Condition_Broader_Encoded_Tornado,-8.45573993721544,False
+Lasso,0.099,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-153.0648620296931,False
+Lasso,0.099,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-147.44718431524547,False
+Lasso,0.099,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-1.6071810262939232,False
+Lasso,0.099,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-42.426863580502825,False
+Lasso,0.099,32,Weather_Condition_Broader_Encoded_Hail,-81.1637293222894,False
+Lasso,0.099,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-46.94319149444182,False
+Lasso,0.099,34,Weather_Condition_Broader_Encoded_Squalls,-179.79050577279818,False
+Lasso,0.099,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-143.21168776184834,False
+Lasso,0.099,36,Weather_Condition_Broader_Encoded_Sleet,-93.50984517979666,False
+Lasso,0.099,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,0.099,38,Weather_Condition_Broader_Encoded_Dusty,-87.45447195972731,False
+Lasso,0.099,39,Weather_Condition_Broader_Encoded_Wintry Mix,-178.99605683420768,False
+Lasso,0.099,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.087990563138376,False
+Lasso,0.099,41,Weather_Condition_Broader_Encoded_Smoke,90.91061623142855,False
+Lasso,0.099,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.1392530621898,False
+Lasso,0.099,43,Weather_Condition_Broader_Encoded_Thunder,7.5333573497509105,False
+Lasso,0.099,44,Weather_Condition_Broader_Encoded_Haze,-43.13720155553368,False
+Lasso,0.099,45,Weather_Condition_Broader_Encoded_Fog,101.26604473930054,False
+Lasso,0.099,46,Weather_Condition_Broader_Encoded_Snow,-26.946512913966263,False
+Lasso,0.099,47,Weather_Condition_Broader_Encoded_Unknown,-2.680348806554147,False
+Lasso,0.099,48,Weather_Condition_Broader_Encoded_Rain,-82.69865175810195,False
+Lasso,0.099,49,Weather_Condition_Broader_Encoded_Clear,29.397003928429033,False
+Lasso,0.099,50,Weather_Intensity_Encoded_Heavy,92.39466538818942,False
+Lasso,0.099,51,Weather_Intensity_Encoded_Light,-17.003215311773584,False
+Lasso,0.099,52,Wind_Direction_Standardized_Encoded_Unknown,227.5929337464907,False
+Lasso,0.099,53,Wind_Direction_Standardized_Encoded_ESE,178.221532550839,False
+Lasso,0.099,54,Wind_Direction_Standardized_Encoded_ENE,359.35445263905837,False
+Lasso,0.099,55,Wind_Direction_Standardized_Encoded_NNE,199.87996255424596,False
+Lasso,0.099,56,Wind_Direction_Standardized_Encoded_NE,173.81617256035162,False
+Lasso,0.099,57,Wind_Direction_Standardized_Encoded_SE,116.65911166755895,False
+Lasso,0.099,58,Wind_Direction_Standardized_Encoded_NNW,91.18685776611918,False
+Lasso,0.099,59,Wind_Direction_Standardized_Encoded_WSW,63.1337705037474,False
+Lasso,0.099,60,Wind_Direction_Standardized_Encoded_SSE,107.57476088135891,False
+Lasso,0.099,61,Wind_Direction_Standardized_Encoded_NW,92.98228302334493,False
+Lasso,0.099,62,Wind_Direction_Standardized_Encoded_SW,3.4255394284764455,False
+Lasso,0.099,63,Wind_Direction_Standardized_Encoded_E,149.63825101018338,False
+Lasso,0.099,64,Wind_Direction_Standardized_Encoded_WNW,71.25751988220493,False
+Lasso,0.099,65,Wind_Direction_Standardized_Encoded_Variable,66.23846520337099,False
+Lasso,0.099,66,Wind_Direction_Standardized_Encoded_SSW,99.8500018940987,False
+Lasso,0.099,67,Wind_Direction_Standardized_Encoded_N,118.13012128551583,False
+Lasso,0.099,68,Wind_Direction_Standardized_Encoded_W,84.33322264962912,False
+Lasso,0.099,69,Wind_Direction_Standardized_Encoded_S,-9.001507078166458,False
+Lasso,0.099,70,Sunrise_Sunset_Encoded_Unknown,3405.606104323702,False
+Lasso,0.099,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,0.1,0,Temperature(F)_Imputed,-0.33993312336795745,False
+Lasso,0.1,1,Wind_Chill(F)_Imputed,3.7831126228619416,False
+Lasso,0.1,2,Humidity(%)_Imputed,2.0604407181365736,False
+Lasso,0.1,3,Pressure(in)_Imputed,-23.609846982258812,False
+Lasso,0.1,4,Visibility(mi)_Imputed,16.113490961650978,False
+Lasso,0.1,5,Wind_Speed(mph)_Imputed,3.4152691072566697,False
+Lasso,0.1,6,Precipitation(in)_Imputed,4.984891301638057,False
+Lasso,0.1,7,Amenity,2.9630317770830197,False
+Lasso,0.1,8,Bump,-99.7637920215958,False
+Lasso,0.1,9,Crossing,-41.55158370084981,False
+Lasso,0.1,10,Give_Way,-74.55522404954688,False
+Lasso,0.1,11,Junction,129.9645298558111,False
+Lasso,0.1,12,No_Exit,-58.75949252924261,False
+Lasso,0.1,13,Railway,73.58903184975476,False
+Lasso,0.1,14,Roundabout,-279.172608307176,False
+Lasso,0.1,15,Station,-70.05016968646954,False
+Lasso,0.1,16,Stop,-106.4876035911883,False
+Lasso,0.1,17,Traffic_Calming,-51.17497453662686,False
+Lasso,0.1,18,Traffic_Signal,-141.4640785074841,False
+Lasso,0.1,19,Weather_Windy_Reported,94.30404669840635,False
+Lasso,0.1,20,Weather_Nearby_Reported,147.31049210919704,False
+Lasso,0.1,21,Hour_Of_Day_sin,-12.515836312208053,False
+Lasso,0.1,22,Hour_Of_Day_cos,150.63635735076966,False
+Lasso,0.1,23,Day_Of_Week_sin,-12.171820836942484,False
+Lasso,0.1,24,Day_Of_Week_cos,8.34640146525916,False
+Lasso,0.1,25,Month_sin,-83.69433080203346,False
+Lasso,0.1,26,Month_cos,89.03951203455996,False
+Lasso,0.1,27,Weather_Condition_Broader_Encoded_Tornado,-7.2947326025331405,False
+Lasso,0.1,28,Weather_Condition_Broader_Encoded_Hail with Thunder,-152.35833268171757,False
+Lasso,0.1,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,-146.8225962066022,False
+Lasso,0.1,30,Weather_Condition_Broader_Encoded_Funnel Cloud,-1.154320680667741,False
+Lasso,0.1,31,Weather_Condition_Broader_Encoded_Volcanic Ash,-42.00092719016558,False
+Lasso,0.1,32,Weather_Condition_Broader_Encoded_Hail,-80.81369334376494,False
+Lasso,0.1,33,Weather_Condition_Broader_Encoded_Snow with Thunder,-46.62017049869683,False
+Lasso,0.1,34,Weather_Condition_Broader_Encoded_Squalls,-179.50154761341273,False
+Lasso,0.1,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,-143.0352056262987,False
+Lasso,0.1,36,Weather_Condition_Broader_Encoded_Sleet,-93.38428371636017,False
+Lasso,0.1,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,0.1,38,Weather_Condition_Broader_Encoded_Dusty,-87.35487861439783,False
+Lasso,0.1,39,Weather_Condition_Broader_Encoded_Wintry Mix,-178.94972607857565,False
+Lasso,0.1,40,Weather_Condition_Broader_Encoded_Freezing Rain,-44.02301465317053,False
+Lasso,0.1,41,Weather_Condition_Broader_Encoded_Smoke,90.88394891635735,False
+Lasso,0.1,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-69.10154288468615,False
+Lasso,0.1,43,Weather_Condition_Broader_Encoded_Thunder,7.533697198497576,False
+Lasso,0.1,44,Weather_Condition_Broader_Encoded_Haze,-43.132465437037276,False
+Lasso,0.1,45,Weather_Condition_Broader_Encoded_Fog,101.25859723926936,False
+Lasso,0.1,46,Weather_Condition_Broader_Encoded_Snow,-26.913946740889394,False
+Lasso,0.1,47,Weather_Condition_Broader_Encoded_Unknown,-2.6362964713658346,False
+Lasso,0.1,48,Weather_Condition_Broader_Encoded_Rain,-82.67031394222414,False
+Lasso,0.1,49,Weather_Condition_Broader_Encoded_Clear,29.390891466051354,False
+Lasso,0.1,50,Weather_Intensity_Encoded_Heavy,92.39547871240462,False
+Lasso,0.1,51,Weather_Intensity_Encoded_Light,-17.021189840266395,False
+Lasso,0.1,52,Wind_Direction_Standardized_Encoded_Unknown,227.52575519944475,False
+Lasso,0.1,53,Wind_Direction_Standardized_Encoded_ESE,178.19289335768258,False
+Lasso,0.1,54,Wind_Direction_Standardized_Encoded_ENE,359.3186633720944,False
+Lasso,0.1,55,Wind_Direction_Standardized_Encoded_NNE,199.8453736386697,False
+Lasso,0.1,56,Wind_Direction_Standardized_Encoded_NE,173.7844016063613,False
+Lasso,0.1,57,Wind_Direction_Standardized_Encoded_SE,116.6316910941232,False
+Lasso,0.1,58,Wind_Direction_Standardized_Encoded_NNW,91.15676828166445,False
+Lasso,0.1,59,Wind_Direction_Standardized_Encoded_WSW,63.10422779409024,False
+Lasso,0.1,60,Wind_Direction_Standardized_Encoded_SSE,107.54815396919494,False
+Lasso,0.1,61,Wind_Direction_Standardized_Encoded_NW,92.95351981191185,False
+Lasso,0.1,62,Wind_Direction_Standardized_Encoded_SW,3.3940855496009594,False
+Lasso,0.1,63,Wind_Direction_Standardized_Encoded_E,149.60872021269418,False
+Lasso,0.1,64,Wind_Direction_Standardized_Encoded_WNW,71.22758432675892,False
+Lasso,0.1,65,Wind_Direction_Standardized_Encoded_Variable,66.20709200440645,False
+Lasso,0.1,66,Wind_Direction_Standardized_Encoded_SSW,99.82277983599646,False
+Lasso,0.1,67,Wind_Direction_Standardized_Encoded_N,118.0993848858777,False
+Lasso,0.1,68,Wind_Direction_Standardized_Encoded_W,84.30488129873976,False
+Lasso,0.1,69,Wind_Direction_Standardized_Encoded_S,-9.022646417912398,False
+Lasso,0.1,70,Sunrise_Sunset_Encoded_Unknown,3405.50858041207,False
+Lasso,0.1,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,1.0,0,Temperature(F)_Imputed,0.0,True
+Lasso,1.0,1,Wind_Chill(F)_Imputed,3.401899497007947,False
+Lasso,1.0,2,Humidity(%)_Imputed,1.9163119907780848,False
+Lasso,1.0,3,Pressure(in)_Imputed,-22.702000528498647,False
+Lasso,1.0,4,Visibility(mi)_Imputed,15.805817324317879,False
+Lasso,1.0,5,Wind_Speed(mph)_Imputed,3.6316213492930753,False
+Lasso,1.0,6,Precipitation(in)_Imputed,0.0,True
+Lasso,1.0,7,Amenity,0.0,True
+Lasso,1.0,8,Bump,-69.87597047680869,False
+Lasso,1.0,9,Crossing,-40.001420573669876,False
+Lasso,1.0,10,Give_Way,-63.72556061285027,False
+Lasso,1.0,11,Junction,127.15437414680628,False
+Lasso,1.0,12,No_Exit,-42.88732598122046,False
+Lasso,1.0,13,Railway,61.99161801990783,False
+Lasso,1.0,14,Roundabout,-120.05311434680011,False
+Lasso,1.0,15,Station,-64.42648297155948,False
+Lasso,1.0,16,Stop,-101.838918128595,False
+Lasso,1.0,17,Traffic_Calming,-34.56053672996721,False
+Lasso,1.0,18,Traffic_Signal,-140.4502207210708,False
+Lasso,1.0,19,Weather_Windy_Reported,83.30613893857736,False
+Lasso,1.0,20,Weather_Nearby_Reported,124.29578210127019,False
+Lasso,1.0,21,Hour_Of_Day_sin,-11.115524983161345,False
+Lasso,1.0,22,Hour_Of_Day_cos,149.99854991975107,False
+Lasso,1.0,23,Day_Of_Week_sin,-10.88739783171481,False
+Lasso,1.0,24,Day_Of_Week_cos,7.030024104798632,False
+Lasso,1.0,25,Month_sin,-82.29800491201588,False
+Lasso,1.0,26,Month_cos,88.42542717633569,False
+Lasso,1.0,27,Weather_Condition_Broader_Encoded_Tornado,0.0,True
+Lasso,1.0,28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0,True
+Lasso,1.0,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0,True
+Lasso,1.0,30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0,True
+Lasso,1.0,31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0,True
+Lasso,1.0,32,Weather_Condition_Broader_Encoded_Hail,0.0,True
+Lasso,1.0,33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0,True
+Lasso,1.0,34,Weather_Condition_Broader_Encoded_Squalls,0.0,True
+Lasso,1.0,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0,True
+Lasso,1.0,36,Weather_Condition_Broader_Encoded_Sleet,0.0,True
+Lasso,1.0,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,1.0,38,Weather_Condition_Broader_Encoded_Dusty,-3.108462297649862,False
+Lasso,1.0,39,Weather_Condition_Broader_Encoded_Wintry Mix,-139.0364865667866,False
+Lasso,1.0,40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0,True
+Lasso,1.0,41,Weather_Condition_Broader_Encoded_Smoke,66.04293738009187,False
+Lasso,1.0,42,Weather_Condition_Broader_Encoded_Rain with Thunder,-38.14360009157041,False
+Lasso,1.0,43,Weather_Condition_Broader_Encoded_Thunder,6.806194825060346,False
+Lasso,1.0,44,Weather_Condition_Broader_Encoded_Haze,-40.28222658609668,False
+Lasso,1.0,45,Weather_Condition_Broader_Encoded_Fog,89.97501128128798,False
+Lasso,1.0,46,Weather_Condition_Broader_Encoded_Snow,-6.830764531371661,False
+Lasso,1.0,47,Weather_Condition_Broader_Encoded_Unknown,0.0,True
+Lasso,1.0,48,Weather_Condition_Broader_Encoded_Rain,-63.6646165993687,False
+Lasso,1.0,49,Weather_Condition_Broader_Encoded_Clear,25.596749147906785,False
+Lasso,1.0,50,Weather_Intensity_Encoded_Heavy,67.60416222730498,False
+Lasso,1.0,51,Weather_Intensity_Encoded_Light,-30.316877130405338,False
+Lasso,1.0,52,Wind_Direction_Standardized_Encoded_Unknown,200.18472599173222,False
+Lasso,1.0,53,Wind_Direction_Standardized_Encoded_ESE,153.88053082998206,False
+Lasso,1.0,54,Wind_Direction_Standardized_Encoded_ENE,334.8433176703419,False
+Lasso,1.0,55,Wind_Direction_Standardized_Encoded_NNE,175.4554061896169,False
+Lasso,1.0,56,Wind_Direction_Standardized_Encoded_NE,149.4800824638533,False
+Lasso,1.0,57,Wind_Direction_Standardized_Encoded_SE,92.71548884254914,False
+Lasso,1.0,58,Wind_Direction_Standardized_Encoded_NNW,67.15893177034019,False
+Lasso,1.0,59,Wind_Direction_Standardized_Encoded_WSW,39.16107873260381,False
+Lasso,1.0,60,Wind_Direction_Standardized_Encoded_SSE,83.97377896715732,False
+Lasso,1.0,61,Wind_Direction_Standardized_Encoded_NW,68.90149366810589,False
+Lasso,1.0,62,Wind_Direction_Standardized_Encoded_SW,-11.488198463912674,False
+Lasso,1.0,63,Wind_Direction_Standardized_Encoded_E,126.09494611388621,False
+Lasso,1.0,64,Wind_Direction_Standardized_Encoded_WNW,47.14971029545774,False
+Lasso,1.0,65,Wind_Direction_Standardized_Encoded_Variable,42.29530619323875,False
+Lasso,1.0,66,Wind_Direction_Standardized_Encoded_SSW,76.18231642834573,False
+Lasso,1.0,67,Wind_Direction_Standardized_Encoded_N,94.90173256398978,False
+Lasso,1.0,68,Wind_Direction_Standardized_Encoded_W,61.15056822303081,False
+Lasso,1.0,69,Wind_Direction_Standardized_Encoded_S,-25.51291323663236,False
+Lasso,1.0,70,Sunrise_Sunset_Encoded_Unknown,3322.8182740458137,False
+Lasso,1.0,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,10.0,0,Temperature(F)_Imputed,0.0,True
+Lasso,10.0,1,Wind_Chill(F)_Imputed,2.0428817602906544,False
+Lasso,10.0,2,Humidity(%)_Imputed,0.5438967846554198,False
+Lasso,10.0,3,Pressure(in)_Imputed,-7.228488292580352,False
+Lasso,10.0,4,Visibility(mi)_Imputed,9.063165722367707,False
+Lasso,10.0,5,Wind_Speed(mph)_Imputed,2.37534722840045,False
+Lasso,10.0,6,Precipitation(in)_Imputed,0.0,True
+Lasso,10.0,7,Amenity,0.0,True
+Lasso,10.0,8,Bump,0.0,True
+Lasso,10.0,9,Crossing,-27.420546291551467,False
+Lasso,10.0,10,Give_Way,0.0,True
+Lasso,10.0,11,Junction,97.5734059407811,False
+Lasso,10.0,12,No_Exit,0.0,True
+Lasso,10.0,13,Railway,0.0,True
+Lasso,10.0,14,Roundabout,0.0,True
+Lasso,10.0,15,Station,-17.711433445017043,False
+Lasso,10.0,16,Stop,-52.89675103761053,False
+Lasso,10.0,17,Traffic_Calming,0.0,True
+Lasso,10.0,18,Traffic_Signal,-126.61391522987547,False
+Lasso,10.0,19,Weather_Windy_Reported,7.695215726641832,False
+Lasso,10.0,20,Weather_Nearby_Reported,0.0,True
+Lasso,10.0,21,Hour_Of_Day_sin,0.0,True
+Lasso,10.0,22,Hour_Of_Day_cos,144.34929720982075,False
+Lasso,10.0,23,Day_Of_Week_sin,0.0,True
+Lasso,10.0,24,Day_Of_Week_cos,0.0,True
+Lasso,10.0,25,Month_sin,-74.42798849456753,False
+Lasso,10.0,26,Month_cos,58.34923857000317,False
+Lasso,10.0,27,Weather_Condition_Broader_Encoded_Tornado,0.0,True
+Lasso,10.0,28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0,True
+Lasso,10.0,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0,True
+Lasso,10.0,30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0,True
+Lasso,10.0,31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0,True
+Lasso,10.0,32,Weather_Condition_Broader_Encoded_Hail,0.0,True
+Lasso,10.0,33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0,True
+Lasso,10.0,34,Weather_Condition_Broader_Encoded_Squalls,0.0,True
+Lasso,10.0,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0,True
+Lasso,10.0,36,Weather_Condition_Broader_Encoded_Sleet,0.0,True
+Lasso,10.0,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,10.0,38,Weather_Condition_Broader_Encoded_Dusty,0.0,True
+Lasso,10.0,39,Weather_Condition_Broader_Encoded_Wintry Mix,0.0,True
+Lasso,10.0,40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0,True
+Lasso,10.0,41,Weather_Condition_Broader_Encoded_Smoke,0.0,True
+Lasso,10.0,42,Weather_Condition_Broader_Encoded_Rain with Thunder,0.0,True
+Lasso,10.0,43,Weather_Condition_Broader_Encoded_Thunder,0.0,True
+Lasso,10.0,44,Weather_Condition_Broader_Encoded_Haze,-8.72327077623306,False
+Lasso,10.0,45,Weather_Condition_Broader_Encoded_Fog,0.0,True
+Lasso,10.0,46,Weather_Condition_Broader_Encoded_Snow,0.0,True
+Lasso,10.0,47,Weather_Condition_Broader_Encoded_Unknown,0.0,True
+Lasso,10.0,48,Weather_Condition_Broader_Encoded_Rain,-3.799617584212707,False
+Lasso,10.0,49,Weather_Condition_Broader_Encoded_Clear,0.0,True
+Lasso,10.0,50,Weather_Intensity_Encoded_Heavy,0.0,True
+Lasso,10.0,51,Weather_Intensity_Encoded_Light,-35.1358610662342,False
+Lasso,10.0,52,Wind_Direction_Standardized_Encoded_Unknown,79.32242826122597,False
+Lasso,10.0,53,Wind_Direction_Standardized_Encoded_ESE,48.226668507470926,False
+Lasso,10.0,54,Wind_Direction_Standardized_Encoded_ENE,225.2086062952778,False
+Lasso,10.0,55,Wind_Direction_Standardized_Encoded_NNE,62.4228499182804,False
+Lasso,10.0,56,Wind_Direction_Standardized_Encoded_NE,37.84872759590218,False
+Lasso,10.0,57,Wind_Direction_Standardized_Encoded_SE,0.0,True
+Lasso,10.0,58,Wind_Direction_Standardized_Encoded_NNW,0.0,True
+Lasso,10.0,59,Wind_Direction_Standardized_Encoded_WSW,0.0,True
+Lasso,10.0,60,Wind_Direction_Standardized_Encoded_SSE,0.0,True
+Lasso,10.0,61,Wind_Direction_Standardized_Encoded_NW,0.0,True
+Lasso,10.0,62,Wind_Direction_Standardized_Encoded_SW,-29.65873248686242,False
+Lasso,10.0,63,Wind_Direction_Standardized_Encoded_E,27.34738098200856,False
+Lasso,10.0,64,Wind_Direction_Standardized_Encoded_WNW,0.0,True
+Lasso,10.0,65,Wind_Direction_Standardized_Encoded_Variable,0.0,True
+Lasso,10.0,66,Wind_Direction_Standardized_Encoded_SSW,0.0,True
+Lasso,10.0,67,Wind_Direction_Standardized_Encoded_N,0.0,True
+Lasso,10.0,68,Wind_Direction_Standardized_Encoded_W,0.0,True
+Lasso,10.0,69,Wind_Direction_Standardized_Encoded_S,-48.267705153032686,False
+Lasso,10.0,70,Sunrise_Sunset_Encoded_Unknown,2489.6403913435606,False
+Lasso,10.0,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,100.0,0,Temperature(F)_Imputed,0.0,True
+Lasso,100.0,1,Wind_Chill(F)_Imputed,0.0,True
+Lasso,100.0,2,Humidity(%)_Imputed,0.0,True
+Lasso,100.0,3,Pressure(in)_Imputed,0.0,True
+Lasso,100.0,4,Visibility(mi)_Imputed,0.0,True
+Lasso,100.0,5,Wind_Speed(mph)_Imputed,0.0,True
+Lasso,100.0,6,Precipitation(in)_Imputed,0.0,True
+Lasso,100.0,7,Amenity,0.0,True
+Lasso,100.0,8,Bump,0.0,True
+Lasso,100.0,9,Crossing,0.0,True
+Lasso,100.0,10,Give_Way,0.0,True
+Lasso,100.0,11,Junction,0.0,True
+Lasso,100.0,12,No_Exit,0.0,True
+Lasso,100.0,13,Railway,0.0,True
+Lasso,100.0,14,Roundabout,0.0,True
+Lasso,100.0,15,Station,0.0,True
+Lasso,100.0,16,Stop,0.0,True
+Lasso,100.0,17,Traffic_Calming,0.0,True
+Lasso,100.0,18,Traffic_Signal,0.0,True
+Lasso,100.0,19,Weather_Windy_Reported,0.0,True
+Lasso,100.0,20,Weather_Nearby_Reported,0.0,True
+Lasso,100.0,21,Hour_Of_Day_sin,0.0,True
+Lasso,100.0,22,Hour_Of_Day_cos,0.0,True
+Lasso,100.0,23,Day_Of_Week_sin,0.0,True
+Lasso,100.0,24,Day_Of_Week_cos,0.0,True
+Lasso,100.0,25,Month_sin,0.0,True
+Lasso,100.0,26,Month_cos,0.0,True
+Lasso,100.0,27,Weather_Condition_Broader_Encoded_Tornado,0.0,True
+Lasso,100.0,28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0,True
+Lasso,100.0,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0,True
+Lasso,100.0,30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0,True
+Lasso,100.0,31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0,True
+Lasso,100.0,32,Weather_Condition_Broader_Encoded_Hail,0.0,True
+Lasso,100.0,33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0,True
+Lasso,100.0,34,Weather_Condition_Broader_Encoded_Squalls,0.0,True
+Lasso,100.0,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0,True
+Lasso,100.0,36,Weather_Condition_Broader_Encoded_Sleet,0.0,True
+Lasso,100.0,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,100.0,38,Weather_Condition_Broader_Encoded_Dusty,0.0,True
+Lasso,100.0,39,Weather_Condition_Broader_Encoded_Wintry Mix,0.0,True
+Lasso,100.0,40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0,True
+Lasso,100.0,41,Weather_Condition_Broader_Encoded_Smoke,0.0,True
+Lasso,100.0,42,Weather_Condition_Broader_Encoded_Rain with Thunder,0.0,True
+Lasso,100.0,43,Weather_Condition_Broader_Encoded_Thunder,0.0,True
+Lasso,100.0,44,Weather_Condition_Broader_Encoded_Haze,0.0,True
+Lasso,100.0,45,Weather_Condition_Broader_Encoded_Fog,0.0,True
+Lasso,100.0,46,Weather_Condition_Broader_Encoded_Snow,0.0,True
+Lasso,100.0,47,Weather_Condition_Broader_Encoded_Unknown,0.0,True
+Lasso,100.0,48,Weather_Condition_Broader_Encoded_Rain,0.0,True
+Lasso,100.0,49,Weather_Condition_Broader_Encoded_Clear,0.0,True
+Lasso,100.0,50,Weather_Intensity_Encoded_Heavy,0.0,True
+Lasso,100.0,51,Weather_Intensity_Encoded_Light,0.0,True
+Lasso,100.0,52,Wind_Direction_Standardized_Encoded_Unknown,0.0,True
+Lasso,100.0,53,Wind_Direction_Standardized_Encoded_ESE,0.0,True
+Lasso,100.0,54,Wind_Direction_Standardized_Encoded_ENE,0.0,True
+Lasso,100.0,55,Wind_Direction_Standardized_Encoded_NNE,0.0,True
+Lasso,100.0,56,Wind_Direction_Standardized_Encoded_NE,0.0,True
+Lasso,100.0,57,Wind_Direction_Standardized_Encoded_SE,0.0,True
+Lasso,100.0,58,Wind_Direction_Standardized_Encoded_NNW,0.0,True
+Lasso,100.0,59,Wind_Direction_Standardized_Encoded_WSW,0.0,True
+Lasso,100.0,60,Wind_Direction_Standardized_Encoded_SSE,0.0,True
+Lasso,100.0,61,Wind_Direction_Standardized_Encoded_NW,0.0,True
+Lasso,100.0,62,Wind_Direction_Standardized_Encoded_SW,0.0,True
+Lasso,100.0,63,Wind_Direction_Standardized_Encoded_E,0.0,True
+Lasso,100.0,64,Wind_Direction_Standardized_Encoded_WNW,0.0,True
+Lasso,100.0,65,Wind_Direction_Standardized_Encoded_Variable,0.0,True
+Lasso,100.0,66,Wind_Direction_Standardized_Encoded_SSW,0.0,True
+Lasso,100.0,67,Wind_Direction_Standardized_Encoded_N,0.0,True
+Lasso,100.0,68,Wind_Direction_Standardized_Encoded_W,0.0,True
+Lasso,100.0,69,Wind_Direction_Standardized_Encoded_S,0.0,True
+Lasso,100.0,70,Sunrise_Sunset_Encoded_Unknown,0.0,True
+Lasso,100.0,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,1000.0,0,Temperature(F)_Imputed,0.0,True
+Lasso,1000.0,1,Wind_Chill(F)_Imputed,0.0,True
+Lasso,1000.0,2,Humidity(%)_Imputed,0.0,True
+Lasso,1000.0,3,Pressure(in)_Imputed,0.0,True
+Lasso,1000.0,4,Visibility(mi)_Imputed,0.0,True
+Lasso,1000.0,5,Wind_Speed(mph)_Imputed,0.0,True
+Lasso,1000.0,6,Precipitation(in)_Imputed,0.0,True
+Lasso,1000.0,7,Amenity,0.0,True
+Lasso,1000.0,8,Bump,0.0,True
+Lasso,1000.0,9,Crossing,0.0,True
+Lasso,1000.0,10,Give_Way,0.0,True
+Lasso,1000.0,11,Junction,0.0,True
+Lasso,1000.0,12,No_Exit,0.0,True
+Lasso,1000.0,13,Railway,0.0,True
+Lasso,1000.0,14,Roundabout,0.0,True
+Lasso,1000.0,15,Station,0.0,True
+Lasso,1000.0,16,Stop,0.0,True
+Lasso,1000.0,17,Traffic_Calming,0.0,True
+Lasso,1000.0,18,Traffic_Signal,0.0,True
+Lasso,1000.0,19,Weather_Windy_Reported,0.0,True
+Lasso,1000.0,20,Weather_Nearby_Reported,0.0,True
+Lasso,1000.0,21,Hour_Of_Day_sin,0.0,True
+Lasso,1000.0,22,Hour_Of_Day_cos,0.0,True
+Lasso,1000.0,23,Day_Of_Week_sin,0.0,True
+Lasso,1000.0,24,Day_Of_Week_cos,0.0,True
+Lasso,1000.0,25,Month_sin,0.0,True
+Lasso,1000.0,26,Month_cos,0.0,True
+Lasso,1000.0,27,Weather_Condition_Broader_Encoded_Tornado,0.0,True
+Lasso,1000.0,28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0,True
+Lasso,1000.0,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0,True
+Lasso,1000.0,30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0,True
+Lasso,1000.0,31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0,True
+Lasso,1000.0,32,Weather_Condition_Broader_Encoded_Hail,0.0,True
+Lasso,1000.0,33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0,True
+Lasso,1000.0,34,Weather_Condition_Broader_Encoded_Squalls,0.0,True
+Lasso,1000.0,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0,True
+Lasso,1000.0,36,Weather_Condition_Broader_Encoded_Sleet,0.0,True
+Lasso,1000.0,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,1000.0,38,Weather_Condition_Broader_Encoded_Dusty,0.0,True
+Lasso,1000.0,39,Weather_Condition_Broader_Encoded_Wintry Mix,0.0,True
+Lasso,1000.0,40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0,True
+Lasso,1000.0,41,Weather_Condition_Broader_Encoded_Smoke,0.0,True
+Lasso,1000.0,42,Weather_Condition_Broader_Encoded_Rain with Thunder,0.0,True
+Lasso,1000.0,43,Weather_Condition_Broader_Encoded_Thunder,0.0,True
+Lasso,1000.0,44,Weather_Condition_Broader_Encoded_Haze,0.0,True
+Lasso,1000.0,45,Weather_Condition_Broader_Encoded_Fog,0.0,True
+Lasso,1000.0,46,Weather_Condition_Broader_Encoded_Snow,0.0,True
+Lasso,1000.0,47,Weather_Condition_Broader_Encoded_Unknown,0.0,True
+Lasso,1000.0,48,Weather_Condition_Broader_Encoded_Rain,0.0,True
+Lasso,1000.0,49,Weather_Condition_Broader_Encoded_Clear,0.0,True
+Lasso,1000.0,50,Weather_Intensity_Encoded_Heavy,0.0,True
+Lasso,1000.0,51,Weather_Intensity_Encoded_Light,0.0,True
+Lasso,1000.0,52,Wind_Direction_Standardized_Encoded_Unknown,0.0,True
+Lasso,1000.0,53,Wind_Direction_Standardized_Encoded_ESE,0.0,True
+Lasso,1000.0,54,Wind_Direction_Standardized_Encoded_ENE,0.0,True
+Lasso,1000.0,55,Wind_Direction_Standardized_Encoded_NNE,0.0,True
+Lasso,1000.0,56,Wind_Direction_Standardized_Encoded_NE,0.0,True
+Lasso,1000.0,57,Wind_Direction_Standardized_Encoded_SE,0.0,True
+Lasso,1000.0,58,Wind_Direction_Standardized_Encoded_NNW,0.0,True
+Lasso,1000.0,59,Wind_Direction_Standardized_Encoded_WSW,0.0,True
+Lasso,1000.0,60,Wind_Direction_Standardized_Encoded_SSE,0.0,True
+Lasso,1000.0,61,Wind_Direction_Standardized_Encoded_NW,0.0,True
+Lasso,1000.0,62,Wind_Direction_Standardized_Encoded_SW,0.0,True
+Lasso,1000.0,63,Wind_Direction_Standardized_Encoded_E,0.0,True
+Lasso,1000.0,64,Wind_Direction_Standardized_Encoded_WNW,0.0,True
+Lasso,1000.0,65,Wind_Direction_Standardized_Encoded_Variable,0.0,True
+Lasso,1000.0,66,Wind_Direction_Standardized_Encoded_SSW,0.0,True
+Lasso,1000.0,67,Wind_Direction_Standardized_Encoded_N,0.0,True
+Lasso,1000.0,68,Wind_Direction_Standardized_Encoded_W,0.0,True
+Lasso,1000.0,69,Wind_Direction_Standardized_Encoded_S,0.0,True
+Lasso,1000.0,70,Sunrise_Sunset_Encoded_Unknown,0.0,True
+Lasso,1000.0,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,10000.0,0,Temperature(F)_Imputed,0.0,True
+Lasso,10000.0,1,Wind_Chill(F)_Imputed,0.0,True
+Lasso,10000.0,2,Humidity(%)_Imputed,0.0,True
+Lasso,10000.0,3,Pressure(in)_Imputed,0.0,True
+Lasso,10000.0,4,Visibility(mi)_Imputed,0.0,True
+Lasso,10000.0,5,Wind_Speed(mph)_Imputed,0.0,True
+Lasso,10000.0,6,Precipitation(in)_Imputed,0.0,True
+Lasso,10000.0,7,Amenity,0.0,True
+Lasso,10000.0,8,Bump,0.0,True
+Lasso,10000.0,9,Crossing,0.0,True
+Lasso,10000.0,10,Give_Way,0.0,True
+Lasso,10000.0,11,Junction,0.0,True
+Lasso,10000.0,12,No_Exit,0.0,True
+Lasso,10000.0,13,Railway,0.0,True
+Lasso,10000.0,14,Roundabout,0.0,True
+Lasso,10000.0,15,Station,0.0,True
+Lasso,10000.0,16,Stop,0.0,True
+Lasso,10000.0,17,Traffic_Calming,0.0,True
+Lasso,10000.0,18,Traffic_Signal,0.0,True
+Lasso,10000.0,19,Weather_Windy_Reported,0.0,True
+Lasso,10000.0,20,Weather_Nearby_Reported,0.0,True
+Lasso,10000.0,21,Hour_Of_Day_sin,0.0,True
+Lasso,10000.0,22,Hour_Of_Day_cos,0.0,True
+Lasso,10000.0,23,Day_Of_Week_sin,0.0,True
+Lasso,10000.0,24,Day_Of_Week_cos,0.0,True
+Lasso,10000.0,25,Month_sin,0.0,True
+Lasso,10000.0,26,Month_cos,0.0,True
+Lasso,10000.0,27,Weather_Condition_Broader_Encoded_Tornado,0.0,True
+Lasso,10000.0,28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0,True
+Lasso,10000.0,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0,True
+Lasso,10000.0,30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0,True
+Lasso,10000.0,31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0,True
+Lasso,10000.0,32,Weather_Condition_Broader_Encoded_Hail,0.0,True
+Lasso,10000.0,33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0,True
+Lasso,10000.0,34,Weather_Condition_Broader_Encoded_Squalls,0.0,True
+Lasso,10000.0,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0,True
+Lasso,10000.0,36,Weather_Condition_Broader_Encoded_Sleet,0.0,True
+Lasso,10000.0,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,10000.0,38,Weather_Condition_Broader_Encoded_Dusty,0.0,True
+Lasso,10000.0,39,Weather_Condition_Broader_Encoded_Wintry Mix,0.0,True
+Lasso,10000.0,40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0,True
+Lasso,10000.0,41,Weather_Condition_Broader_Encoded_Smoke,0.0,True
+Lasso,10000.0,42,Weather_Condition_Broader_Encoded_Rain with Thunder,0.0,True
+Lasso,10000.0,43,Weather_Condition_Broader_Encoded_Thunder,0.0,True
+Lasso,10000.0,44,Weather_Condition_Broader_Encoded_Haze,0.0,True
+Lasso,10000.0,45,Weather_Condition_Broader_Encoded_Fog,0.0,True
+Lasso,10000.0,46,Weather_Condition_Broader_Encoded_Snow,0.0,True
+Lasso,10000.0,47,Weather_Condition_Broader_Encoded_Unknown,0.0,True
+Lasso,10000.0,48,Weather_Condition_Broader_Encoded_Rain,0.0,True
+Lasso,10000.0,49,Weather_Condition_Broader_Encoded_Clear,0.0,True
+Lasso,10000.0,50,Weather_Intensity_Encoded_Heavy,0.0,True
+Lasso,10000.0,51,Weather_Intensity_Encoded_Light,0.0,True
+Lasso,10000.0,52,Wind_Direction_Standardized_Encoded_Unknown,0.0,True
+Lasso,10000.0,53,Wind_Direction_Standardized_Encoded_ESE,0.0,True
+Lasso,10000.0,54,Wind_Direction_Standardized_Encoded_ENE,0.0,True
+Lasso,10000.0,55,Wind_Direction_Standardized_Encoded_NNE,0.0,True
+Lasso,10000.0,56,Wind_Direction_Standardized_Encoded_NE,0.0,True
+Lasso,10000.0,57,Wind_Direction_Standardized_Encoded_SE,0.0,True
+Lasso,10000.0,58,Wind_Direction_Standardized_Encoded_NNW,0.0,True
+Lasso,10000.0,59,Wind_Direction_Standardized_Encoded_WSW,0.0,True
+Lasso,10000.0,60,Wind_Direction_Standardized_Encoded_SSE,0.0,True
+Lasso,10000.0,61,Wind_Direction_Standardized_Encoded_NW,0.0,True
+Lasso,10000.0,62,Wind_Direction_Standardized_Encoded_SW,0.0,True
+Lasso,10000.0,63,Wind_Direction_Standardized_Encoded_E,0.0,True
+Lasso,10000.0,64,Wind_Direction_Standardized_Encoded_WNW,0.0,True
+Lasso,10000.0,65,Wind_Direction_Standardized_Encoded_Variable,0.0,True
+Lasso,10000.0,66,Wind_Direction_Standardized_Encoded_SSW,0.0,True
+Lasso,10000.0,67,Wind_Direction_Standardized_Encoded_N,0.0,True
+Lasso,10000.0,68,Wind_Direction_Standardized_Encoded_W,0.0,True
+Lasso,10000.0,69,Wind_Direction_Standardized_Encoded_S,0.0,True
+Lasso,10000.0,70,Sunrise_Sunset_Encoded_Unknown,0.0,True
+Lasso,10000.0,71,Sunrise_Sunset_Encoded_Night,0.0,True
+Lasso,100000.0,0,Temperature(F)_Imputed,0.0,True
+Lasso,100000.0,1,Wind_Chill(F)_Imputed,0.0,True
+Lasso,100000.0,2,Humidity(%)_Imputed,0.0,True
+Lasso,100000.0,3,Pressure(in)_Imputed,0.0,True
+Lasso,100000.0,4,Visibility(mi)_Imputed,0.0,True
+Lasso,100000.0,5,Wind_Speed(mph)_Imputed,0.0,True
+Lasso,100000.0,6,Precipitation(in)_Imputed,0.0,True
+Lasso,100000.0,7,Amenity,0.0,True
+Lasso,100000.0,8,Bump,0.0,True
+Lasso,100000.0,9,Crossing,0.0,True
+Lasso,100000.0,10,Give_Way,0.0,True
+Lasso,100000.0,11,Junction,0.0,True
+Lasso,100000.0,12,No_Exit,0.0,True
+Lasso,100000.0,13,Railway,0.0,True
+Lasso,100000.0,14,Roundabout,0.0,True
+Lasso,100000.0,15,Station,0.0,True
+Lasso,100000.0,16,Stop,0.0,True
+Lasso,100000.0,17,Traffic_Calming,0.0,True
+Lasso,100000.0,18,Traffic_Signal,0.0,True
+Lasso,100000.0,19,Weather_Windy_Reported,0.0,True
+Lasso,100000.0,20,Weather_Nearby_Reported,0.0,True
+Lasso,100000.0,21,Hour_Of_Day_sin,0.0,True
+Lasso,100000.0,22,Hour_Of_Day_cos,0.0,True
+Lasso,100000.0,23,Day_Of_Week_sin,0.0,True
+Lasso,100000.0,24,Day_Of_Week_cos,0.0,True
+Lasso,100000.0,25,Month_sin,0.0,True
+Lasso,100000.0,26,Month_cos,0.0,True
+Lasso,100000.0,27,Weather_Condition_Broader_Encoded_Tornado,0.0,True
+Lasso,100000.0,28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0,True
+Lasso,100000.0,29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0,True
+Lasso,100000.0,30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0,True
+Lasso,100000.0,31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0,True
+Lasso,100000.0,32,Weather_Condition_Broader_Encoded_Hail,0.0,True
+Lasso,100000.0,33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0,True
+Lasso,100000.0,34,Weather_Condition_Broader_Encoded_Squalls,0.0,True
+Lasso,100000.0,35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0,True
+Lasso,100000.0,36,Weather_Condition_Broader_Encoded_Sleet,0.0,True
+Lasso,100000.0,37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0,True
+Lasso,100000.0,38,Weather_Condition_Broader_Encoded_Dusty,0.0,True
+Lasso,100000.0,39,Weather_Condition_Broader_Encoded_Wintry Mix,0.0,True
+Lasso,100000.0,40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0,True
+Lasso,100000.0,41,Weather_Condition_Broader_Encoded_Smoke,0.0,True
+Lasso,100000.0,42,Weather_Condition_Broader_Encoded_Rain with Thunder,0.0,True
+Lasso,100000.0,43,Weather_Condition_Broader_Encoded_Thunder,0.0,True
+Lasso,100000.0,44,Weather_Condition_Broader_Encoded_Haze,0.0,True
+Lasso,100000.0,45,Weather_Condition_Broader_Encoded_Fog,0.0,True
+Lasso,100000.0,46,Weather_Condition_Broader_Encoded_Snow,0.0,True
+Lasso,100000.0,47,Weather_Condition_Broader_Encoded_Unknown,0.0,True
+Lasso,100000.0,48,Weather_Condition_Broader_Encoded_Rain,0.0,True
+Lasso,100000.0,49,Weather_Condition_Broader_Encoded_Clear,0.0,True
+Lasso,100000.0,50,Weather_Intensity_Encoded_Heavy,0.0,True
+Lasso,100000.0,51,Weather_Intensity_Encoded_Light,0.0,True
+Lasso,100000.0,52,Wind_Direction_Standardized_Encoded_Unknown,0.0,True
+Lasso,100000.0,53,Wind_Direction_Standardized_Encoded_ESE,0.0,True
+Lasso,100000.0,54,Wind_Direction_Standardized_Encoded_ENE,0.0,True
+Lasso,100000.0,55,Wind_Direction_Standardized_Encoded_NNE,0.0,True
+Lasso,100000.0,56,Wind_Direction_Standardized_Encoded_NE,0.0,True
+Lasso,100000.0,57,Wind_Direction_Standardized_Encoded_SE,0.0,True
+Lasso,100000.0,58,Wind_Direction_Standardized_Encoded_NNW,0.0,True
+Lasso,100000.0,59,Wind_Direction_Standardized_Encoded_WSW,0.0,True
+Lasso,100000.0,60,Wind_Direction_Standardized_Encoded_SSE,0.0,True
+Lasso,100000.0,61,Wind_Direction_Standardized_Encoded_NW,0.0,True
+Lasso,100000.0,62,Wind_Direction_Standardized_Encoded_SW,0.0,True
+Lasso,100000.0,63,Wind_Direction_Standardized_Encoded_E,0.0,True
+Lasso,100000.0,64,Wind_Direction_Standardized_Encoded_WNW,0.0,True
+Lasso,100000.0,65,Wind_Direction_Standardized_Encoded_Variable,0.0,True
+Lasso,100000.0,66,Wind_Direction_Standardized_Encoded_SSW,0.0,True
+Lasso,100000.0,67,Wind_Direction_Standardized_Encoded_N,0.0,True
+Lasso,100000.0,68,Wind_Direction_Standardized_Encoded_W,0.0,True
+Lasso,100000.0,69,Wind_Direction_Standardized_Encoded_S,0.0,True
+Lasso,100000.0,70,Sunrise_Sunset_Encoded_Unknown,0.0,True
+Lasso,100000.0,71,Sunrise_Sunset_Encoded_Night,0.0,True

@@ -1,0 +1,73 @@
+feature_index,term,importance
+1,Wind_Chill(F)_Imputed,0.41219451395873313
+5,Wind_Speed(mph)_Imputed,0.3151067296498429
+2,Humidity(%)_Imputed,0.056627125982161984
+0,Temperature(F)_Imputed,0.05561583497110403
+3,Pressure(in)_Imputed,0.04862858406962848
+25,Month_sin,0.02334564750482274
+68,Wind_Direction_Standardized_Encoded_W,0.021752253298183068
+66,Wind_Direction_Standardized_Encoded_SSW,0.01220801694079048
+22,Hour_Of_Day_cos,0.010693855937860491
+26,Month_cos,0.0057265742278194256
+23,Day_Of_Week_sin,0.00557019784584836
+54,Wind_Direction_Standardized_Encoded_ENE,0.0050796753952636175
+24,Day_Of_Week_cos,0.004689108555293372
+63,Wind_Direction_Standardized_Encoded_E,0.0036609688943310325
+21,Hour_Of_Day_sin,0.003655895783196375
+49,Weather_Condition_Broader_Encoded_Clear,0.002562040518580631
+55,Wind_Direction_Standardized_Encoded_NNE,0.0023393082754297524
+4,Visibility(mi)_Imputed,0.0012198819430836235
+57,Wind_Direction_Standardized_Encoded_SE,0.0011643782861021584
+20,Weather_Nearby_Reported,0.0011436875100624536
+67,Wind_Direction_Standardized_Encoded_N,0.0010982567124607774
+60,Wind_Direction_Standardized_Encoded_SSE,0.0010125475796639563
+52,Wind_Direction_Standardized_Encoded_Unknown,0.0008785902202154819
+18,Traffic_Signal,0.0008194523562688609
+59,Wind_Direction_Standardized_Encoded_WSW,0.000575214064384314
+47,Weather_Condition_Broader_Encoded_Unknown,0.000514232821103615
+53,Wind_Direction_Standardized_Encoded_ESE,0.0004707211354578808
+11,Junction,0.0004697857327637596
+43,Weather_Condition_Broader_Encoded_Thunder,0.0002933056341105911
+70,Sunrise_Sunset_Encoded_Unknown,0.0002669349058560347
+58,Wind_Direction_Standardized_Encoded_NNW,0.00018737306658221954
+16,Stop,9.085855866893341e-05
+13,Railway,7.477277390142718e-05
+45,Weather_Condition_Broader_Encoded_Fog,5.920091449339712e-05
+6,Precipitation(in)_Imputed,5.672263168433902e-05
+41,Weather_Condition_Broader_Encoded_Smoke,5.490262160136441e-05
+61,Wind_Direction_Standardized_Encoded_NW,3.360062069000658e-05
+64,Wind_Direction_Standardized_Encoded_WNW,2.803886368793163e-05
+62,Wind_Direction_Standardized_Encoded_SW,1.5808095589507188e-05
+19,Weather_Windy_Reported,1.5401142677531523e-05
+7,Amenity,0.0
+8,Bump,0.0
+9,Crossing,0.0
+10,Give_Way,0.0
+12,No_Exit,0.0
+14,Roundabout,0.0
+15,Station,0.0
+17,Traffic_Calming,0.0
+27,Weather_Condition_Broader_Encoded_Tornado,0.0
+28,Weather_Condition_Broader_Encoded_Hail with Thunder,0.0
+29,Weather_Condition_Broader_Encoded_Wintry Mix with Thunder,0.0
+30,Weather_Condition_Broader_Encoded_Funnel Cloud,0.0
+31,Weather_Condition_Broader_Encoded_Volcanic Ash,0.0
+32,Weather_Condition_Broader_Encoded_Hail,0.0
+33,Weather_Condition_Broader_Encoded_Snow with Thunder,0.0
+34,Weather_Condition_Broader_Encoded_Squalls,0.0
+35,Weather_Condition_Broader_Encoded_Drizzle with Fog,0.0
+36,Weather_Condition_Broader_Encoded_Sleet,0.0
+37,Weather_Condition_Broader_Encoded_Blowing Snow,0.0
+38,Weather_Condition_Broader_Encoded_Dusty,0.0
+39,Weather_Condition_Broader_Encoded_Wintry Mix,0.0
+40,Weather_Condition_Broader_Encoded_Freezing Rain,0.0
+42,Weather_Condition_Broader_Encoded_Rain with Thunder,0.0
+44,Weather_Condition_Broader_Encoded_Haze,0.0
+46,Weather_Condition_Broader_Encoded_Snow,0.0
+48,Weather_Condition_Broader_Encoded_Rain,0.0
+50,Weather_Intensity_Encoded_Heavy,0.0
+51,Weather_Intensity_Encoded_Light,0.0
+56,Wind_Direction_Standardized_Encoded_NE,0.0
+65,Wind_Direction_Standardized_Encoded_Variable,0.0
+69,Wind_Direction_Standardized_Encoded_S,0.0
+71,Sunrise_Sunset_Encoded_Night,0.0
